@@ -1,0 +1,92 @@
+/* ApproverRuleForm 样式 */
+.ruleCompact {
+  display: flex;
+  width: 100%;
+  margin-bottom: var(--spacing-03);
+}
+
+.indexButton {
+  width: 48px;
+  color: var(--text-secondary);
+}
+
+.ruleTypeSelect {
+  width: 140px;
+}
+
+.ruleValueText {
+  flex: 1;
+}
+
+.ruleValueInput {
+  flex: 1;
+}
+
+/* ConditionConfigPanel 样式 */
+.conditionDesc {
+  margin-bottom: var(--spacing-05);
+}
+
+.conditionBranchesList {
+  width: 100%;
+}
+
+.branchNameItem {
+  margin-bottom: var(--spacing-04);
+}
+
+.branchDefaultItem {
+  margin-bottom: var(--spacing-04);
+}
+
+.defaultHint {
+  margin-left: var(--spacing-03);
+  font-size: var(--font-size-caption);
+}
+
+.conditionExprItem {
+  margin-bottom: 0;
+}
+
+.resetExprButton {
+  margin-top: var(--spacing-02);
+}
+
+.exprCompact {
+  display: flex;
+  width: 100%;
+}
+
+.exprVarInput {
+  flex: 1;
+}
+
+.exprOperatorSelect {
+  width: 90px;
+}
+
+.exprValueInput {
+  flex: 1;
+}
+.dividerSm {
+  margin: var(--spacing-04) 0;
+}
+
+.addRuleButton {
+  margin-top: var(--spacing-02);
+}
+
+.timeoutFormItem {
+  margin-bottom: 0;
+}
+
+.timeoutInput {
+  width: 100%;
+}
+
+.footerActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--spacing-03);
+  margin-top: var(--spacing-05);
+}

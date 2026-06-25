@@ -1,0 +1,9 @@
+/* OA 我的申请面板样式 */
+
+.filterCard {
+  margin-bottom: var(--spacing-05);
+}
+
+.filterSelect {
+  width: 140px;
+}

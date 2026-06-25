@@ -1,0 +1,277 @@
+/* ═══════════════════════════════════════════
+   BOSS 看板 — BossBoardClient.module.css
+   适配 MDM 系统 Ant Design v6 主题
+   ═══════════════════════════════════════════ */
+
+.bossBoard {
+  padding: var(--spacing-05) var(--spacing-06) var(--spacing-07);
+  background: #f2f3f5;
+  min-height: 100vh;
+  overflow-y: auto;
+}
+
+/* ─── 概览区 ─── */
+.overview {
+  margin-bottom: var(--spacing-05);
+}
+
+.overviewHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--spacing-04);
+  margin-bottom: 20px;
+}
+
+.overviewHeaderLeft {
+  display: flex;
+  align-items: baseline;
+  gap: var(--spacing-04);
+}
+
+.title {
+  font-size: var(--font-size-heading-04);
+  font-weight: 600;
+  color: #1d2129;
+}
+
+.updateTime {
+  font-size: var(--font-size-caption);
+  color: #86909c;
+}
+
+.refreshBtn {
+  padding: 0;
+  font-size: var(--font-size-caption);
+  color: #86909c;
+}
+
+.refreshBtn:hover {
+  color: #165dff;
+}
+
+.overviewHeaderActions {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-04);
+}
+
+/* ─── 概览内容 ─── */
+.overviewContent {
+  display: flex;
+  gap: var(--spacing-06);
+  margin-bottom: 20px;
+}
+
+.overviewLeft {
+  flex: 0 0 280px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-right: 1px solid #e5e6eb;
+  padding-right: var(--spacing-06);
+}
+
+.overviewLeftInfo {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-03) var(--spacing-05);
+  margin-top: var(--spacing-03);
+}
+
+.infoItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-02) 0;
+}
+
+.infoLabel {
+  font-size: var(--font-size-caption);
+  color: #86909c;
+}
+
+.infoValue {
+  font-size: var(--font-size-body);
+  font-weight: 500;
+  color: #1d2129;
+}
+
+.overviewRight {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-05);
+}
+
+/* ─── KPI 卡片 ─── */
+.kpiItem {
+  transition: box-shadow 0.2s;
+}
+
+.kpiTitle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--font-size-heading-02);
+  color: #4e5969;
+  margin-bottom: var(--spacing-03);
+}
+
+.kpiIcon {
+  font-size: var(--font-size-body-lg);
+}
+
+.kpiValue {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1d2129;
+  margin-bottom: var(--spacing-04);
+  font-variant-numeric: tabular-nums;
+}
+
+.kpiDetail {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.kpiDetailItem {
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--font-size-caption);
+  color: #4e5969;
+}
+
+.kpiDetailLabel {
+  color: #86909c;
+}
+
+.danger {
+  color: #f53f3f;
+}
+
+/* ─── 利用率行 ─── */
+.utilizationRow {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-05);
+}
+
+
+.utilCardInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.utilInfo {
+  flex: 1;
+}
+
+.utilValue {
+  font-size: var(--font-size-heading-05);
+  font-weight: 700;
+  color: #1d2129;
+  margin: var(--spacing-02) 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.utilMeta {
+  display: flex;
+  gap: var(--spacing-05);
+  font-size: var(--font-size-caption);
+  color: #86909c;
+}
+
+/* ─── 通用区块 ─── */
+.section {
+  margin-bottom: var(--spacing-05);
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sectionTitle {
+  font-size: var(--font-size-body-lg);
+  font-weight: 600;
+  color: #1d2129;
+}
+
+/* ─── 图表卡片行（三等分） ─── */
+.sectionRow {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-05);
+  margin-top: var(--spacing-04);
+}
+
+.chartCard {
+}
+
+.chartCardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--spacing-04);
+}
+
+.chartCardTitle {
+  font-size: var(--font-size-heading-02);
+  font-weight: 500;
+  color: #1d2129;
+  display: flex;
+  align-items: center;
+}
+
+.costTypeTabs {
+  display: flex;
+  align-items: center;
+}
+
+/* ─── 图表卡片（全宽） ─── */
+.chartCardFull {
+}
+
+/* ─── 响应式 ─── */
+@media (max-width: 1200px) {
+  .overviewRight {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .sectionRow {
+    grid-template-columns: 1fr;
+  }
+
+  .utilizationRow {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .overviewContent {
+    flex-direction: column;
+  }
+
+  .overviewLeft {
+    flex: none;
+    border-right: none;
+    border-bottom: 1px solid #e5e6eb;
+    padding-right: 0;
+    padding-bottom: var(--spacing-05);
+  }
+
+  .overviewRight {
+    grid-template-columns: 1fr;
+  }
+
+  .overviewHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

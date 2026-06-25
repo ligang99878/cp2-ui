@@ -1,0 +1,22 @@
+.weight600 {
+  font-weight: 600;
+}
+
+.ml_8 {
+  margin-left: -8px;
+}
+
+.inlineFlex {
+  font-size: var(--font-size-heading-02);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-03);
+}
+
+.text_disabled {
+  color: var(--text-disabled);
+}
+
+.text_primary {
+  color: var(--text-primary);
+}

@@ -1,0 +1,70 @@
+.pageWrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.flexCol {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+.flexAlign {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-04);
+  flex-wrap: wrap;
+}
+
+.styled {
+  font-size: var(--font-size-body-lg);
+  white-space: nowrap;
+}
+
+.flexAlign2 {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+  margin-top: var(--spacing-03);
+}
+
+.textvar___font_size_caption {
+  font-size: var(--font-size-caption);
+}
+
+.flexCenter {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.flexRow {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+}
+
+.flexRow2 {
+  display: flex;
+  gap: var(--spacing-03);
+  margin-top: var(--spacing-05);
+  padding-bottom: var(--spacing-05);
+}
+
+.textvar___font_size_body {
+  font-size: var(--font-size-body);
+}
+
+.padded {
+  flex: 1;
+  overflow: auto;
+  padding: var(--spacing-04) var(--spacing-05);
+}
+
+.mbvar___spacing_04 {
+  margin-bottom: var(--spacing-04);
+}

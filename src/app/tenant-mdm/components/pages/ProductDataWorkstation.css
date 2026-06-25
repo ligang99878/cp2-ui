@@ -1,0 +1,51 @@
+/* ── ProductDataWorkstation Layout ── */
+.workstation-container {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+}
+
+.workstation-topbar {
+  background: var(--background, var(--background, #fff));
+  padding: 14px 24px 0;
+  border-bottom: 1px solid var(--border-default, var(--border-default, #e6eaf0));
+  flex-shrink: 0;
+  position: relative;
+}
+
+.workstation-topbar::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(0, 49, 83, 0.35), transparent 60%);
+  pointer-events: none;
+}
+
+/* ── Breadcrumb ── */
+.workstation-breadcrumb {
+  font-size: var(--font-size-body);
+  color: var(--gray-60, var(--text-secondary, #6f6f6f));
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.workstation-breadcrumb__root {
+  color: var(--gray-60, var(--text-secondary, #6f6f6f));
+}
+
+.workstation-breadcrumb__sep {
+  color: var(--gray-30, #c6c6c6);
+}
+
+.workstation-breadcrumb__current {
+  color: var(--gray-100, var(--text-primary, var(--text-primary, #161616)));
+  font-weight: 500;
+}
+
+/* ── Tabs Token 配置已迁移至 theme.ts Tabs 组件 token，无需额外 CSS 覆盖 */

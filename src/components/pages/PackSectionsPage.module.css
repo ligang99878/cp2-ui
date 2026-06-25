@@ -1,0 +1,57 @@
+/* PackSectionsPage — 平台侧实例包分区管理页面样式 */
+
+.page-container {
+  padding: var(--spacing-06);
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-05);
+}
+
+.page-title {
+  margin-bottom: var(--spacing-01);
+}
+
+.empty-wrap {
+  padding: var(--spacing-09) 0;
+}
+
+.loading-wrap {
+  text-align: center;
+  padding: var(--spacing-09);
+}
+
+.detail-loading-wrap {
+  text-align: center;
+  padding: var(--spacing-07);
+}
+
+.toolbar {
+  margin-bottom: var(--spacing-05);
+}
+
+.toolbar-title {
+  font-size: var(--font-size-body-lg);
+}
+
+.descriptions-block {
+  margin-bottom: var(--spacing-05);
+}
+
+.add-row {
+  margin-bottom: var(--spacing-04);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.section-name-button {
+  padding: 0;
+  height: auto;
+}
+
+.full-width {
+  width: 100%;
+}

@@ -1,0 +1,11 @@
+.row {
+  transition: background 0.15s;
+}
+
+.row:last-child {
+  border-bottom: none;
+}
+
+.row:hover {
+  filter: brightness(0.98);
+}

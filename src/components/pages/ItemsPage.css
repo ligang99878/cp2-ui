@@ -1,0 +1,192 @@
+/* ── Toolbar in panel-content (操作按钮行，与左侧「物料分类」标题对齐) ── */
+.panel-content-toolbar {
+  padding: 12px var(--layout-card-padding);
+  border-bottom: 1px solid var(--border-default, #e6eaf0);
+  flex-shrink: 0;
+}
+
+/* portal 目标为空时隐藏（无分类选中或切换到属性视图时） */
+.panel-content-toolbar:empty {
+  display: none;
+}
+
+/* ── 侧栏分割线保障：确保从顶部开始，不被遮挡 ── */
+.items-page-sidebar {
+  position: relative;
+  z-index: 2;
+  padding-top: 0 !important;
+}
+
+/* ── Detail Panel (right) ── */
+.items-panel-detail {
+  width: 420px;
+  min-width: 420px;
+  background: var(--background);
+  border-radius: var(--border-radius);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  align-self: stretch;
+  border-left: 1px solid var(--border-subtle, var(--layer-01, #eef1f6));
+}
+
+/* ── Detail Panel Inner ── */
+.items-detail-header {
+  padding: 16px 20px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border-subtle, var(--layer-01, #eef1f6));
+  flex-shrink: 0;
+}
+
+.items-detail-header__title {
+  font-size: var(--font-size-body-lg);
+  font-weight: 600;
+  font-family: var(--font-family);
+  color: var(--text-primary);
+}
+
+.items-detail-body {
+  flex: 1;
+  overflow: auto;
+  padding: 16px 20px;
+}
+
+.items-detail-loading {
+  display: flex;
+  justify-content: center;
+  padding-top: var(--spacing-08);
+}
+
+.items-detail-section {
+  margin-bottom: var(--spacing-06);
+}
+
+.items-detail-section__title {
+  font-size: var(--grid-font-size);
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: var(--spacing-04);
+}
+
+.items-detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 16px;
+}
+
+.items-detail-field__label {
+  font-size: var(--font-size-caption);
+  color: var(--text-placeholder);
+  margin-bottom: var(--spacing-01);
+}
+
+.items-detail-field__value {
+  font-size: var(--grid-font-size);
+  color: var(--text-primary);
+}
+
+.items-detail-field__empty {
+  color: var(--text-disabled);
+}
+
+/* ── Detail Attribute List ── */
+.items-detail-attr-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-03);
+}
+
+.items-detail-attr-item__left {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+  min-width: 0;
+}
+
+.items-detail-attr-item__name {
+  font-size: var(--grid-font-size);
+  color: var(--text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.items-detail-attr-item__value {
+  font-size: var(--grid-font-size);
+  color: var(--text-secondary);
+  flex-shrink: 0;
+}
+
+.items-detail-footer {
+  text-align: center;
+  padding-top: var(--spacing-03);
+}
+
+/* ── Tree Node Title ── */
+.items-tree-title {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-03);
+  font-size: var(--grid-font-size);
+  font-family: var(--font-family);
+  max-width: 100%;
+}
+
+.items-tree-title__text {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.items-tree-title__actions {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-01);
+  flex-shrink: 0;
+}
+
+/* ── Modal / Form ── */
+.items-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--spacing-03);
+}
+
+.items-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: var(--spacing-05);
+}
+
+.items-form-grid__full {
+  grid-column: span 2;
+}
+
+.items-batch-link-header {
+  margin-bottom: var(--spacing-05);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-05);
+  flex-wrap: wrap;
+}
+
+.items-batch-link-header__info {
+  font-size: var(--font-size-body);
+  color: var(--text-secondary);
+}
+
+.items-batch-link-header__role {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+}
+
+.items-batch-link-header__role-label {
+  font-size: var(--font-size-body);
+  color: var(--text-secondary);
+}
+
+

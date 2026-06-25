@@ -1,0 +1,61 @@
+.padded {
+  flex: 1;
+  overflow: auto;
+  min-height: 0;
+  padding: 0 20px 20px;
+}
+
+.flexAlign {
+  display: flex;
+  align-items: center;
+}
+
+.flexRow {
+  flex: 1;
+  padding: 0 var(--spacing-05);
+  position: relative;
+  display: flex;
+  overflow: hidden;
+  min-height: 0;
+}
+
+.flexCenter {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.styled {
+  cursor: move;
+  pointer-events: all;
+}
+
+.flexCenter2 {
+  padding: var(--spacing-04) var(--spacing-04) var(--spacing-03);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--layer-01, #f2f3f5);
+}
+
+.w100 {
+  width: 100%;
+}
+
+.flexCenter3 {
+  padding: var(--spacing-05) var(--spacing-05) var(--spacing-04);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--layer-01, #f2f3f5);
+}
+
+.rounded {
+  border: 1px solid var(--border-default, #e5e6eb);
+  overflow: hidden;
+  max-height: 220px;
+  overflow-y: auto;
+}

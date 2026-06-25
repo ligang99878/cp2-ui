@@ -1,0 +1,28 @@
+.mb16 {
+  margin-bottom: var(--spacing-05);
+}
+
+.mb24 {
+  margin-bottom: var(--spacing-06);
+}
+
+.mb12 {
+  margin-bottom: var(--spacing-04);
+}
+
+.w100 {
+  width: 100%;
+}
+
+.mt4 {
+  margin-top: var(--spacing-02);
+}
+
+.text12 {
+  font-size: var(--font-size-caption);
+}
+
+.styled {
+  font-size: var(--font-size-caption);
+  margin-left: var(--spacing-03);
+}

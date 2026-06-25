@@ -1,0 +1,66 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-03);
+}
+
+.addRow {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-04);
+}
+
+.addRowHint {
+  font-size: var(--font-size-caption);
+}
+
+.previewBox {
+  padding: var(--spacing-03) var(--spacing-04);
+  background: var(--ant-color-fill-quaternary, var(--layer-01, #f5f5f5));
+  margin-top: var(--spacing-02);
+}
+
+.previewText {
+  font-size: var(--font-size-caption);
+}
+
+.conditionRow {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+  flex-wrap: wrap;
+}
+
+.scopeSelect {
+  width: 100px;
+}
+
+.attrSelect {
+  width: 120px;
+}
+
+.slotSelect {
+  width: 80px;
+}
+
+.materialAttrSelect {
+  width: 100px;
+}
+
+.operatorSelect {
+  width: 80px;
+}
+
+.valueInputNumber {
+  width: 100px;
+}
+
+.valueInputText {
+  width: 120px;
+}
+
+.unitAddon {
+  width: 40px;
+  text-align: center;
+  pointer-events: none;
+}

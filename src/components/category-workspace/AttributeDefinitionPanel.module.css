@@ -1,0 +1,319 @@
+/* AttributeDefinitionPanel — 卡片标签（Chip）布局样式 */
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+/* ── 内置字段区（builtin fields，物料表固有业务字段） ─────────────── */
+
+.panel__builtinSection {
+  margin-bottom: var(--spacing-03);
+}
+
+.panel__builtinLabel {
+  font-size: var(--font-size-caption);
+  color: var(--text-placeholder, var(--text-placeholder, #999));
+  display: inline-block;
+  margin-bottom: 6px;
+}
+
+.panel__builtinChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.panel__builtinChip {
+  font-size: var(--font-size-caption);
+  padding: var(--spacing-01) var(--spacing-03);
+  background: var(--layer-01, #f5f5f5);
+  border: 1px solid var(--border-default, #e8e8e8);
+  color: var(--text-secondary, var(--text-secondary, #666));
+  cursor: default;
+  opacity: 0.85;
+  line-height: 1.5;
+}
+
+.panel__divider {
+  border: none;
+  border-top: 1px solid var(--border-default, #e8e8e8);
+  margin: var(--spacing-04) 0;
+}
+
+/* ── Section labels ───────────────────────────────────────────────── */
+
+.panel__sectionLabel {
+  font-size: var(--font-size-caption);
+  font-weight: 500;
+  color: var(--ant-color-text-tertiary, var(--text-placeholder, var(--text-placeholder, #999)));
+  margin-bottom: var(--spacing-03);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+}
+
+.panel__sourcePath {
+  color: var(--ant-color-info, var(--blue-60, #1677ff));
+  font-weight: 400;
+}
+
+.panel__count {
+  font-size: 11px;
+  background: var(--ant-color-fill-quaternary, var(--layer-01, #fafafa));
+  padding: 1px 7px;
+}
+
+/* ── Chip 区域容器 ───────────────────────────────────────────────── */
+
+.panel__chipZone {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-03);
+  margin-bottom: var(--spacing-04);
+}
+
+/* ── 单个卡片标签（Chip）────────────────────────────────────────── */
+
+.panel__chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px var(--spacing-04);
+  border: 1px solid var(--border-default, #e8e8e8);
+  background: var(--layer-01, #fafafa);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  user-select: none;
+  position: relative;
+}
+
+.panel__chip:hover {
+  border-color: var(--text-placeholder, var(--text-placeholder, #d0d0d0));
+}
+
+/* 本级属性 hover 时显示操作按钮 */
+.panel__chip_custom:hover {
+  border-color: var(--support-success-bg, var(--support-success-bg, #b7d8b0));
+}
+
+/* ── 继承属性卡片 ───────────────────────────────────────────────── */
+
+.panel__chip_inherited {
+  background: transparent;
+  opacity: 0.7;
+  cursor: default;
+}
+
+.panel__chip_inherited:hover {
+  opacity: 0.85;
+  border-color: var(--border-default, #e8e8e8);
+}
+
+.panel__lockIcon {
+  font-size: 11px;
+  color: var(--ant-color-text-quaternary, var(--text-placeholder, #bfbfbf));
+  flex-shrink: 0;
+}
+
+/* ── 选中状态 ─────────────────────────────────────────────────────── */
+
+.panel__chip_selected {
+  border-color: var(--support-success, #52c41a);
+  background: var(--support-success-bg, #f6ffed);
+}
+
+.panel__chip_selected:hover {
+  border-color: var(--support-success, #52c41a);
+}
+
+/* ── 卡片文字 ─────────────────────────────────────────────────────── */
+
+.panel__chipName {
+  font-size: var(--font-size-body);
+  font-weight: 500;
+  white-space: nowrap;
+  line-height: 1;
+}
+
+.panel__chipType {
+  font-size: 11px;
+  color: var(--ant-color-text-tertiary, var(--text-placeholder, var(--text-placeholder, #999)));
+  white-space: nowrap;
+  line-height: 1;
+}
+
+/* ── 卡片操作按钮（hover 显示）──────────────────────────────────── */
+
+.panel__chipActions {
+  display: flex;
+  gap: var(--spacing-01);
+  align-items: center;
+  margin-left: var(--spacing-01);
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+
+.panel__chip:hover .panel__chipActions {
+  opacity: 1;
+}
+
+.panel__chipEditBtn,
+.panel__chipDeleteBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+  font-size: var(--font-size-caption);
+  color: var(--ant-color-text-tertiary, var(--text-placeholder, var(--text-placeholder, #999)));
+  transition: all 0.15s ease;
+}
+
+.panel__chipEditBtn:hover {
+  background: var(--ant-color-fill-quaternary, var(--layer-01, #f0f0f0));
+  color: var(--ant-color-primary, var(--blue-60, #1677ff));
+}
+
+.panel__chipDeleteBtn:hover {
+  background: var(--background, #fff)1f0;
+  color: var(--support-error, #ff4d4f);
+}
+
+/* ── 新增属性按钮卡片 ────────────────────────────────────────────── */
+
+.panel__addChip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-02);
+  padding: 6px var(--spacing-04);
+  border: 1px dashed var(--border-default, #d9d9d9);
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: var(--font-size-body);
+  font-weight: 400;
+  color: var(--ant-color-text-tertiary, var(--text-placeholder, var(--text-placeholder, #999)));
+}
+
+.panel__addChip:hover {
+  border-color: var(--support-success, #52c41a);
+  color: var(--support-success, #52c41a);
+}
+
+.panel__addChipIcon {
+  font-size: var(--font-size-caption);
+}
+
+.panel__addOptionIcon {
+  font-size: 11px;
+}
+
+/* ── 选中展开：可选值区域 ─────────────────────────────────────────── */
+
+.panel__optionsArea {
+  margin-top: var(--spacing-04);
+  padding: var(--spacing-04);
+  background: var(--layer-01, #fafbfc);
+  margin-bottom: var(--spacing-04);
+}
+
+.panel__optionsTitle {
+  font-size: var(--font-size-caption);
+  font-weight: 500;
+  color: var(--ant-color-text-secondary, var(--text-secondary, var(--text-secondary, #666)));
+  margin-bottom: var(--spacing-03);
+}
+
+.panel__optionsList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+
+.panel__addOptionBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-01);
+  font-size: var(--font-size-caption);
+  color: var(--ant-color-primary, var(--blue-60, #1677ff));
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  padding: 0;
+  transition: color 0.15s ease;
+}
+
+.panel__addOptionBtn:hover {
+  color: var(--ant-color-primary-hover, #4096ff);
+}
+
+.panel__addOptionBtn:disabled {
+  color: var(--ant-color-text-quaternary, var(--text-placeholder, #bfbfbf));
+  cursor: not-allowed;
+}
+
+/* 内联添加可选值：输入框 + 确认/取消按钮 */
+.panel__addOptionInputWrap {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-02);
+}
+
+.panel__addOptionInput {
+  width: 120px;
+}
+
+.panel__addOptionConfirmBtn,
+.panel__addOptionCancelBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+  font-size: var(--font-size-caption);
+  transition: all 0.15s ease;
+}
+
+.panel__addOptionConfirmBtn {
+  color: var(--ant-color-success, var(--support-success, #52c41a));
+}
+
+.panel__addOptionConfirmBtn:hover {
+  background: var(--support-success-bg, #f6ffed);
+}
+
+.panel__addOptionCancelBtn {
+  color: var(--ant-color-text-tertiary, var(--text-placeholder, var(--text-placeholder, #999)));
+}
+
+.panel__addOptionCancelBtn:hover {
+  background: var(--ant-color-fill-quaternary, var(--layer-01, #f0f0f0));
+  color: var(--support-error, #ff4d4f);
+}
+
+/* ── 继承属性区与本级属性区间距 ────────────────────────────────────── */
+
+.panel__sectionGap {
+  margin-top: var(--spacing-04);
+}
+
+/* ── Hints ────────────────────────────────────────────────────────── */
+
+.panel__inheritHint {
+  font-size: 11px;
+  color: var(--ant-color-text-tertiary, var(--text-placeholder, var(--text-placeholder, #999)));
+  padding: var(--spacing-03) var(--spacing-04);
+  background: var(--ant-color-fill-quaternary, var(--layer-01, #fafafa));
+  margin-top: var(--spacing-02);
+}

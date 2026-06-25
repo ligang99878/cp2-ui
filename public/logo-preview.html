@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOGO 方案对比</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif;
+            background: #1a1a1a;
+            color: #fff;
+            padding: 40px;
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 28px;
+            font-weight: 600;
+        }
+        .container {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .option {
+            background: #2a2a2a;
+            border-radius: 16px;
+            padding: 30px;
+            border: 2px solid #3a3a3a;
+        }
+        .option-title {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+        .option-desc {
+            font-size: 14px;
+            color: #999;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        .logo-display {
+            background: #1a1a1a;
+            border-radius: 12px;
+            padding: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 120px;
+        }
+        .logo-display svg {
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+    <h1>LOGO 设计方案对比</h1>
+    
+    <div class="container">
+        <!-- Option A: Apple极简几何 -->
+        <div class="option">
+            <div class="option-title">方案 A - Apple极简几何风</div>
+            <div class="option-desc">单色蓝、等边三角形叶片、无轴心、无杆子。最简洁，符合 Apple Design System 的克制美学。</div>
+            <div class="logo-display">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 100" width="480" height="100">
+                    <defs>
+                        <style>
+                            @keyframes pinwheel-spin-a {
+                                from { transform: rotate(0deg); }
+                                to { transform: rotate(360deg); }
+                            }
+                            .pinwheel-blades-a {
+                                animation: pinwheel-spin-a 8s linear infinite;
+                                transform-origin: 40px 40px;
+                            }
+                        </style>
+                    </defs>
+                    <g transform="translate(20, 10)">
+                        <g class="pinwheel-blades-a">
+                            <path d="M 40,40 L 25,15 L 55,15 Z" fill="#0071e3"/>
+                            <path d="M 40,40 L 25,15 L 55,15 Z" fill="#0071e3" transform="rotate(120, 40, 40)"/>
+                            <path d="M 40,40 L 25,15 L 55,15 Z" fill="#0071e3" transform="rotate(240, 40, 40)"/>
+                        </g>
+                    </g>
+                    <text x="100" y="66" font-family="'SF Pro Display', 'Inter', sans-serif" font-size="48" font-weight="600" fill="#FFFFFF">Zqianli</text>
+                    <text x="275" y="68" font-family="'STLiti', 'KaiTi', serif" font-size="46" fill="#E0E0E0">智千里</text>
+                </svg>
+            </div>
+        </div>
+
+        <!-- Option B: 拟物玻璃质感 -->
+        <div class="option">
+            <div class="option-title">方案 B - 拟物玻璃质感</div>
+            <div class="option-desc">三色渐变叶片、高光阴影、立体中心珠、金属杆。精致有质感，类似 macOS Big Sur 图标风格。</div>
+            <div class="logo-display">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 100" width="480" height="100">
+                    <defs>
+                        <linearGradient id="glass-blue" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#52a8ff"/>
+                            <stop offset="50%" stop-color="#0071e3"/>
+                            <stop offset="100%" stop-color="#0062cc"/>
+                        </linearGradient>
+                        <linearGradient id="glass-orange" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#ffcc5e"/>
+                            <stop offset="50%" stop-color="#F5A623"/>
+                            <stop offset="100%" stop-color="#d48c1a"/>
+                        </linearGradient>
+                        <linearGradient id="glass-green" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#72e892"/>
+                            <stop offset="50%" stop-color="#34C759"/>
+                            <stop offset="100%" stop-color="#2a9e47"/>
+                        </linearGradient>
+                        <linearGradient id="metal-rod" x1="0" y1="0" x2="1" y2="0">
+                            <stop offset="0%" stop-color="#666"/>
+                            <stop offset="50%" stop-color="#fff"/>
+                            <stop offset="100%" stop-color="#666"/>
+                        </linearGradient>
+                        <style>
+                            @keyframes pinwheel-spin-b {
+                                from { transform: rotate(0deg); }
+                                to { transform: rotate(360deg); }
+                            }
+                            .pinwheel-blades-b {
+                                animation: pinwheel-spin-b 8s linear infinite;
+                                transform-origin: 40px 40px;
+                            }
+                        </style>
+                    </defs>
+                    <g transform="translate(20, 5)">
+                        <line x1="40" y1="42" x2="40" y2="88" stroke="url(#metal-rod)" stroke-width="5" stroke-linecap="round"/>
+                        <g class="pinwheel-blades-b">
+                            <path d="M 40,40 C 35,30 28,15 35,8 C 38,5 42,8 43,18 C 44,28 42,35 40,40 Z" fill="url(#glass-blue)"/>
+                            <path d="M 40,40 C 35,30 28,15 35,8 C 38,5 42,8 43,18 C 44,28 42,35 40,40 Z" fill="url(#glass-orange)" transform="rotate(120, 40, 40)"/>
+                            <path d="M 40,40 C 35,30 28,15 35,8 C 38,5 42,8 43,18 C 44,28 42,35 40,40 Z" fill="url(#glass-green)" transform="rotate(240, 40, 40)"/>
+                            <circle cx="40" cy="40" r="6" fill="#f0f0f0"/>
+                            <circle cx="40" cy="40" r="5" fill="url(#metal-rod)"/>
+                            <circle cx="38" cy="38" r="2" fill="#fff" opacity="0.8"/>
+                        </g>
+                    </g>
+                    <text x="100" y="66" font-family="'SF Pro Display', 'Inter', sans-serif" font-size="48" font-weight="600" fill="#FFFFFF">Zqianli</text>
+                    <text x="275" y="68" font-family="'STLiti', 'KaiTi', serif" font-size="46" fill="#E0E0E0">智千里</text>
+                </svg>
+            </div>
+        </div>
+
+        <!-- Option C: 线条轮廓风 -->
+        <div class="option">
+            <div class="option-title">方案 C - 线条轮廓风</div>
+            <div class="option-desc">描边无填充、空心圆环、细线条、半透明杆。轻盈通透，类似 SF Symbols 线条图标风格。</div>
+            <div class="logo-display">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 100" width="480" height="100">
+                    <defs>
+                        <style>
+                            @keyframes pinwheel-spin-c {
+                                from { transform: rotate(0deg); }
+                                to { transform: rotate(360deg); }
+                            }
+                            .pinwheel-blades-c {
+                                animation: pinwheel-spin-c 8s linear infinite;
+                                transform-origin: 40px 40px;
+                            }
+                        </style>
+                    </defs>
+                    <g transform="translate(20, 10)">
+                        <g class="pinwheel-blades-c">
+                            <path d="M 40,40 C 35,30 28,15 35,8 C 38,5 42,8 43,18 C 44,28 42,35 40,40 Z" fill="none" stroke="#0071e3" stroke-width="2.5" stroke-linecap="round"/>
+                            <path d="M 40,40 C 35,30 28,15 35,8 C 38,5 42,8 43,18 C 44,28 42,35 40,40 Z" fill="none" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round" transform="rotate(120, 40, 40)"/>
+                            <path d="M 40,40 C 35,30 28,15 35,8 C 38,5 42,8 43,18 C 44,28 42,35 40,40 Z" fill="none" stroke="#34C759" stroke-width="2.5" stroke-linecap="round" transform="rotate(240, 40, 40)"/>
+                            <circle cx="40" cy="40" r="4" fill="none" stroke="#fff" stroke-width="2"/>
+                        </g>
+                        <line x1="40" y1="42" x2="40" y2="85" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+                    </g>
+                    <text x="100" y="66" font-family="'SF Pro Display', 'Inter', sans-serif" font-size="48" font-weight="600" fill="#FFFFFF">Zqianli</text>
+                    <text x="275" y="68" font-family="'STLiti', 'KaiTi', serif" font-size="46" fill="#E0E0E0">智千里</text>
+                </svg>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

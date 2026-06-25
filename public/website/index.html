@@ -1,0 +1,1103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="description" content="成都智千里科技有限公司 · 玻璃加工数智化增长引擎 · 玻璃加工行业首个全链路 AI 智能管理系统" />
+<title>数智化增长引擎 · 玻璃加工行业首个全链路 AI 智能管理系统｜成都智千里科技</title>
+<style>
+  /* ============== Seed Tokens（6 个根 token，全站派生唯一来源） ============== */
+  :root{
+    --seed-bg: #060C14;
+    --seed-surface: #0E1620;
+    --seed-fg: #E6EEF8;
+    --seed-muted: #7B8C9E;
+    --seed-primary: #3BA0E6;
+    --seed-accent: #6DBCF2;
+    --seed-radius: 18px;
+
+    /* Derived（必须用 color-mix 派生） */
+    --c-bg-deep: color-mix(in srgb, var(--seed-bg) 92%, #000);
+    --c-bg-mid: color-mix(in srgb, var(--seed-bg) 85%, var(--seed-primary) 4%);
+    --c-glow-primary: color-mix(in srgb, var(--seed-primary) 65%, transparent);
+    --c-glow-soft: color-mix(in srgb, var(--seed-primary) 22%, transparent);
+    --c-line-faint: color-mix(in srgb, var(--seed-accent) 14%, transparent);
+    --c-line-mid: color-mix(in srgb, var(--seed-accent) 28%, transparent);
+    --c-card-bg: color-mix(in srgb, var(--seed-surface) 70%, transparent);
+    --c-card-bg-strong: color-mix(in srgb, var(--seed-surface) 88%, transparent);
+    --c-card-border: rgba(255,255,255,0.085);
+    --c-card-border-inner: rgba(255,255,255,0.04);
+    --c-card-border-hover: color-mix(in srgb, var(--seed-primary) 32%, transparent);
+    --c-input-line: color-mix(in srgb, var(--seed-fg) 18%, transparent);
+    --c-input-line-focus: var(--seed-primary);
+    --c-text-strong: var(--seed-fg);
+    --c-text-soft: color-mix(in srgb, var(--seed-fg) 62%, transparent);
+    --c-text-muted: var(--seed-muted);
+    --c-divider: color-mix(in srgb, var(--seed-fg) 8%, transparent);
+    --c-btn-grad-from: var(--seed-primary);
+    --c-btn-grad-to: color-mix(in srgb, var(--seed-primary) 78%, var(--seed-accent));
+    --c-btn-glow: color-mix(in srgb, var(--seed-primary) 40%, transparent);
+    --c-btn-text-dark: color-mix(in srgb, var(--seed-bg) 70%, #000 30%);
+    --c-bg-darkest: color-mix(in srgb, var(--seed-bg) 55%, #000 45%);
+
+    /* Typography */
+    --font-cn: "PingFang SC", "Microsoft YaHei", "Source Han Sans CN", "Noto Sans CJK SC", sans-serif;
+    --font-en: "Inter", "SF Pro Display", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-base: var(--font-en), var(--font-cn);
+
+    /* Layout */
+    --container: 1200px;
+    --section-pad-y: clamp(72px, 9vw, 128px);
+  }
+
+  /* ============== Reset ============== */
+  *,*::before,*::after{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    font-family: var(--font-base);
+    color: var(--c-text-strong);
+    background: var(--c-bg-deep);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    overflow-x: hidden;
+  }
+  button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit;font-size:inherit}
+  input,textarea{font-family:inherit;color:inherit;background:none;border:none;outline:none;font-size:inherit}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3,h4,p,ul,ol{margin:0;padding:0}
+  ul,ol{list-style:none}
+  img,svg{display:block;max-width:100%}
+
+  /* ============== Background Layers ============== */
+  .bg-stage{
+    position:fixed;inset:0;z-index:-1;
+    pointer-events:none;
+    overflow:hidden;
+  }
+  .bg-base{
+    position:absolute;inset:0;
+    background:
+      radial-gradient(70% 50% at 20% 10%, color-mix(in srgb, var(--seed-primary) 6%, transparent) 0%, transparent 60%),
+      linear-gradient(180deg, var(--c-bg-mid) 0%, var(--c-bg-deep) 60%, var(--c-bg-darkest) 100%);
+  }
+  .bg-grid{
+    position:absolute;inset:0;
+    background-image:
+      linear-gradient(to right, color-mix(in srgb, var(--seed-fg) 4%, transparent) 1px, transparent 1px),
+      linear-gradient(to bottom, color-mix(in srgb, var(--seed-fg) 4%, transparent) 1px, transparent 1px);
+    background-size: 80px 80px;
+    mask-image: radial-gradient(ellipse 70% 60% at 50% 30%, #000 0%, transparent 80%);
+    -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 30%, #000 0%, transparent 80%);
+    opacity: .7;
+  }
+  .bg-orb{
+    position:absolute;border-radius:50%;
+    filter:blur(120px);
+  }
+  .bg-orb.a{
+    width:720px;height:720px;top:-280px;left:50%;transform:translateX(-50%);
+    opacity:.22;
+    background: radial-gradient(circle, var(--seed-primary) 0%, transparent 65%);
+  }
+
+  /* ============== Layout helpers ============== */
+  .container{
+    width:100%;
+    max-width: var(--container);
+    margin: 0 auto;
+    padding: 0 clamp(20px, 4vw, 40px);
+  }
+
+  .section{
+    position: relative;
+    padding: var(--section-pad-y) 0;
+  }
+
+  .eyebrow{
+    display: inline-block;
+    font: 500 11px/1 var(--font-en);
+    letter-spacing: .32em;
+    text-transform: uppercase;
+    color: color-mix(in srgb, var(--seed-primary) 80%, var(--seed-fg));
+  }
+  .eyebrow::before{ content: none; }
+  .en-sub{
+    font: 500 12px/1.4 var(--font-en);
+    color: var(--c-text-muted);
+    text-transform: uppercase;
+    letter-spacing: .18em;
+    margin-top: 10px;
+  }
+  .section-title{
+    font-family: var(--font-base);
+    font-weight: 600;
+    color: var(--c-text-strong);
+    font-size: clamp(28px, 3.2vw, 38px);
+    line-height: 1.25;
+    letter-spacing: -0.015em;
+    margin-top: 18px;
+    max-width: 820px;
+  }
+  .section-lead{
+    color: var(--c-text-soft);
+    margin-top: 14px;
+    max-width: 720px;
+    font-size: clamp(14px, 1.1vw, 16px);
+  }
+  .accent{ color: var(--seed-primary); }
+
+  .glass{
+    background: color-mix(in srgb, var(--seed-surface) 45%, transparent);
+    border: 1px solid var(--c-card-border);
+    border-radius: var(--seed-radius);
+    box-shadow: 0 1px 0 rgba(255,255,255,.03) inset;
+  }
+  @supports not ((backdrop-filter: blur(4px)) or (-webkit-backdrop-filter: blur(4px))){
+    .glass{ background: var(--c-card-bg-strong); }
+  }
+
+  /* ============== NAV ============== */
+  .nav{
+    position: sticky;top:0;z-index:50;
+    transition: background .25s ease, backdrop-filter .25s ease, border-color .25s ease;
+    border-bottom: 1px solid transparent;
+  }
+  .nav.is-scrolled{
+    background: color-mix(in srgb, var(--seed-bg) 72%, transparent);
+    backdrop-filter: blur(18px) saturate(140%);
+    -webkit-backdrop-filter: blur(18px) saturate(140%);
+    border-bottom-color: var(--c-divider);
+  }
+  .nav-inner{
+    display:flex;align-items:center;justify-content:space-between;
+    padding: 14px 0;gap:24px;
+  }
+  .brand{display:flex;align-items:center;gap:12px;min-width:0}
+  .brand-mark{
+    width:32px;height:32px;
+    display:flex;align-items:center;justify-content:center;
+    flex-shrink:0;
+  }
+  .brand-mark svg{width:28px;height:28px}
+  .brand-text{display:flex;flex-direction:column;line-height:1.15;min-width:0}
+  .brand-cn{font-size:14px;font-weight:500;color:var(--c-text-strong);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:-0.005em}
+  .brand-en{font-size:10px;color:var(--c-text-muted);letter-spacing:.18em;text-transform:uppercase;margin-top:7px}
+
+  .nav-links{display:flex;align-items:center;gap:6px}
+  .nav-links a{
+    padding: 8px 14px;border-radius: 10px;
+    font-size: 14px;color: var(--c-text-soft);
+    transition: color .2s, background .2s;
+  }
+  .nav-links a:hover{ color: var(--c-text-strong); background: color-mix(in srgb, var(--seed-fg) 6%, transparent); }
+
+  .nav-cta{display:flex;align-items:center;gap:10px}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    padding: 8px 20px;border-radius: 999px;font-size:14px;font-weight:500;line-height:1.2;
+    transition: transform .15s ease, box-shadow .25s ease, filter .2s ease, background .25s ease, border-color .25s ease;
+    will-change: transform;
+    white-space: nowrap;
+  }
+  .btn-primary{
+    background: linear-gradient(135deg, var(--c-btn-grad-from), var(--c-btn-grad-to));
+    color: var(--c-btn-text-dark);
+    font-weight: 600;
+    box-shadow: 0 8px 24px -8px var(--c-btn-glow), inset 0 1px 0 rgba(255,255,255,.25);
+  }
+  .btn-primary:hover{ filter: brightness(1.08); box-shadow: 0 12px 32px -8px var(--c-btn-glow), inset 0 1px 0 rgba(255,255,255,.3); }
+  .btn-primary:active{ transform: scale(.99); }
+  .btn-ghost{
+    color: var(--c-text-strong);
+    border: 1px solid var(--c-card-border);
+    background: color-mix(in srgb, var(--seed-surface) 35%, transparent);
+  }
+  .btn-ghost:hover{ border-color: var(--c-card-border-hover); background: color-mix(in srgb, var(--seed-surface) 60%, transparent); }
+  .btn-lg{ padding: 10px 24px; font-size: 15px; border-radius: 999px; line-height:1.2; }
+  .btn:focus-visible{ outline: 2px solid var(--seed-primary); outline-offset: 2px; }
+
+  .nav-burger{
+    display:none;
+    width:42px;height:42px;border-radius:10px;
+    border:1px solid var(--c-card-border);
+    background: color-mix(in srgb, var(--seed-surface) 50%, transparent);
+    align-items:center;justify-content:center;
+  }
+  .nav-burger span{
+    display:block;width:18px;height:1.5px;background:var(--c-text-strong);
+    position:relative;transition:transform .25s ease;
+  }
+  .nav-burger span::before,.nav-burger span::after{
+    content:"";position:absolute;left:0;width:18px;height:1.5px;background:var(--c-text-strong);
+    transition: transform .25s ease, top .2s ease;
+  }
+  .nav-burger span::before{top:-6px}
+  .nav-burger span::after{top:6px}
+  .nav-burger[aria-expanded="true"] span{ background:transparent; }
+  .nav-burger[aria-expanded="true"] span::before{ top:0;transform:rotate(45deg) }
+  .nav-burger[aria-expanded="true"] span::after{ top:0;transform:rotate(-45deg) }
+
+  /* ============== HERO ============== */
+  .hero{
+    padding: clamp(80px, 10vw, 140px) 0 clamp(60px, 7vw, 100px);
+    position:relative;
+  }
+  .hero-grid{
+    display:flex;flex-direction:column;
+    gap: clamp(40px, 5vw, 64px);
+    align-items: flex-start;
+    max-width: 980px;
+  }
+  .hero-eyebrow{ margin-bottom: 28px; font-size: 13px; }
+  .hero-title{
+    font-weight: 600;
+    font-size: clamp(40px, 6vw, 72px);
+    line-height: 1.05;
+    letter-spacing: -0.025em;
+    color: var(--c-text-strong);
+    max-width: 14ch;
+  }
+  .hero-title .line{display:block}
+  .hero-title .accent{
+    color: var(--seed-primary);
+    -webkit-text-fill-color: initial;
+    background: none;
+  }
+  .hero-lead{
+    color: var(--c-text-soft);
+    font-size: clamp(16px, 1.3vw, 19px);
+    line-height: 1.6;
+    margin-top: 28px;
+    max-width: 56ch;
+    font-weight: 400;
+  }
+  .hero-cta{
+    display:flex;flex-wrap:wrap;gap:14px;margin-top:40px;
+  }
+  .hero-trust{
+    display:flex;align-items:center;gap:10px;margin-top:32px;
+    color: var(--c-text-muted);font-size:13px;letter-spacing:.02em;
+  }
+  .hero-trust-dot{
+    width: 6px;height:6px;border-radius:50%;
+    background: var(--seed-primary);
+  }
+  .hero-trust strong{color: var(--c-text-soft);font-weight:500}
+
+  /* Hero KPI strip */
+  .hero-kpi-strip{
+    display:grid;grid-template-columns:repeat(4, minmax(0,1fr));
+    gap: 0;margin-top: clamp(56px, 7vw, 96px);
+    width:100%;max-width: 980px;
+    border-top: 1px solid var(--c-divider);
+    padding-top: 32px;
+  }
+  .kpi-cell{
+    padding: 0 24px;
+    border-left: 1px solid var(--c-divider);
+  }
+  .kpi-cell:first-child{ border-left: none; padding-left: 0; }
+  .kpi-num{
+    font: 500 clamp(34px, 3.6vw, 44px)/1 var(--font-en);
+    color: var(--c-text-strong);
+    letter-spacing: -0.03em;
+  }
+  .kpi-num small{ font-size: .55em; margin-left: 2px; font-weight:500; color: var(--seed-primary); }
+  .kpi-label{ color: var(--c-text-muted);font-size:12px;margin-top:10px;line-height:1.5;letter-spacing:.04em }
+
+  /* ============== Leadership 3 ============== */
+  .lead-grid{
+    display:grid;
+    grid-template-columns: repeat(3, minmax(0,1fr));
+    gap: 1px;
+    margin-top: 56px;
+    background: var(--c-divider);
+    border-top: 1px solid var(--c-divider);
+    border-bottom: 1px solid var(--c-divider);
+  }
+  .lead-card{
+    padding: 36px 32px;
+    display:flex;flex-direction:column;gap:18px;
+    background: var(--c-bg-deep);
+    border-radius: 0;
+    border: none;
+  }
+  .lead-card:hover{ background: color-mix(in srgb, var(--seed-surface) 30%, var(--c-bg-deep)); }
+  .lead-headline{
+    font-size:13px;color: var(--seed-primary);
+    letter-spacing: .04em;font-weight:500;
+  }
+  .lead-title{font-size:24px;font-weight:600;letter-spacing:-0.015em;color:var(--c-text-strong);line-height:1.3}
+  .lead-list{display:flex;flex-direction:column;gap:8px;margin-top:4px}
+  .lead-list li{
+    display:flex;align-items:baseline;gap:10px;
+    font-size:14px;color:var(--c-text-soft);
+    line-height: 1.55;
+  }
+  .lead-list li::before{
+    content:"·";color: var(--seed-primary);
+    font-size: 18px;line-height:1;
+    flex-shrink:0;
+  }
+
+  /* ============== 6 Systems ============== */
+  .sys-grid{
+    display:grid;
+    grid-template-columns: repeat(3, minmax(0,1fr));
+    gap: 1px;margin-top: 56px;
+    background: var(--c-divider);
+    border-top: 1px solid var(--c-divider);
+    border-bottom: 1px solid var(--c-divider);
+  }
+  .sys-card{
+    padding: 32px 28px;
+    display:flex;flex-direction:column;gap:14px;min-height:240px;
+    background: var(--c-bg-deep);
+    border-radius: 0;
+    border: none;
+  }
+  .sys-card:hover{ background: color-mix(in srgb, var(--seed-surface) 30%, var(--c-bg-deep)); }
+  .sys-index{
+    font: 500 12px/1 var(--font-en);
+    color: var(--seed-primary);
+    letter-spacing: .14em;
+  }
+  .sys-title{font-size:19px;font-weight:600;letter-spacing:-0.01em;line-height:1.35;color:var(--c-text-strong);margin-top:4px}
+  .sys-desc{color:var(--c-text-soft);font-size:14px;line-height:1.7;flex-grow:1}
+  .sys-meta{
+    display:flex;flex-wrap:wrap;gap:6px 14px;
+    padding-top:14px;margin-top: 4px;
+    color: var(--c-text-muted);font-size: 12.5px;
+    letter-spacing: .02em;
+  }
+  .sys-meta span{ position: relative; }
+  .sys-meta span + span::before{
+    content:"";position:absolute;left:-9px;top:50%;
+    width:2px;height:2px;border-radius:50%;
+    background: var(--c-text-muted);
+    transform: translateY(-50%);
+  }
+
+  /* ============== Motivation Triangle ============== */
+  .tri-wrap{
+    display:grid;grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    gap: clamp(40px, 5vw, 72px); align-items:center;margin-top:56px;
+  }
+  .tri-svg-box{
+    aspect-ratio: 1/1;width:100%;max-width:420px;margin:0 auto;position:relative;
+  }
+  .tri-svg-box svg{width:100%;height:100%}
+  .tri-list{display:flex;flex-direction:column;gap:0}
+  .tri-item{
+    padding: 24px 0;
+    display:flex;gap:24px;align-items:flex-start;
+    border-top: 1px solid var(--c-divider);
+  }
+  .tri-item:last-child{ border-bottom: 1px solid var(--c-divider); }
+  .tri-num{
+    font: 500 13px/1.5 var(--font-en);letter-spacing:.1em;
+    color: var(--seed-primary);
+    flex-shrink:0;
+    min-width: 28px;
+  }
+  .tri-item-body h4{font-size:17px;font-weight:600;letter-spacing:-0.005em;color:var(--c-text-strong)}
+  .tri-item-body p{margin-top:8px;color:var(--c-text-soft);font-size:14px;line-height:1.7}
+
+  /* ============== Metrics bar ============== */
+  .metrics-band{
+    margin-top: 56px;padding: 56px 0 0;
+    border-top: 1px solid var(--c-divider);
+  }
+  .metrics-grid{
+    display:grid;grid-template-columns: repeat(4, minmax(0,1fr));gap: clamp(28px, 4vw, 56px);
+    align-items:flex-start;
+  }
+  .metric{ text-align:left; }
+  .metric-num{
+    font: 500 clamp(44px, 5.4vw, 64px)/1 var(--font-en);
+    color: var(--c-text-strong);
+    letter-spacing: -0.035em;
+  }
+  .metric-num small{ font-size: .45em; margin-left: 4px; font-weight:500; color: var(--seed-primary); vertical-align: top; line-height: 1; }
+  .metric-label{color:var(--c-text-soft);font-size:14px;font-weight:500;margin-top:14px}
+  .metric-note{color:var(--c-text-muted);font-size:12px;margin-top:6px;letter-spacing:.02em;line-height:1.5}
+  .metrics-footnote{
+    margin-top: 32px; padding-top: 20px;
+    border-top: 1px solid var(--c-divider);
+    font-size: 12px; color: var(--c-text-muted);
+    letter-spacing: .02em;
+  }
+
+  /* ============== Partners ============== */
+  .partner-card{
+    padding: 40px 0;display:flex;align-items:center;gap:clamp(28px, 5vw, 56px);margin-top:48px;
+    flex-wrap:wrap;
+    border-top: 1px solid var(--c-divider);
+    border-bottom: 1px solid var(--c-divider);
+  }
+  .partner-meta{display:flex;flex-direction:column;gap:8px;min-width:240px}
+  .partner-meta .label{font-size:11px;color:var(--c-text-muted);letter-spacing:.22em;text-transform:uppercase}
+  .partner-meta .cn{font-size:18px;color:var(--c-text-strong);font-weight:500;letter-spacing:-0.005em}
+  .partner-meta .en{font-size:12px;color:var(--c-text-muted);letter-spacing:.06em}
+  .partner-promise{flex:1;min-width:280px;padding-left:clamp(0px,4vw,32px);border-left: 1px solid var(--c-divider)}
+  @media (max-width: 720px){ .partner-promise{ border-left: none; padding-left: 0; padding-top: 20px; border-top: 1px solid var(--c-divider); width:100% } }
+  .partner-promise .cn{font-size:15px;color:var(--c-text-soft);line-height:1.7}
+  .partner-promise .note{
+    display:inline-block;margin-top:10px;font-size:13px;
+    color: var(--seed-primary);font-weight:500;
+  }
+
+  /* ============== Demo Form ============== */
+  .demo-grid{
+    display:grid;grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);gap:clamp(28px, 4vw, 56px);
+    margin-top: 48px;align-items: stretch;
+  }
+  .demo-side{display:flex;flex-direction:column;gap:24px;justify-content:center}
+  .demo-promise{display:flex;flex-direction:column;gap:18px;margin-top:8px}
+  .demo-promise-item{display:flex;align-items:flex-start;gap:14px}
+  .demo-check{
+    width:32px;height:32px;border-radius:10px;flex-shrink:0;
+    background: color-mix(in srgb,var(--seed-primary) 14%, transparent);
+    border: 1px solid color-mix(in srgb,var(--seed-primary) 24%, transparent);
+    display:flex;align-items:center;justify-content:center;color:var(--seed-primary);
+  }
+  .demo-promise-item h4{font-size:15px;font-weight:600;color:var(--c-text-strong)}
+  .demo-promise-item p{font-size:13px;color:var(--c-text-soft);margin-top:4px;line-height:1.55}
+
+  .demo-form-card{ padding: clamp(24px, 3vw, 36px); }
+  .form-title{font-size:18px;font-weight:700;color:var(--c-text-strong)}
+  .form-sub{font-size:13px;color:var(--c-text-muted);margin-top:6px;letter-spacing:.06em}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+  .field{display:flex;flex-direction:column;gap:8px}
+  .field.full{grid-column: 1 / -1}
+  .field label{font-size:12px;color:var(--c-text-muted);letter-spacing:.08em;text-transform:uppercase;font-weight:500}
+  .field input,.field textarea{
+    width:100%;
+    padding: 12px 0 10px;
+    border-bottom: 1px solid var(--c-input-line);
+    color: var(--c-text-strong);
+    font-size: 15px;
+    transition: border-color .2s ease, box-shadow .2s ease;
+  }
+  .field textarea{resize:vertical;min-height:88px;padding: 12px 0}
+  .field input::placeholder,.field textarea::placeholder{color: color-mix(in srgb, var(--seed-fg) 42%, transparent)}
+  .field input:focus,.field textarea:focus{
+    border-bottom-color: var(--c-input-line-focus);
+    box-shadow: 0 1px 0 0 var(--c-input-line-focus);
+  }
+  .form-submit{margin-top:26px;width:100%}
+  .form-disclaimer{
+    margin-top:14px;font-size:12px;color:var(--c-text-muted);text-align:center;line-height:1.6;
+  }
+
+  /* ============== Footer ============== */
+  .footer{
+    border-top: 1px solid var(--c-divider);
+    padding: 56px 0 36px;
+    margin-top: clamp(60px, 8vw, 100px);
+    background: linear-gradient(to bottom, transparent, color-mix(in srgb,#000 30%, transparent));
+  }
+  .footer-grid{
+    display:grid;grid-template-columns: 1.4fr 1fr 1fr 1fr;gap: 32px;
+  }
+  .footer-brand .brand{margin-bottom:14px}
+  .footer-tagline{color:var(--c-text-soft);font-size:13px;line-height:1.6;max-width:280px}
+  .footer-col h5{font-size:12px;color:var(--c-text-muted);letter-spacing:.18em;text-transform:uppercase;font-weight:500;margin-bottom:14px}
+  .footer-col ul{display:flex;flex-direction:column;gap:10px}
+  .footer-col a{font-size:13px;color:var(--c-text-soft);transition: color .2s ease}
+  .footer-col a:hover{color:var(--seed-primary)}
+  .footer-bottom{
+    margin-top: 44px;padding-top: 22px;
+    border-top: 1px solid var(--c-divider);
+    display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;
+    font-size:12px;color:var(--c-text-muted);letter-spacing:.05em;
+  }
+  .footer-bottom .icp-note{color: color-mix(in srgb,var(--seed-muted) 80%, var(--seed-primary) 20%)}
+
+  /* ============== Toast ============== */
+  .toast{
+    position: fixed;left:50%;bottom:32px;transform: translateX(-50%) translateY(20px);
+    padding: 14px 22px;border-radius: 12px;
+    background: color-mix(in srgb, var(--seed-surface) 92%, var(--seed-primary) 4%);
+    border: 1px solid color-mix(in srgb,var(--seed-primary) 30%, transparent);
+    color: var(--c-text-strong);font-size:14px;
+    box-shadow: 0 24px 60px rgba(0,0,0,.5), 0 0 0 1px rgba(255,255,255,.04) inset;
+    z-index: 200;opacity:0;pointer-events:none;
+    transition: opacity .25s ease, transform .25s ease;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    display:flex;align-items:center;gap:10px;
+  }
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0);pointer-events:auto}
+  .toast-dot{width:8px;height:8px;border-radius:50%;background:var(--seed-primary);box-shadow:0 0 12px var(--c-glow-primary)}
+
+  /* Mobile bottom CTA */
+  .mobile-sticky-cta{
+    display:none;position:fixed;bottom:0;left:0;right:0;z-index:60;
+    padding: 12px 16px calc(12px + env(safe-area-inset-bottom,0px));
+    background: linear-gradient(to top, color-mix(in srgb,var(--seed-bg) 95%, transparent), transparent);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-top: 1px solid var(--c-divider);
+  }
+  .mobile-sticky-cta .btn{width:100%}
+
+  /* ============== Responsive ============== */
+  @media (max-width: 1023px){
+    .sys-grid{ grid-template-columns: repeat(2, minmax(0,1fr)); }
+    .lead-grid{ grid-template-columns: repeat(3, minmax(0,1fr)); }
+    .lead-card{ padding: 28px 22px; }
+    .lead-title{ font-size: 20px; }
+    .hero-kpi-strip{ grid-template-columns: repeat(4, minmax(0,1fr)); }
+    .footer-grid{ grid-template-columns: 1fr 1fr; }
+    .metrics-grid{ grid-template-columns: repeat(2, minmax(0,1fr)); row-gap: 40px; }
+  }
+
+  @media (max-width: 768px){
+    :root{ --seed-radius: 14px; --section-pad-y: clamp(56px, 12vw, 88px); }
+    .nav-links{display:none}
+    .nav-cta .btn:not(.nav-burger){ display:none }
+    .nav-burger{display:inline-flex}
+    .nav.menu-open .nav-links{
+      display:flex;flex-direction:column;gap:4px;
+      position:absolute;top:100%;left:0;right:0;
+      padding: 12px 20px 18px;
+      background: color-mix(in srgb,var(--seed-bg) 92%, transparent);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--c-divider);
+    }
+    .nav.menu-open .nav-links a{padding:12px 14px}
+
+    .hero{ padding-top: 40px; padding-bottom: 60px; }
+    .hero-cta .btn{ flex: 1; }
+    .hero-kpi-strip{ grid-template-columns: repeat(2, minmax(0,1fr)); gap: 24px 0; padding-top: 24px; }
+    .kpi-cell{ padding: 0 16px; }
+    .kpi-cell:nth-child(3){ border-left: none; padding-left: 0; }
+    .lead-grid{ grid-template-columns: 1fr; }
+    .lead-card{ padding: 28px 0; }
+    .demo-grid{ grid-template-columns: 1fr; }
+    .sys-grid{ grid-template-columns: 1fr; }
+    .tri-wrap{ grid-template-columns: 1fr; }
+    .tri-svg-box{max-width: 320px}
+
+    .form-row{grid-template-columns: 1fr}
+
+    .footer-grid{ grid-template-columns: 1fr; gap: 24px; }
+    .footer-bottom{ flex-direction: column; align-items: flex-start; }
+
+    .mobile-sticky-cta{display:block}
+    main{ padding-bottom: 88px; }
+    .footer{ padding-bottom: calc(36px + 88px); }
+  }
+
+  @media (max-width: 480px){
+    .hero-kpi-strip{ grid-template-columns: 1fr 1fr; }
+    .metrics-grid{ grid-template-columns: 1fr 1fr; gap: 28px; }
+    .partner-card{padding: 32px 0}
+    .bg-grid{ background-size: 60px 60px; opacity: .5; }
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    /* 仅关闭装饰动画，保持功能交互 transition */
+    .nav, .nav-burger span, .nav-burger span::before, .nav-burger span::after { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============== Background Stage ============== -->
+<div class="bg-stage" aria-hidden="true">
+  <div class="bg-base"></div>
+  <div class="bg-grid"></div>
+  <div class="bg-orb a"></div>
+</div>
+
+<!-- ============== NAV ============== -->
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#nav" class="brand" aria-label="返回顶部 · 成都智千里科技有限公司 · 数智化增长引擎">
+      <span class="brand-mark" aria-hidden="true">
+        <!-- 三色环 LOGO：ZQIANLI 品牌标准（蓝/橙/青三段同环弧） -->
+        <svg viewBox="0 0 40 40" role="img" aria-label="ZQIANLI Logo">
+          <title>ZQIANLI</title>
+          <g fill="none" stroke-width="4.4" stroke-linecap="round">
+            <path d="M 8.69 8.69 A 16 16 0 0 1 31.31 8.69" stroke="#3BA0E6"/>
+            <path d="M 35.45 15.86 A 16 16 0 0 1 24.14 35.45" stroke="#F5A524"/>
+            <path d="M 15.86 35.45 A 16 16 0 0 1 4.55 15.86" stroke="#6DBCF2"/>
+          </g>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-cn">智千里，让 AI 赋能制造！</span>
+        <span class="brand-en">Cognovate · Empowering Manufacturing with AI</span>
+      </span>
+    </a>
+    <nav class="nav-links" id="nav-links" aria-label="主导航">
+      <a href="#leadership">为什么选我们</a>
+      <a href="#systems">六大 AI 系统</a>
+      <a href="#motivation">员工自驱模型</a>
+      <a href="#metrics">客户能拿到的数</a>
+      <a href="#partners">合作模式</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="/ui-workshop" class="btn btn-ghost">UI 工坊</a>
+      <a href="/login" target="_top" class="btn btn-primary">登陆</a>
+      <button class="nav-burger" aria-label="打开菜单" aria-expanded="false" aria-controls="nav-links"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ============== HERO ============== -->
+<section class="hero container">
+  <div class="hero-grid">
+    <div class="hero-text">
+      <span class="eyebrow hero-eyebrow">
+        <span style="font-size:17px">玻璃加工行业</span> · 首个全链路 AI 智能管理系统
+      </span>
+      <h1 class="hero-title">
+        <span class="line">AI 只是工具，</span>
+        <span class="line"><span class="accent">利润</span>，才是目的</span>
+      </h1>
+      <p class="hero-lead">
+        AI is just a tool. Profit is the goal.
+      </p>
+
+      <div class="hero-cta">
+        <a href="/login?mode=register" class="btn btn-primary btn-lg">立即免费试用</a>
+        <a href="#systems" class="btn btn-ghost btn-lg">先看 AI 都能做什么</a>
+      </div>
+
+      <div class="hero-trust">
+        <span class="hero-trust-dot" aria-hidden="true"></span>
+        <span><strong>行业首个全链路 AI 智能管理系统</strong>　覆盖从下单到售后的整条业务链路</span>
+      </div>
+    </div>
+
+    <div class="hero-kpi-strip" aria-label="客户能拿到的数">
+      <div class="kpi-cell">
+        <div class="kpi-num">90<small>%</small></div>
+        <div class="kpi-label">下单工作量直降</div>
+      </div>
+      <div class="kpi-cell">
+        <div class="kpi-num">99<small>%</small></div>
+        <div class="kpi-label">订单按时交付</div>
+      </div>
+      <div class="kpi-cell">
+        <div class="kpi-num">65<small>%</small></div>
+        <div class="kpi-label">辅料浪费砍掉</div>
+      </div>
+      <div class="kpi-cell">
+        <div class="kpi-num">30<small>%</small></div>
+        <div class="kpi-label">同样的人多干 3 成</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== Leadership ============== -->
+<section class="section container" id="leadership">
+  <span class="eyebrow">Three Leadership Advantages</span>
+  <h2 class="section-title">行业再冷，<span class="accent">三条领先线</span>同时拿下</h2>
+  <p class="section-lead">
+    传统软件公司卖的是功能。我们做的是一件事——用全方位的数字化升级，回答玻璃加工厂老板最该回答的三个问题：成本怎么领先？服务怎么领先？管理怎么领先？
+  </p>
+
+  <div class="lead-grid">
+    <article class="lead-card">
+      <div class="lead-headline">只要成本领先，就无惧行业寒冬</div>
+      <h3 class="lead-title">成本领先</h3>
+      <ul class="lead-list">
+        <li>材料损耗成本压下来</li>
+        <li>生产加工成本压下来</li>
+        <li>客户服务成本压下来</li>
+        <li>经营管理成本压下来</li>
+      </ul>
+    </article>
+
+    <article class="lead-card">
+      <div class="lead-headline">只要服务领先，就不愁没有订单</div>
+      <h3 class="lead-title">服务领先</h3>
+      <ul class="lead-list">
+        <li>交货准时率</li>
+        <li>价格竞争力</li>
+        <li>服务满意度</li>
+        <li>质量稳定性</li>
+      </ul>
+    </article>
+
+    <article class="lead-card">
+      <div class="lead-headline">只要管理领先，才可发展壮大</div>
+      <h3 class="lead-title">管理领先</h3>
+      <ul class="lead-list">
+        <li>执行不打折</li>
+        <li>协同不卡壳</li>
+        <li>管理不费神</li>
+        <li>事事不求人</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<!-- ============== Six Systems ============== -->
+<section class="section container" id="systems">
+  <span class="eyebrow">Six Systems · One Growth Engine</span>
+  <h2 class="section-title">六大系统，<span class="accent">承载三条领先线</span></h2>
+  <p class="section-lead">
+    行业首个全链路 AI——从客户下单、AI 录单、智能裁切、生产排程到员工激励与老板看板，一条 AI 主线串到底，环环相扣，每一段都能拿出数据说话。
+  </p>
+
+  <div class="sys-grid">
+    <article class="sys-card">
+      <div class="sys-index">01</div>
+      <h3 class="sys-title">一站式智能客户端</h3>
+      <p class="sys-desc">行业首个一站式客户端：终端客户自己完成下单、查单、对账、付款。降本增效的同时，还把服务体验拉到行业顶部。</p>
+      <div class="sys-meta"><span>办公室工作 −80%</span><span>服务效率 +70%</span></div>
+    </article>
+
+    <article class="sys-card">
+      <div class="sys-index">02</div>
+      <h3 class="sys-title">AI 智能订单系统</h3>
+      <p class="sys-desc">截图、PDF、Excel、微信文字，AI 自动识别并录入，多种单据格式通吃。每天 1 人 1 小时，搞定一整天的下单工作。</p>
+      <div class="sys-meta"><span>订单处理工作量 −90%</span><span>下单工作 −70%</span></div>
+    </article>
+
+    <article class="sys-card">
+      <div class="sys-index">03</div>
+      <h3 class="sys-title">AI 智能裁切优化系统</h3>
+      <p class="sys-desc">AI 加持自动排版，杜绝原片浪费。辅料合理用量 AI 帮你算，与实际用量对比纳入考核，浪费一目了然。</p>
+      <div class="sys-meta"><span>原片优化率 +2–5%</span><span>辅料浪费率 −65%</span></div>
+    </article>
+
+    <article class="sys-card">
+      <div class="sys-index">04</div>
+      <h3 class="sys-title">AI 智能生产管理系统</h3>
+      <p class="sys-desc">AI 厂长助理：物料齐备分析提前预警、工程单自动预优化、排产高效顺畅。让交期、产能、能耗同时往好里走。</p>
+      <div class="sys-meta"><span>交期准时率 99%</span><span>产能 +30%</span><span>能耗浪费 −80%</span></div>
+    </article>
+
+    <article class="sys-card">
+      <div class="sys-index">05</div>
+      <h3 class="sys-title">智能员工激励系统</h3>
+      <p class="sys-desc">「人」不用管也能干劲十足。实时量化数据 + 正向激励 + 负向约束三力合一，把每个员工变成自驱永动机。</p>
+      <div class="sys-meta"><span>自驱执行</span><span>实时量化</span><span>当天看见奖罚</span></div>
+    </article>
+
+    <article class="sys-card">
+      <div class="sys-index">06</div>
+      <h3 class="sys-title">智能数据分析系统</h3>
+      <p class="sys-desc">实时、可信、全面、细致。即使不去厂里，老板也能明察秋毫、掌控全局——「事」不用盯也一目了然。</p>
+      <div class="sys-meta"><span>实时</span><span>可信</span><span>全面</span><span>细致</span></div>
+    </article>
+  </div>
+</section>
+
+<!-- ============== Motivation Triangle ============== -->
+<section class="section container" id="motivation">
+  <span class="eyebrow">Employee Self-Drive Model</span>
+  <h2 class="section-title">数字化员工激励<span class="accent">三角模型</span></h2>
+  <p class="section-lead">
+    「人」不用管，也能干劲十足；「事」不用盯，也能一目了然。三股力量合一，把每一个员工变成自驱永动机。
+  </p>
+
+  <div class="tri-wrap">
+    <div class="tri-svg-box" aria-hidden="true">
+      <svg viewBox="0 0 360 340" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="180,50 320,288 40,288"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-opacity="0.35"
+                 stroke-width="1"
+                 stroke-linejoin="round"
+                 style="color: var(--seed-primary)"/>
+        <circle cx="180" cy="50" r="3.5" style="fill: var(--seed-primary)"/>
+        <circle cx="320" cy="288" r="3.5" style="fill: var(--seed-primary)"/>
+        <circle cx="40" cy="288" r="3.5" style="fill: var(--seed-primary)"/>
+
+        <g font-family="PingFang SC, sans-serif" style="fill: var(--seed-fg)">
+          <text x="180" y="32" text-anchor="middle" font-size="13" font-weight="500">实时、量化数据</text>
+          <text x="328" y="312" text-anchor="middle" font-size="13" font-weight="500">胡萝卜（正向激励）</text>
+          <text x="32" y="312" text-anchor="middle" font-size="13" font-weight="500">大棒（负向约束）</text>
+        </g>
+        <text x="180" y="185" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="12" style="fill: var(--seed-muted)">员工自驱永动机</text>
+      </svg>
+    </div>
+
+    <div class="tri-list">
+      <div class="tri-item">
+        <div class="tri-num">01</div>
+        <div class="tri-item-body">
+          <h4>执行不打折 · 端到端全流程管理</h4>
+          <p>从订单到工序到出货，每一步都被系统记录、跟踪、回溯。谁干的、干得怎样，明明白白——执行环节不再有「打折空间」。</p>
+        </div>
+      </div>
+      <div class="tri-item">
+        <div class="tri-num">02</div>
+        <div class="tri-item-body">
+          <h4>协同不卡壳 · AI 替代复杂工作</h4>
+          <p>优化、排产、报价、统计、管理、调度——这些最容易吵架、最容易出错的环节，全部交给 AI 自动跑。人省下力气，去干真正创造价值的事。</p>
+        </div>
+      </div>
+      <div class="tri-item">
+        <div class="tri-num">03</div>
+        <div class="tri-item-body">
+          <h4>事事不求人 · 明察秋毫，掌控全局</h4>
+          <p>实时、可信、全面、细致的数据视图，让管理者即便不在厂里，也能一目了然。事不用追着问，结果自己摆在眼前。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== Metrics Band ============== -->
+<section class="section container" id="metrics">
+  <span class="eyebrow">Quantified Outcomes</span>
+  <h2 class="section-title">这些数字，<span class="accent">就是真金白银</span></h2>
+  <p class="section-lead">软件买回家不是摆设。下面这些数，就是我们对玻璃加工企业的承诺——一年下来，账上会知道。</p>
+
+  <div class="metrics-band">
+    <div class="metrics-grid">
+      <div class="metric">
+        <div class="metric-num">90<small>%</small></div>
+        <div class="metric-label">订单处理工作量直降</div>
+        <div class="metric-note">AI 智能订单系统</div>
+      </div>
+      <div class="metric">
+        <div class="metric-num">99<small>%</small></div>
+        <div class="metric-label">交期准时率</div>
+        <div class="metric-note">AI 智能生产管理系统</div>
+      </div>
+      <div class="metric">
+        <div class="metric-num">65<small>%</small></div>
+        <div class="metric-label">辅料浪费率下降</div>
+        <div class="metric-note">AI 智能裁切优化系统</div>
+      </div>
+      <div class="metric">
+        <div class="metric-num">80<small>%</small></div>
+        <div class="metric-label">办公室工作减少</div>
+        <div class="metric-note">一站式智能客户端</div>
+      </div>
+    </div>
+    <div class="metrics-footnote">以上为典型客户的目标收益区间，最终以你自己工厂的实际产线为准——演示时我们用你的真实数据算给你看。</div>
+  </div>
+</section>
+
+<!-- ============== Partners ============== -->
+<section class="section container" id="partners">
+  <span class="eyebrow">Win-Win Partnership</span>
+  <h2 class="section-title">小投入，<span class="accent">高回报</span></h2>
+  <p class="section-lead">不是卖一套软件就走人，而是建立长期可持续的双赢合作关系。我们和你一起，把这套 AI 长在你的工厂里。</p>
+
+  <div class="partner-card">
+    <div class="partner-meta">
+      <span class="label">Our Promise</span>
+      <span class="cn">行业首个全链路 AI 智能管理系统</span>
+      <span class="en">First Full-Chain AI System for Glass Processing</span>
+    </div>
+    <div class="partner-promise">
+      <div class="cn">从下单到售后整条业务链路，一套 AI 贯穿到底。无论工厂规模大小，先用小投入跑起来，再随着业务一起长大——你赚到，我们才赚到。</div>
+      <span class="note">建立长期可持续的双赢合作关系</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============== Demo Form ============== -->
+<section class="section container" id="demo">
+  <span class="eyebrow">Book a Live Demo</span>
+  <h2 class="section-title">先看一遍，<span class="accent">再决定要不要</span></h2>
+  <p class="section-lead">告诉我们工厂多大、最头疼哪一段，30 分钟我们用真实场景演示给你看——不收费，不绕弯子，看完就知道值不值。</p>
+
+  <div class="demo-grid">
+    <div class="demo-side">
+      <ul class="demo-promise">
+        <li class="demo-promise-item">
+          <span class="demo-check" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12L10 17L20 7"/></svg>
+          </span>
+          <div>
+            <h4>30 分钟一对一演示</h4>
+            <p>行业老手亲自上阵，结合你工厂的真实流程一段段讲，听不懂当场问。</p>
+          </div>
+        </li>
+        <li class="demo-promise-item">
+          <span class="demo-check" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12L10 17L20 7"/></svg>
+          </span>
+          <div>
+            <h4>免费一份《工厂体检报告》</h4>
+            <p>从订单、裁切、生产、激励、数据 6 个环节，告诉你哪里最有油水可挤。</p>
+          </div>
+        </li>
+        <li class="demo-promise-item">
+          <span class="demo-check" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12L10 17L20 7"/></svg>
+          </span>
+          <div>
+            <h4>工程师陪你上线，不放手</h4>
+            <p>部署方式你说了算。培训、调优、复盘全程跟着，不会让你自己摸黑。</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <form class="demo-form-card glass" id="demoForm" novalidate>
+      <div class="form-title">留个电话，1 个工作日内有人主动联系你</div>
+      <div class="form-sub">不群发、不打骚扰电话——我们和你一样讨厌这个。</div>
+
+      <div class="form-row">
+        <div class="field">
+          <label for="f-company">公司名称</label>
+          <input id="f-company" name="company" type="text" required placeholder="如：成都某某玻璃科技有限公司" />
+        </div>
+        <div class="field">
+          <label for="f-name">联系人姓名</label>
+          <input id="f-name" name="name" type="text" required placeholder="如：王厂长" />
+        </div>
+        <div class="field">
+          <label for="f-phone">联系电话</label>
+          <input id="f-phone" name="phone" type="tel" required pattern="[0-9\-\s]{7,}" placeholder="如：138 0000 0000" />
+        </div>
+        <div class="field">
+          <label for="f-scale">工厂规模</label>
+          <input id="f-scale" name="scale" type="text" placeholder="如：年产能 100 万㎡ / 80 人" />
+        </div>
+        <div class="field full">
+          <label for="f-note">想了解的方向（可选）</label>
+          <textarea id="f-note" name="note" placeholder="如：希望先了解 AI 裁切优化与生产管理"></textarea>
+        </div>
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-lg form-submit">
+        现在预约 · 看一次再决定
+      </button>
+      <p class="form-disclaimer">本页面仅作设计演示，提交不会真正发送。真实预约请联系 contact@cognovate.cn 或拨打官网公布的咨询电话。</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ============== Footer ============== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <!-- 三色环 LOGO：同一圆环由蓝/橙/青三段弧拼合 -->
+            <svg viewBox="0 0 40 40" role="img" aria-label="ZQIANLI Logo">
+              <title>ZQIANLI</title>
+              <g fill="none" stroke-width="4.4" stroke-linecap="round">
+                <path d="M 8.69 8.69 A 16 16 0 0 1 31.31 8.69" stroke="#3BA0E6"/>
+                <path d="M 35.45 15.86 A 16 16 0 0 1 24.14 35.45" stroke="#F5A524"/>
+                <path d="M 15.86 35.45 A 16 16 0 0 1 4.55 15.86" stroke="#6DBCF2"/>
+              </g>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-cn">成都智千里科技有限公司</span>
+            <span class="brand-en">Cognovate Technology · Chengdu</span>
+          </span>
+        </div>
+        <p class="footer-tagline">以智能驱动效率，以效率智行千里 · 让玻璃加工厂老板，过上不操心的日子</p>
+      </div>
+
+      <div class="footer-col">
+        <h5>解决方案</h5>
+        <ul>
+          <li><a href="#leadership">为什么选我们</a></li>
+          <li><a href="#systems">六大 AI 系统</a></li>
+          <li><a href="#motivation">员工自驱模型</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>资源</h5>
+        <ul>
+          <li><a href="#metrics">客户能拿到的数</a></li>
+          <li><a href="#partners">合作模式</a></li>
+          <li><a href="#demo">免费预约演示</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>联系</h5>
+        <ul>
+          <li><a href="https://www.cognovate.cn" rel="noopener">www.cognovate.cn</a></li>
+          <li><a href="mailto:contact@cognovate.cn">contact@cognovate.cn</a></li>
+          <li><span style="color:var(--c-text-muted)">玻璃加工行业首个全链路 AI</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 成都智千里科技有限公司 · Cognovate Technology Co., Ltd.</span>
+      <span class="icp-note">蜀ICP备 XXXXXXXX 号-1（占位 · 上线后补全）</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Mobile sticky CTA -->
+<div class="mobile-sticky-cta" aria-hidden="false">
+  <a href="/login?mode=register" class="btn btn-primary btn-lg">立即免费试用</a>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast" role="status" aria-live="polite">
+  <span class="toast-dot" aria-hidden="true"></span>
+  <span id="toastMsg">收到啦！我们 1 个工作日内会主动联系你，准备好聊真问题。</span>
+</div>
+
+<script>
+  // 导航滚动效果（scroll > 24px 添加 .is-scrolled）
+  var nav = document.getElementById('nav');
+  function onScroll(){
+    if (window.scrollY > 24) nav.classList.add('is-scrolled');
+    else nav.classList.remove('is-scrolled');
+  }
+  document.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // 汉堡菜单开合（同步 aria-expanded / aria-label）
+  var burger = document.querySelector('.nav-burger');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('menu-open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '关闭菜单' : '打开菜单');
+  });
+  // 点击导航链接后自动收起菜单
+  document.querySelectorAll('.nav-links a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('menu-open');
+      burger.setAttribute('aria-expanded', 'false');
+      burger.setAttribute('aria-label', '打开菜单');
+    });
+  });
+
+  // 表单提交 → Toast（不发送任何请求）
+  var form = document.getElementById('demoForm');
+  var toast = document.getElementById('toast');
+  var toastMsg = document.getElementById('toastMsg');
+  var toastTimer;
+  function showToast(msg){
+    toastMsg.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 3600);
+  }
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var data = new FormData(form);
+    if (!data.get('company') || !data.get('name') || !data.get('phone')) {
+      showToast('请先把公司、姓名和电话填一下，方便我们找到你。');
+      return;
+    }
+    showToast('收到啦！我们 1 个工作日内会主动联系你，准备好聊真问题。');
+    form.reset();
+  });
+</script>
+</body>
+</html>

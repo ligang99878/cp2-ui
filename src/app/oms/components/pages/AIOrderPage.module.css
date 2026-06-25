@@ -1,0 +1,95 @@
+.styled {
+  width: 9px;
+  flex-shrink: 0;
+  cursor: col-resize;
+  position: relative;
+  z-index: 1;
+}
+
+.styled2 {
+  position: absolute;
+  left: 4px;
+  top: 0;
+  width: 1px;
+  height: 100%;
+  background: var(--border-subtle);
+}
+
+.flexCol {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-01);
+}
+
+.rounded {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: var(--text-disabled);
+}
+
+.flexCol2 {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 720px;
+  min-height: 0;
+}
+
+.flexCol3 {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+}
+
+.flexAlign {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid var(--border-default, #e5e6eb);
+}
+
+.styled3 {
+  flex: 1;
+  min-width: 0;
+}
+
+.flexRow {
+  display: flex;
+  gap: var(--spacing-03);
+  flex-shrink: 0;
+  padding: 0 var(--spacing-04);
+}
+
+.flexRow2 {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}
+
+.flexCol4 {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.flexCol5 {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin: 6px;
+  overflow: hidden;
+  min-height: 0;
+}
+
+.flexRow3 {
+  display: flex;
+  flex-grow: 1;
+  background-color: var(--background);
+  min-height: 0;
+}

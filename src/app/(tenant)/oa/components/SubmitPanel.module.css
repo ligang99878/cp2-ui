@@ -1,0 +1,102 @@
+.submitPanel {
+  display: flex;
+  flex-direction: column;
+  background: #fff; /* 单一白色容器 */
+  border-radius: 8px;
+  padding: 20px;
+}
+
+/* 分组容器 - 去除独立卡片样式 */
+.groupCard {
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  margin-bottom: 24px; /* 分组之间的间距 */
+}
+
+.groupCard:last-child {
+  margin-bottom: 0;
+}
+
+.groupHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+  padding-left: 0;
+}
+
+.groupHeaderBar {
+  width: 6px; /* 原 4px → 6px，增强视觉引导 */
+  height: 20px;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+
+.groupIcon {
+  font-size: var(--font-size-body-lg);
+  display: flex;
+  align-items: center;
+}
+
+.groupTitle {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary, rgba(0, 0, 0, 0.88));
+}
+
+.subTypeGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 12px; /* 子项之间的间距 */
+}
+
+.subTypeCard {
+  cursor: pointer;
+  border: 1px solid #e8e8e8 !important; /* 用线条代替阴影 */
+  border-radius: 4px !important;
+  transition: all 0.2s ease;
+  background: #fff;
+  position: relative;
+}
+
+/* hover 反馈 - 边框变色，无阴影 */
+.subTypeCard:hover {
+  border-color: #1890ff !important;
+  background: #f0f5ff;
+}
+
+.subTypeCard:hover .subTypeIcon {
+  transform: scale(1.15); /* 图标放大效果 */
+}
+
+.subTypeCard :global(.ant-card-body) {
+  padding: 16px;
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.subTypeCardInner {
+  display: flex;
+  flex-direction: column; /* 图标在上，文字在下 */
+  align-items: center;
+  gap: 6px;
+  text-align: center;
+}
+
+.subTypeIcon {
+  font-size: 24px; /* 精致图标尺寸 */
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8px;
+  transition: all 0.2s ease;
+}
+
+.subTypeLabel {
+  font-size: var(--font-size-heading-02);
+  font-weight: 500;
+  white-space: nowrap;
+}

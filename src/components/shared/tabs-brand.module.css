@@ -1,0 +1,10 @@
+/**
+ * Tabs 品牌色样式（tabs-brand CSS Module）
+ *
+ * ⚠️ DEPRECATED（已废弃）：视觉效果已全部迁移至 theme.ts Tabs 组件 token。
+ * - inkBarColor → dt.interactive
+ * - itemSelectedColor → dt.interactive
+ * - itemHoverColor → dt.brand40
+ * 此文件不再包含任何 :global 覆盖规则，保留仅为兼容过渡期 import，
+ * 所有使用方请移除对此文件的 import 和 className 引用。
+ */

@@ -1,0 +1,8 @@
+.form {
+  margin-top: var(--spacing-05);
+}
+
+.monoTextarea {
+  font-family: var(--font-mono, monospace);
+  font-size: var(--font-size-caption);
+}

@@ -1,0 +1,8 @@
+.drawerFooter {
+  display: flex;
+  gap: var(--spacing-04);
+}
+
+.footerBtn {
+  flex: 1;
+}

@@ -1,0 +1,32 @@
+.weight600 {
+  font-size: var(--grid-font-size);
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: var(--spacing-02);
+}
+
+.colored3 {
+  font-size: var(--font-size-caption);
+  color: var(--text-placeholder);
+  line-height: var(--line-height-body);
+}
+
+.padded {
+  flex: 1;
+  overflow: auto;
+  padding: 0 var(--spacing-03) var(--spacing-05);
+}
+
+.styled {
+  background: transparent;
+  font-family: var(--font-family);
+}
+
+.w220 {
+  width: 220px;
+}
+
+.weight6002 {
+  color: var(--support-error);
+  font-weight: 600;
+}

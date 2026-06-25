@@ -1,0 +1,163 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.searchInput {
+  margin-bottom: var(--spacing-03);
+}
+
+/* ── 标准工艺行 ── */
+.stepRow {
+  padding: var(--spacing-03) 0;
+  border-bottom: 1px solid var(--ant-color-border-secondary, var(--layer-01, #f0f0f0));
+}
+
+.stepRowDisabled {
+  composes: stepRow;
+  opacity: 0.45;
+}
+
+.stepHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+}
+
+.stepSequence {
+  font-size: var(--font-size-caption);
+  min-width: 18px;
+  text-align: center;
+}
+
+.requiredTag {
+  margin: 0;
+  font-size: 10px;
+  line-height: 18px;
+  padding: 0 var(--spacing-02);
+  color: var(--ant-color-primary, var(--blue-60, #1677ff));
+  background: var(--ant-color-primary-bg, var(--blue-10, #e6f4ff));
+  border-color: var(--ant-color-primary-border, var(--blue-30, #91caff));
+}
+
+.stepName {
+  font-size: var(--font-size-body);
+  min-width: 48px;
+}
+
+.stepNameDisabled {
+  composes: stepName;
+  text-decoration: line-through;
+}
+
+.operationSelect {
+  width: 100px;
+}
+
+.expandBtn {
+  margin-left: auto;
+  font-size: var(--font-size-caption);
+  color: var(--ant-color-text-tertiary, var(--text-placeholder, #8c8c8c));
+  padding: 0 var(--spacing-02);
+}
+
+/* ── 参数区 ── */
+.paramArea {
+  margin-top: 6px;
+  padding-left: 46px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-02);
+}
+
+.paramRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.paramName {
+  font-size: var(--font-size-caption);
+  min-width: 70px;
+  color: var(--ant-color-text-secondary, var(--text-secondary, var(--text-secondary, #595959)));
+}
+
+.paramDefault {
+  font-size: 11px;
+  min-width: 50px;
+}
+
+.paramArrow {
+  font-size: 11px;
+}
+
+.paramInputNumber {
+  width: 80px;
+}
+
+.paramUnit {
+  width: 40px;
+  text-align: center;
+  pointer-events: none;
+}
+
+.paramSelectEnum {
+  width: 100px;
+}
+
+.paramInputText {
+  width: 100px;
+}
+
+.overrideBtn {
+  font-size: var(--font-size-caption);
+  padding: 0;
+}
+
+/* ── 新增工艺行 ── */
+.addedStepRow {
+  padding: var(--spacing-03) 0;
+  border-bottom: 1px solid var(--ant-color-border-secondary, var(--layer-01, #f0f0f0));
+  border-left: 3px solid var(--ant-cyan-6, var(--support-success, #13c2c2));
+  padding-left: var(--spacing-03);
+}
+
+.addedStepHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+}
+
+.addedSequence {
+  font-size: var(--font-size-caption);
+  min-width: 18px;
+  text-align: center;
+}
+
+.addedTag {
+  margin: 0;
+  font-size: 10px;
+  line-height: 18px;
+  padding: 0 var(--spacing-02);
+  color: var(--ant-cyan-6, var(--support-success, #13c2c2));
+  background: var(--ant-cyan-1, var(--support-success-bg, #e6fffb));
+  border-color: var(--ant-cyan-3, #87e8de);
+}
+
+.addedName {
+  font-size: var(--font-size-body);
+}
+
+.addedLabel {
+  font-size: var(--font-size-caption);
+}
+
+.insertSelect {
+  width: 100px;
+}
+
+/* ── 底部添加按钮 ── */
+.addStepBtn {
+  margin-top: var(--spacing-03);
+}

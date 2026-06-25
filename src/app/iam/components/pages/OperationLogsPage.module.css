@@ -1,0 +1,13 @@
+.styled {
+  font-family: monospace;
+  font-size: var(--font-size-caption);
+}
+
+.flexCol {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  min-width: 0;
+  height: 100%;
+}

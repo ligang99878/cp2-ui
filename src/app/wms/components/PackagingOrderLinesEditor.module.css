@@ -1,0 +1,14 @@
+.w100 {
+  width: 100%;
+}
+
+.flexCenter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.colored {
+  font-size: var(--font-size-caption);
+  color: var(--text-helper);
+}

@@ -1,0 +1,14 @@
+/* OA 审批提交子页面共享样式 */
+
+.pageContainer {
+  flex: 1;
+  padding: var(--spacing-06) var(--spacing-07);
+}
+
+.breadcrumb {
+  margin-bottom: var(--spacing-05);
+}
+
+.title {
+  margin-bottom: 0;
+}

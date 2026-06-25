@@ -1,0 +1,184 @@
+/* ═══════════════════════════════════════════════════════════════════════
+   Modal — native <dialog> 实现
+   全部颜色/间距/字体/动画引用 :root CSS Variables (Design Tokens)
+   ═══════════════════════════════════════════════════════════════════════ */
+
+.modal {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: transparent;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 100px;
+  overflow-y: auto;
+  z-index: var(--z-modal);
+}
+
+.modal--centered {
+  align-items: center;
+  padding-top: 0;
+}
+
+.modal::backdrop {
+  background: var(--overlay-bg);
+}
+
+.modal:not([open]) {
+  display: none;
+}
+
+.content {
+  width: var(--modal-width, 520px);
+  max-width: calc(100vw - var(--spacing-07));
+  background: var(--bg-elevated);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-overlay);
+  pointer-events: auto;
+}
+
+/* ── Header ── */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--spacing-05) var(--spacing-06);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.title {
+  font-size: var(--font-size-body-lg);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-body-lg);
+  color: var(--text-primary);
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.btn-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--height-md);
+  height: var(--height-md);
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+  border-radius: var(--spacing-02);
+  flex-shrink: 0;
+  margin-left: var(--spacing-03);
+  transition: background-color var(--duration-fast-02) var(--easing-standard),
+    color var(--duration-fast-02) var(--easing-standard);
+}
+
+.btn-close:hover {
+  background: var(--bg-hover);
+  color: var(--text-primary);
+}
+
+/* ── Body ── */
+.body {
+  padding: var(--spacing-06);
+}
+
+/* ── Footer ── */
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--spacing-03);
+  padding: var(--spacing-04) var(--spacing-06);
+  border-top: 1px solid var(--border-subtle);
+}
+
+/* ── Buttons ── */
+.btn-cancel,
+.btn-ok {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-02);
+  height: var(--height-md);
+  padding: var(--spacing-02) var(--spacing-05);
+  font-size: var(--font-size-body);
+  line-height: var(--line-height-body);
+  border-radius: calc(var(--border-radius) - 2px);
+  cursor: pointer;
+  transition: all var(--duration-fast-02) var(--easing-standard);
+  border: 1px solid transparent;
+  font-family: inherit;
+}
+
+.btn-cancel {
+  background: var(--background);
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+}
+
+.btn-cancel:hover {
+  border-color: var(--interactive);
+  color: var(--interactive);
+}
+
+.btn-ok {
+  background: var(--interactive);
+  border-color: var(--interactive);
+  color: var(--text-on-color);
+}
+
+.btn-ok:hover {
+  background: var(--interactive-hover);
+  border-color: var(--interactive-hover);
+}
+
+.btn-ok:disabled {
+  background: var(--gray-10);
+  border-color: var(--border-strong);
+  color: var(--text-disabled);
+  cursor: not-allowed;
+}
+
+.btn-ok--danger {
+  background: var(--support-error);
+  border-color: var(--support-error);
+}
+
+.btn-ok--danger:hover {
+  background: var(--support-error);
+  border-color: var(--support-error);
+  opacity: 0.85;
+}
+
+.btn-ok--danger:disabled {
+  background: var(--gray-10);
+  border-color: var(--border-strong);
+  color: var(--text-disabled);
+  opacity: 1;
+}
+
+/* ── Spinner ── */
+.spinner {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: modal-spin var(--duration-slow-02) linear infinite;
+}
+
+@keyframes modal-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

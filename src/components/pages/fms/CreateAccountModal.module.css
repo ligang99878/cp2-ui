@@ -1,0 +1,5 @@
+.drawerBody {
+  padding: var(--spacing-05) var(--spacing-06);
+  flex: 1;
+  overflow: auto;
+}

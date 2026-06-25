@@ -1,0 +1,110 @@
+.w100 {
+  width: 100%;
+}
+
+.flexCol {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  gap: 0;
+}
+
+.flexAlign {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-04);
+  background: var(--background);
+  padding: var(--spacing-03) var(--spacing-05);
+}
+
+.flexAlign2 {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+  cursor: pointer;
+  color: var(--interactive);
+}
+
+.styled {
+  height: 20px;
+  margin: 0;
+}
+
+.weight500 {
+  font-weight: 500;
+}
+
+.flexAlign3 {
+  background: var(--background);
+  padding: var(--spacing-05);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-04);
+  flex-wrap: wrap;
+}
+
+.text_placeholder {
+  color: var(--text-placeholder);
+}
+
+.w280 {
+  width: 280px;
+}
+
+.flexAlign4 {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+}
+
+.w120 {
+  width: 120px;
+}
+
+.w240 {
+  width: 240px;
+}
+
+.minW150 {
+  min-width: 150px;
+}
+
+.minW160 {
+  min-width: 160px;
+}
+
+.minW120 {
+  min-width: 120px;
+}
+
+.minW140 {
+  min-width: 140px;
+}
+
+.flexAlign5 {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+  flex-shrink: 0;
+}
+
+.flexCol2 {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--background);
+}
+
+.flexCenter {
+  position: sticky;
+  bottom: 0;
+  background: var(--background);
+  padding: var(--spacing-04) var(--spacing-05);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--layer-01, #f0f0f0);
+  box-shadow: 0 -2px 8px rgba(0,0,0,0.06);
+  z-index: 10;
+}

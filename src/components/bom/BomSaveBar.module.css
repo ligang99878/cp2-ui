@@ -1,0 +1,15 @@
+.flexAlign {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+}
+
+.colored {
+  font-size: var(--font-size-caption);
+  color: var(--support-error);
+}
+
+.colored2 {
+  font-size: var(--font-size-caption);
+  color: var(--text-helper);
+}

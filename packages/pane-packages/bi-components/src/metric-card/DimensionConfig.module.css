@@ -1,0 +1,56 @@
+/**
+ * DimensionConfig 样式模块（Style Module）。
+ *
+ * 分组维度（group by dimension，分组维度）配置面板：
+ *   - 维度行（row，行）：字段 + 类型 + 截断单位 + 删除
+ *   - 添加按钮（add button，添加按钮）
+ */
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 8px 4px;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.title {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.hint {
+  font-size: 12px;
+  color: var(--text-secondary, rgba(0, 0, 0, 0.45));
+}
+
+.dimensionList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dimensionRow {
+  display: grid;
+  grid-template-columns: minmax(180px, 1.6fr) 120px 140px auto;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 8px;
+  border: 1px solid var(--border-color, rgba(0, 0, 0, 0.1));
+  background-color: var(--bg-elevated, #fafafa);
+}
+
+.empty {
+  padding: 16px;
+  text-align: center;
+  color: var(--text-secondary, rgba(0, 0, 0, 0.45));
+  font-size: 13px;
+  border: 1px dashed var(--border-color, rgba(0, 0, 0, 0.15));
+}

@@ -1,0 +1,54 @@
+/**
+ * BiAdminMetricCardsPage / BiAdminDashboardsPage / BiAdminDashboardEditorPage
+ * 共享样式模块（Style Module，样式模块）。
+ *
+ * 三张管理类页面采用统一的「padding 24 + flex 头部 + 卡片正文」骨架，
+ * 与 BiAdminPage.module.css 视觉对齐。
+ */
+
+.page {
+  padding: var(--spacing-06);
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-05);
+  box-sizing: border-box;
+}
+
+.headerRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--spacing-04);
+  flex-wrap: wrap;
+}
+
+.titleBlock {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-01);
+  min-width: 0;
+}
+
+.title {
+  margin: 0;
+}
+
+.subtitle {
+  font-size: var(--font-size-caption);
+  color: var(--text-secondary, rgba(0, 0, 0, 0.55));
+}
+
+.toolbarRight {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+}
+
+.searchInput {
+  width: 280px;
+}
+
+.fullWidth {
+  width: 100%;
+}

@@ -1,0 +1,44 @@
+.mb16 {
+  margin-bottom: var(--spacing-05);
+}
+
+.w100 {
+  width: 100%;
+}
+
+.mb12 {
+  margin-bottom: var(--spacing-04);
+}
+
+.styled {
+  margin-left: var(--spacing-03);
+  font-size: var(--font-size-caption);
+}
+
+.mb0 {
+  margin-bottom: 0;
+}
+
+.mt4 {
+  margin-top: var(--spacing-02);
+}
+
+.flexRow {
+  display: flex;
+  width: 100%;
+}
+
+.flex1 {
+  flex: 1;
+}
+
+.w90 {
+  width: 90px;
+}
+
+.flexJustify {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--spacing-03);
+  margin-top: var(--spacing-05);
+}

@@ -1,0 +1,47 @@
+.p0 {
+  padding: 0;
+}
+
+.colored {
+  color: var(--text-secondary);
+  font-size: var(--font-size-caption);
+}
+
+.flexJustify {
+  display: flex;
+  justify-content: center;
+}
+
+.p4px0 {
+  padding: var(--spacing-02) 0;
+}
+
+.colored2 {
+  cursor: pointer;
+  color: var(--interactive);
+  font-size: var(--font-size-heading-02);
+}
+
+.text14 {
+  font-size: var(--font-size-heading-02);
+}
+
+.mb16 {
+  margin-bottom: var(--spacing-05);
+}
+
+.w100 {
+  width: 100%;
+}
+
+.p24 {
+  padding: var(--spacing-06);
+}
+
+.w160 {
+  width: 160px;
+}
+
+.support_error {
+  color: var(--support-error);
+}

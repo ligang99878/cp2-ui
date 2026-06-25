@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" width="72" height="72">
+  <defs>
+    <style>
+      @keyframes pinwheel-spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      .pinwheel-blades {
+        animation: pinwheel-spin 8s linear infinite;
+        transform-origin: 0px 0px;
+      }
+    </style>
+  </defs>
+  <!-- Pinwheel icon — bold Apple style -->
+  <g transform="translate(36, 26)">
+    <!-- Stem (rendered first, behind blades) -->
+    <line x1="0" y1="4" x2="4" y2="42" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+    <g class="pinwheel-blades">
+      <!-- Blue blade -->
+      <path d="M1,-3 C-5,-14 -8,-26 -3,-34 C0,-36 3,-34 5,-31 C8,-24 5,-10 1,-3Z" fill="#007AFF"/>
+      <!-- Orange blade -->
+      <path d="M1,-3 C-5,-14 -8,-26 -3,-34 C0,-36 3,-34 5,-31 C8,-24 5,-10 1,-3Z" fill="#FF9500" transform="rotate(120)"/>
+      <!-- Green blade -->
+      <path d="M1,-3 C-5,-14 -8,-26 -3,-34 C0,-36 3,-34 5,-31 C8,-24 5,-10 1,-3Z" fill="#34C759" transform="rotate(240)"/>
+      <!-- Center hub -->
+      <circle cx="0" cy="0" r="4" fill="#FFFFFF" opacity="0.95"/>
+    </g>
+  </g>
+</svg>

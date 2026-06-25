@@ -1,0 +1,108 @@
+/* StatusTimeline styles
+   ============================================================
+   状态流转时间轴组件样式
+   - .collapsed: 折叠态一行进度条
+   - .expanded: 展开态卡片容器
+   - .progressBar / .progressFill: 折叠态进度条（fill 宽度需运行时计算，故保留 inline width）
+   - .iconReached / .iconPending: Steps 节点图标颜色
+   - .timelineItem*: 展开态 Timeline 条目子样式
+*/
+
+.collapsed {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-04);
+  height: 40px;
+  padding: 0 var(--spacing-04);
+  background: var(--background, var(--background, #fff));
+  border: 1px solid var(--border-default, var(--border-default, #e6eaf0));
+  cursor: pointer;
+  user-select: none;
+}
+
+.collapsedToggleIcon {
+  font-size: var(--font-size-caption);
+  color: var(--text-helper, var(--text-secondary, #6f6f6f));
+}
+
+.collapsedTitle {
+  margin-right: var(--spacing-02);
+}
+
+.collapsedTag {
+  margin-right: 0;
+}
+
+.collapsedHint {
+  font-size: var(--font-size-body);
+}
+
+.progressBar {
+  flex: 1;
+  height: 6px;
+  background: var(--border-subtle, var(--layer-01, #eef1f6));
+  overflow: hidden;
+  margin-left: var(--spacing-03);
+}
+
+.progressFill {
+  height: 100%;
+  background: var(--brand-60, var(--brand-60, #00735c));
+  transition: width 0.25s ease;
+}
+
+.expanded {
+  background: var(--background, var(--background, #fff));
+  border: 1px solid var(--border-default, var(--border-default, #e6eaf0));
+  padding: var(--spacing-05);
+}
+
+.expandedHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+  margin-bottom: var(--spacing-05);
+  cursor: pointer;
+  user-select: none;
+}
+
+.expandedHeaderIcon {
+  font-size: var(--font-size-caption);
+  color: var(--text-helper, var(--text-secondary, #6f6f6f));
+}
+
+.expandedHeaderHint {
+  font-size: var(--font-size-body);
+}
+
+.steps {
+  margin-bottom: 0;
+}
+
+.stepsWithHistory {
+  margin-bottom: var(--spacing-06);
+}
+
+.iconReached {
+  color: var(--brand-60, var(--brand-60, #00735c));
+}
+
+.iconPending {
+  color: var(--text-placeholder, var(--text-placeholder, #c1c7cd));
+}
+
+.timelineItemTitle {
+  font-weight: 600;
+  margin-bottom: var(--spacing-01);
+}
+
+.timelineItemMeta {
+  font-size: var(--font-size-caption);
+  color: var(--text-helper, var(--text-secondary, #6f6f6f));
+}
+
+.timelineItemRemark {
+  font-size: var(--font-size-caption);
+  color: var(--text-helper, var(--text-secondary, #6f6f6f));
+  margin-top: var(--spacing-01);
+}

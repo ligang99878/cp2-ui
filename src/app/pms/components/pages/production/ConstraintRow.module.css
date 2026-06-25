@@ -1,0 +1,50 @@
+.flexCenter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--layer-01);
+  border: 1px solid var(--border-default, #e5e6eb);
+  padding: 10px var(--spacing-05);
+}
+
+.flexAlign {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+  flex: 1;
+  min-width: 0;
+}
+
+.weight500 {
+  font-size: var(--font-size-body);
+  font-weight: 500;
+  color: var(--text-primary);
+  white-space: nowrap;
+}
+
+.text_disabled {
+  color: var(--text-disabled);
+}
+
+.colored {
+  font-size: var(--font-size-body);
+  color: var(--text-secondary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.padded {
+  font-size: 11px;
+  color: var(--interactive);
+  background: var(--blue-10);
+  padding: 1px 6px;
+  flex-shrink: 0;
+}
+
+.flexRow {
+  display: flex;
+  gap: var(--spacing-02);
+  flex-shrink: 0;
+  margin-left: var(--spacing-04);
+}

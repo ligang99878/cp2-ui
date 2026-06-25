@@ -1,0 +1,11 @@
+.margin02px {
+  margin: 0 var(--spacing-01);
+}
+
+.flexCol {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  min-width: 0;
+}

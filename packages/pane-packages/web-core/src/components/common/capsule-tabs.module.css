@@ -1,0 +1,48 @@
+/**
+ * CapsuleTabs 全高布局（撑满父容器高度）
+ *
+ * 配合 globals.css 中全站统一 Tabs 胶囊样式使用。
+ * 解决 antd Tabs 默认不撑满父容器高度的问题。
+ */
+.wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.fullHeight {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.fullHeight :global(.ant-tabs-content-holder) {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.fullHeight :global(.ant-tabs-content) {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.fullHeight :global(.ant-tabs-tabpane-active) {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.shellContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+}

@@ -1,0 +1,30 @@
+.w80 {
+  width: 80px;
+}
+
+.weight500 {
+  color: var(--support-error);
+  font-weight: 500;
+}
+
+.w100 {
+  width: 100%;
+}
+
+.fullWidth {
+  width: 100%;
+  justify-content: center;
+}
+
+.colored {
+  color: var(--support-warning);
+  margin-right: var(--spacing-03);
+}
+
+.mb16 {
+  margin-bottom: var(--spacing-05);
+}
+
+.mb8 {
+  margin-bottom: var(--spacing-03);
+}

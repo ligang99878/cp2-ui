@@ -1,0 +1,7 @@
+.w80 {
+  width: 80px;
+}
+
+.p4px12px {
+  padding: var(--spacing-02) var(--spacing-04);
+}

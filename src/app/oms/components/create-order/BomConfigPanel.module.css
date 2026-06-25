@@ -1,0 +1,15 @@
+.mb12 {
+  margin-bottom: var(--spacing-04);
+}
+
+.mt16 {
+  margin-top: var(--spacing-05);
+}
+
+.mb8 {
+  margin-bottom: var(--spacing-03);
+}
+
+.ml8 {
+  margin-left: var(--spacing-03);
+}

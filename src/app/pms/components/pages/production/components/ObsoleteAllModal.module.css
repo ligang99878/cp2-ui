@@ -1,0 +1,25 @@
+.w100 {
+  width: 100%;
+}
+
+.fullWidth {
+  width: 100%;
+  justify-content: center;
+}
+
+.support_error {
+  color: var(--support-error);
+}
+
+.mr8 {
+  margin-right: var(--spacing-03);
+}
+
+.mb16 {
+  margin-bottom: var(--spacing-05);
+}
+
+.styled {
+  margin: var(--spacing-05) 0;
+  border-top: 1px solid var(--layer-01, #f0f0f0);
+}

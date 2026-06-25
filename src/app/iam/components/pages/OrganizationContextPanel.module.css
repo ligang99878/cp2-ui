@@ -1,0 +1,59 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-04) var(--spacing-05);
+  border-bottom: 1px solid var(--antd-color-border-secondary, var(--layer-01, #f0f0f0));
+  flex-shrink: 0;
+}
+
+.title {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.subtitle {
+  color: var(--text-secondary);
+  font-size: var(--font-size-caption);
+}
+
+.tabBar {
+  padding: var(--spacing-03) var(--spacing-05);
+  border-bottom: 1px solid var(--antd-color-border-secondary, var(--layer-01, #f0f0f0));
+  flex-shrink: 0;
+}
+
+.content {
+  flex: 1;
+  padding: var(--spacing-05);
+  overflow-y: auto;
+  min-height: 0;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  padding: 60px;
+}
+
+.overview {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-05);
+}
+
+.mt16 {
+  margin-top: var(--spacing-05);
+}
+
+.mb16 {
+  margin-bottom: var(--spacing-05);
+}

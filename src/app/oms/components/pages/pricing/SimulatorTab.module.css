@@ -1,0 +1,26 @@
+/* SimulatorTab.module.css */
+
+.cardMarginBottom {
+  margin-bottom: var(--spacing-05);
+}
+
+.inputParamsMargin {
+  margin-bottom: var(--spacing-04);
+}
+
+.inputWidth240 {
+  width: 240px;
+}
+
+.buttonsMarginTop {
+  margin-top: var(--spacing-04);
+}
+
+.searchInputWidth {
+  width: 260px;
+}
+
+.errorText {
+  display: block;
+  margin-top: var(--spacing-03);
+}

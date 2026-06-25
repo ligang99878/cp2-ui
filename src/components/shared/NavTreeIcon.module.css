@@ -1,0 +1,7 @@
+.colored {
+  color: var(--color-primary);
+}
+
+.colored2 {
+  color: var(--text-placeholder);
+}

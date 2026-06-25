@@ -1,0 +1,27 @@
+.drawerFooter {
+  display: flex;
+  gap: var(--spacing-04);
+}
+
+.footerBtn {
+  flex: 1;
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+.stampCodePreview {
+  margin-bottom: var(--spacing-05);
+  padding: var(--spacing-03) var(--spacing-04);
+  background: var(--ant-color-fill-quaternary, var(--layer-01, #f5f5f5));
+}
+
+.previewLabel {
+  font-size: var(--font-size-caption);
+}
+
+.previewValue {
+  font-size: var(--font-size-heading-02);
+  margin-left: var(--spacing-03);
+}

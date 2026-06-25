@@ -1,0 +1,22 @@
+.emptyContainer {
+  background-color: white;
+  border-left: 1px solid var(--border-default, #e5e6eb);
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.floatingImage {
+  animation: aiOrderFloat 3s ease-in-out infinite;
+}
+
+.emptyText {
+  font-size: var(--font-size-body-lg);
+  color: var(--text-placeholder);
+  margin-top: 10px;
+  max-width: 280px;
+  text-align: center;
+  min-height: 48px;
+}

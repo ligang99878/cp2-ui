@@ -1,0 +1,116 @@
+.processTagList {
+  font-size: var(--font-size-caption);
+  line-height: 20px;
+}
+
+.processSeparator {
+  color: var(--text-disabled);
+}
+
+/* Base td style - applied to all td elements via tdStyle variable */
+.tdBase {
+  padding: 3px 5px;
+  font-size: var(--font-size-body);
+  color: var(--text-primary, #1d2129);
+  border-bottom: 1px solid var(--border-default, #e5e6eb);
+  border-right: 1px solid var(--border-default, #e5e6eb);
+  height: 30px;
+  max-height: 30px;
+  line-height: 22px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.tdCheckbox {
+  text-align: center;
+  width: 36px;
+}
+
+.tdIndex {
+  text-align: center;
+  width: 36px;
+  color: var(--text-placeholder);
+  font-size: 11px;
+}
+
+.tdCategory {
+  width: 100px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  max-width: 20ch;
+}
+
+.tdProductName {
+  width: 180px;
+  color: var(--interactive);
+  cursor: pointer;
+  max-width: 50ch;
+}
+
+.tdShape {
+  text-align: center;
+  width: 70px;
+  color: var(--text-secondary);
+}
+
+.tdSize {
+  width: 120px;
+}
+
+.tdQty {
+  text-align: center;
+  width: 60px;
+}
+
+.tdArea {
+  text-align: right;
+  width: 80px;
+}
+
+.tdUnitPrice {
+  text-align: right;
+  width: 100px;
+  padding: 0;
+}
+
+.tdProcess {
+  width: 160px;
+  cursor: pointer;
+  white-space: normal;
+  overflow: hidden;
+}
+
+.tdAddProcess {
+  color: var(--interactive);
+  font-size: var(--font-size-caption);
+  font-weight: 500;
+}
+
+.tdTotalPrice {
+  text-align: right;
+  width: 90px;
+  font-weight: 500;
+  color: var(--support-error);
+}
+
+.tdDelete {
+  text-align: center;
+  width: 36px;
+}
+
+.deleteIcon {
+  color: var(--text-placeholder);
+  cursor: pointer;
+}
+
+.weight500 {
+  width: 100px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 20ch;
+}

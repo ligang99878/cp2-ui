@@ -1,0 +1,64 @@
+/**
+ * FilterConfig 样式模块（Style Module）。
+ *
+ * 过滤条件（filter conditions，过滤条件）配置面板：每行（row，行）字段 + 操作符 +
+ * 值 + 全局开关 + 删除。
+ */
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 8px 4px;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.title {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.filterList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.filterRow {
+  display: grid;
+  grid-template-columns: minmax(160px, 1.4fr) 130px minmax(140px, 1.6fr) auto auto;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 8px;
+  border: 1px solid var(--border-color, rgba(0, 0, 0, 0.1));
+  background-color: var(--bg-elevated, #fafafa);
+}
+
+.globalChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  color: var(--text-secondary, rgba(0, 0, 0, 0.45));
+  white-space: nowrap;
+}
+
+.empty {
+  padding: 16px;
+  text-align: center;
+  color: var(--text-secondary, rgba(0, 0, 0, 0.45));
+  font-size: 13px;
+  border: 1px dashed var(--border-color, rgba(0, 0, 0, 0.15));
+}
+
+.hint {
+  font-size: 12px;
+  color: var(--text-secondary, rgba(0, 0, 0, 0.45));
+}

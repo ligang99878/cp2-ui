@@ -1,0 +1,47 @@
+/* ===================== PageTabs (顶栏多标签页导航) =====================
+ * 通过 React Portal 注入到 DashboardLayout 的 .dashboard-content 顶部，
+ * 使用 antd v6 原生 <Tabs type="editable-card" />。
+ * 所有颜色 / 间距均使用 CSS 变量（design tokens / antd tokens），禁止硬编码。
+ * ====================================================================== */
+
+.pageTabs {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  padding: 0 var(--spacing-md, 12px);
+  height: 36px;
+  box-sizing: border-box;
+}
+
+/* 收紧默认间距，让标签栏严格控制在 36px 内（task 要求 ≤ 36px） */
+.pageTabs :global(.ant-tabs) {
+  width: 100%;
+}
+
+.pageTabs :global(.ant-tabs-nav) {
+  margin: 0;
+  min-height: 32px;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.pageTabs :global(.ant-tabs-nav)::before {
+  border-bottom: none;
+}
+
+.pageTabs :global(.ant-tabs-tab) {
+  margin: 0 var(--spacing-02) 0 0 !important;
+  padding: var(--spacing-01) var(--spacing-04) !important;
+  min-height: 28px;
+  line-height: 24px;
+  font-size: var(--font-size-grid, 13px);
+}
+
+.pageTabs :global(.ant-tabs-tab .ant-tabs-tab-remove) {
+  margin-left: 6px;
+  font-size: 10px;
+}

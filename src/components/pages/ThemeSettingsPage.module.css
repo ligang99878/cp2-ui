@@ -1,0 +1,24 @@
+.styled {
+  flex: 1;
+  margin: 0 var(--spacing-03);
+}
+
+.w68 {
+  width: 68px;
+}
+
+.flexCenter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.flexEnd {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.margin0 {
+  margin: 0;
+}

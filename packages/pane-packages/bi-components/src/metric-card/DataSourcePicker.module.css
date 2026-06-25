@@ -1,0 +1,40 @@
+/**
+ * DataSourcePicker 样式模块（Style Module）。
+ *
+ * 数据源选择器使用 Ant Design Select + 自定义 OptGroup 标签实现按分类（category）
+ * 分组（group，分组）渲染。容器统一最小宽度，便于在编辑器表单中对齐。
+ */
+
+.picker {
+  width: 100%;
+  min-width: 320px;
+}
+
+.optionRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.optionLabel {
+  flex: 1 1 auto;
+  font-weight: 500;
+  color: var(--text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.optionTable {
+  font-size: 12px;
+  color: var(--text-secondary, rgba(0, 0, 0, 0.45));
+  font-family: var(--font-family-monospace, monospace);
+}
+
+.tagsWrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}

@@ -1,0 +1,53 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+}
+
+.treeWrapper {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+.tree {
+  padding: var(--spacing-03) var(--spacing-02);
+}
+
+.nodeTitle {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-02);
+  max-width: 100%;
+}
+
+.groupLabel {
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.nodeLabel {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.statusTag {
+  font-size: 10px;
+  line-height: 16px;
+  height: 18px;
+  padding: 0 var(--spacing-02);
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.createButton {
+  flex-shrink: 0;
+  margin: var(--spacing-03);
+}
+
+.createButton:hover {
+  color: var(--antd-color-primary);
+  border-color: var(--antd-color-primary);
+}

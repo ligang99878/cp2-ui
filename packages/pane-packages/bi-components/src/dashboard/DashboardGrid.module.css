@@ -1,0 +1,42 @@
+/**
+ * DashboardGrid 样式模块（Style Module）。
+ *
+ * react-grid-layout（响应式网格布局库）的容器与卡片占位样式。
+ * 编辑模式下显示拖拽手柄（drag handle）与缩放手柄（resize handle）的视觉提示。
+ */
+
+.gridRoot {
+  width: 100%;
+  min-height: 200px;
+}
+
+/*
+ * 编辑模式（editable，可编辑）下，给每个卡片占位加一层虚线边框，
+ * 帮助用户识别可拖拽（draggable，可拖拽）/ 可调整大小（resizable，可调整大小）的边界。
+ */
+.editable :global(.react-grid-item) {
+  cursor: move;
+  transition: box-shadow 0.2s ease;
+}
+
+.editable :global(.react-grid-item:hover) {
+  box-shadow: 0 0 0 2px var(--color-primary, #1677ff);
+}
+
+.editable :global(.react-grid-item.react-grid-placeholder) {
+  background: var(--color-primary, #1677ff);
+  opacity: 0.18;
+}
+
+.editable :global(.react-grid-item .react-resizable-handle) {
+  opacity: 0.55;
+}
+
+/* 只读模式（read-only，只读）：禁用所有拖拽/缩放手柄的视觉 */
+.readOnly :global(.react-grid-item) {
+  cursor: default;
+}
+
+.readOnly :global(.react-grid-item .react-resizable-handle) {
+  display: none;
+}

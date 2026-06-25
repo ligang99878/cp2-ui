@@ -1,0 +1,31 @@
+.flexCenter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.flexCol {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.flexAlign {
+  display: flex;
+  align-items: flex-start;
+}
+
+.styled {
+  flex-grow: 1;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.styled2 {
+  width: 324px;
+  margin-left: var(--spacing-05);
+  flex-shrink: 0;
+}

@@ -1,0 +1,35 @@
+.pageWrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.mtvar___spacing_05 {
+  margin-top: var(--spacing-05);
+}
+
+.mb16 {
+  margin-bottom: var(--spacing-05);
+}
+
+.w100 {
+  width: 100%;
+}
+
+.flex1 {
+  flex: 1;
+}
+
+.w130 {
+  width: 130px;
+}
+
+.flexCol {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  min-width: 0;
+  height: 100%;
+}

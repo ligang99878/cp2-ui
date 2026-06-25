@@ -1,0 +1,149 @@
+.styled {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.rounded {
+  margin: 0;
+  line-height: var(--line-height-body-compact);
+}
+
+.inlineFlex {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-01);
+  flex-shrink: 0;
+}
+
+.padded {
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  min-width: 0;
+  color: var(--interactive);
+}
+
+.padded2 {
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  min-width: 0;
+}
+
+.text_placeholder {
+  color: var(--text-placeholder);
+}
+
+.colored {
+  color: var(--interactive);
+  cursor: pointer;
+}
+
+.rounded2 {
+  margin: 0;
+}
+
+.weight600 {
+  font-size: var(--grid-font-size);
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: var(--spacing-02);
+}
+
+.colored2 {
+  font-size: var(--font-size-caption);
+  color: var(--text-placeholder);
+  line-height: var(--line-height-body);
+}
+
+.styled2 {
+  background: transparent;
+  font-family: var(--font-family);
+}
+
+.colored3 {
+  font-size: var(--font-size-caption);
+  color: var(--text-placeholder);
+}
+
+.flexCenter {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.styled3 {
+  flex: 1;
+  min-height: 0;
+}
+
+.weight6002 {
+  font-size: var(--font-size-body-lg);
+  font-weight: 600;
+  font-family: var(--font-family);
+  color: var(--text-primary);
+}
+
+.mbvar___spacing_06 {
+  margin-bottom: var(--spacing-06);
+}
+
+.weight6003 {
+  font-size: var(--grid-font-size);
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: var(--spacing-04);
+}
+
+.gridContainer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-03) var(--spacing-05);
+}
+
+.mbvar___spacing_01_M {
+  font-size: var(--font-size-caption);
+  color: var(--text-placeholder);
+  margin-bottom: var(--spacing-01);
+}
+
+.colored4 {
+  font-size: var(--grid-font-size);
+  color: var(--text-primary);
+}
+
+.text_disabled {
+  color: var(--text-disabled);
+}
+
+.textvar___grid_font_size {
+  font-size: var(--grid-font-size);
+}
+
+.flexJustify {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--spacing-03);
+}
+
+.gridContainer2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: var(--spacing-05);
+}
+
+.gridColumn {
+  grid-column: span 2;
+}
+
+.w100 {
+  width: 100%;
+}
+
+.mbvar___spacing_01_M {
+  font-size: var(--font-size-caption);
+  color: var(--text-placeholder);
+  margin-bottom: var(--spacing-01);
+}

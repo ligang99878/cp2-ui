@@ -1,0 +1,19 @@
+.w100 {
+  width: 100%;
+}
+
+.flexJustify {
+  display: flex;
+  justify-content: center;
+  padding: var(--spacing-08);
+}
+
+.flexRow {
+  display: flex;
+  gap: var(--spacing-06);
+  margin: var(--spacing-04) 0;
+}
+
+.mb36 {
+  margin-bottom: 36px;
+}

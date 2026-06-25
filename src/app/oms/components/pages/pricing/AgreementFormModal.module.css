@@ -1,0 +1,9 @@
+/* AgreementFormModal.module.css */
+
+.formMarginTop {
+  margin-top: var(--spacing-05);
+}
+
+.fullWidth {
+  width: 100%;
+}

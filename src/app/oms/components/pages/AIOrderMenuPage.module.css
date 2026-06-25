@@ -1,0 +1,163 @@
+.styled {
+  width: 9px;
+  flex-shrink: 0;
+  cursor: col-resize;
+  position: relative;
+  z-index: 1;
+}
+
+.styled2 {
+  position: absolute;
+  left: 4px;
+  top: 0;
+  width: 1px;
+  height: 100%;
+  background: var(--border-subtle);
+}
+
+.flexCol {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-01);
+}
+
+.rounded {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: var(--text-disabled);
+}
+
+.flexCol2 {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  min-width: 0;
+}
+
+.flexRow {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.flexCol3 {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--background);
+  min-width: 0;
+}
+
+.flexAlign {
+  display: flex;
+  align-items: center;
+  padding: 10px var(--spacing-04) var(--spacing-03);
+  border-bottom: 1px solid var(--border-default, #e5e6eb);
+  flex-shrink: 0;
+}
+
+.styled3 {
+  width: 3px;
+  height: 14px;
+  background-color: var(--interactive);
+  margin-right: var(--spacing-03);
+}
+
+.weight500 {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.flexCenter {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.padded {
+  text-align: center;
+  padding: 20px;
+  color: var(--text-placeholder);
+}
+
+.flexCol4 {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.flexAlign2 {
+  height: 40px;
+  display: flex;
+  align-items: center;
+  background-color: var(--background);
+  flex-shrink: 0;
+  padding: 0 var(--spacing-05);
+}
+
+.flexAlign3 {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-04);
+}
+
+.flexAlign4 {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.colored {
+  font-size: var(--font-size-heading-02);
+  color: var(--text-secondary);
+}
+
+.weight5002 {
+  color: var(--text-primary);
+  font-size: var(--font-size-heading-04);
+  font-weight: 500;
+  line-height: 28px;
+}
+
+.styled4 {
+  width: 1px;
+  height: 16px;
+  background-color: var(--border-subtle);
+}
+
+.text15 {
+  font-size: 15px;
+}
+
+.flex1 {
+  flex: 1;
+}
+
+.flexCol5 {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin: 6px;
+  overflow: hidden;
+  min-height: 0;
+}
+
+.flexRow2 {
+  display: flex;
+  flex-grow: 1;
+  background-color: var(--background);
+  min-height: 0;
+  min-width: 0;
+}

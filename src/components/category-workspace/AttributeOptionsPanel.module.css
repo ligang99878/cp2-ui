@@ -1,0 +1,109 @@
+/* AttributeOptionsPanel — Step 2 可选值编辑面板样式 */
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.panel__empty {
+  font-size: var(--font-size-body);
+  color: var(--ant-color-text-tertiary, var(--text-placeholder, var(--text-placeholder, #999)));
+  text-align: center;
+  padding: var(--spacing-08) 20px;
+}
+
+/* ── Option Card ──────────────────────────────────────────────────── */
+
+.card {
+  border: 1px solid var(--ant-color-border, var(--border-default, #d9d9d9));
+  padding: var(--spacing-04) 14px;
+}
+
+.card--locked {
+  border-style: dashed;
+  border-color: var(--ant-color-info-border, var(--blue-30, #91caff));
+  background: rgba(22, 119, 255, 0.02);
+  background: color-mix(in srgb, var(--ant-color-info, var(--blue-60, #1677ff)) 2%, transparent);
+}
+
+.card__header {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+  margin-bottom: 10px;
+}
+
+.card__name {
+  font-weight: 500;
+  font-size: var(--font-size-body);
+}
+
+.card__count {
+  font-size: 11px;
+  color: var(--ant-color-text-tertiary, var(--text-placeholder, var(--text-placeholder, #999)));
+}
+
+.card__lockBadge {
+  margin-left: auto;
+}
+
+/* ── Chips ────────────────────────────────────────────────────────── */
+
+.card__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: var(--spacing-03);
+}
+
+.chip {
+  font-size: var(--font-size-caption);
+  padding: 3px 10px;
+  border: 1px solid var(--ant-color-border, var(--border-default, #d9d9d9));
+  background: var(--ant-color-bg-container, var(--background, #fff));
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-02);
+}
+
+.chip--locked {
+  border-style: dashed;
+  color: var(--ant-color-text-tertiary, var(--text-placeholder, var(--text-placeholder, #999)));
+  background: var(--ant-color-fill-quaternary, var(--layer-01, #fafafa));
+}
+
+.chip__close {
+  font-size: 10px;
+  cursor: pointer;
+  color: var(--ant-color-text-quaternary, var(--text-placeholder, #bfbfbf));
+  transition: color 0.2s;
+}
+
+.chip__close:hover {
+  color: var(--ant-color-error, var(--support-error, #ff4d4f));
+}
+
+.card__emptyChips {
+  font-size: var(--font-size-caption);
+  color: var(--ant-color-text-quaternary, var(--text-placeholder, #bfbfbf));
+}
+
+/* ── Add row ──────────────────────────────────────────────────────── */
+
+.card__addRow {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.card__input {
+  flex: 1;
+  font-size: var(--font-size-caption);
+}
+
+.card__lockedHint {
+  font-size: 11px;
+  color: var(--ant-color-text-quaternary, var(--text-placeholder, #bfbfbf));
+  margin-top: var(--spacing-02);
+}

@@ -1,0 +1,163 @@
+.colored {
+  color: var(--text-secondary);
+  font-size: var(--font-size-caption);
+  white-space: nowrap;
+}
+
+.flexCenter {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 20px;
+  height: 20px;
+  background: var(--interactive);
+  border-radius: 0 5px 0 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.colored2 {
+  color: var(--background);
+  font-size: 10px;
+}
+
+.flexCenter2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-03);
+}
+
+.weight500 {
+  font-size: var(--font-size-body-lg);
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.colored3 {
+  color: var(--text-placeholder);
+  margin-right: var(--spacing-02);
+}
+
+.colored4 {
+  color: var(--interactive);
+  cursor: pointer;
+}
+
+.flexCol {
+  display: flex;
+  flex-direction: column;
+  background: var(--layer-01);
+  min-height: 100%;
+}
+
+.rounded {
+  background: var(--background);
+  overflow: hidden;
+}
+
+.flexCenter3 {
+  padding: var(--spacing-04) var(--spacing-05);
+  background: var(--interactive);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--background);
+}
+
+.flexAlign {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.weight600 {
+  font-size: var(--font-size-body-lg);
+  font-weight: 600;
+}
+
+.styled {
+  font-size: var(--font-size-caption);
+  opacity: 0.75;
+}
+
+.flexAlign2 {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+  color: var(--text-on-color);
+  font-size: var(--font-size-caption);
+}
+
+.text_on_color {
+  color: var(--text-on-color);
+}
+
+.colored5 {
+  color: var(--text-on-color);
+  font-size: var(--font-size-caption);
+}
+
+.flexCol2 {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-05);
+  padding: var(--spacing-05);
+}
+
+.flexAlign3 {
+  display: flex;
+  gap: var(--spacing-05);
+  align-items: stretch;
+  min-height: 320px;
+}
+
+.flexRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-03);
+  margin-bottom: var(--spacing-04);
+}
+
+.flexAlign4 {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+  margin-bottom: var(--spacing-03);
+}
+
+.colored6 {
+  font-size: var(--font-size-caption);
+  color: var(--text-placeholder);
+}
+
+.w240 {
+  width: 240px;
+}
+
+.styled2 {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.flexAlign5 {
+  display: flex;
+  gap: var(--spacing-05);
+  align-items: stretch;
+  min-height: 400px;
+}
+
+.flexRow2 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-03);
+  margin-bottom: var(--spacing-03);
+}
+
+.colored7 {
+  font-size: var(--font-size-caption);
+  color: var(--text-placeholder);
+  flex-shrink: 0;
+}

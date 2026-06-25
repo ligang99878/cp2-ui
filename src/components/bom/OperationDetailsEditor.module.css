@@ -1,0 +1,30 @@
+.flexCol {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.flexRow {
+  display: flex;
+  gap: 0;
+}
+
+.flexCol2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 32px;
+  flex-shrink: 0;
+}
+
+.p8px12px {
+  padding: var(--spacing-03) var(--spacing-04);
+}
+
+.flex1 {
+  flex: 1;
+}
+
+.w100 {
+  width: 100%;
+}

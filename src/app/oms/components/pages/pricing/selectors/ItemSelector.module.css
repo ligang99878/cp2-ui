@@ -1,0 +1,15 @@
+/* ItemSelector.module.css */
+
+.flexLayout {
+  display: flex;
+  width: 100%;
+}
+
+.flexItem {
+  flex: 1;
+}
+
+.categoryTreeSelect {
+  width: 140px;
+  flex-shrink: 0;
+}

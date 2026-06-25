@@ -1,0 +1,33 @@
+.flexCenter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.colored {
+  color: var(--text-placeholder);
+  font-size: var(--font-size-caption);
+}
+
+.padded {
+  text-align: center;
+  padding: 60px 0;
+}
+
+.p40px0 {
+  padding: var(--spacing-08) 0;
+}
+
+.flexRow {
+  display: flex;
+  gap: var(--spacing-07);
+  margin-bottom: var(--spacing-05);
+  padding: var(--spacing-04) var(--spacing-05);
+  background: var(--layer-01);
+}
+
+.flexCol {
+  height: 380px;
+  display: flex;
+  flex-direction: column;
+}

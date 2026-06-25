@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 296 72" width="296" height="72">
+  <defs>
+    <style>
+      .logo-en {
+        font-family: 'Inter', 'SF Pro Display', -apple-system, 'Helvetica Neue', Arial, sans-serif;
+        font-weight: 600;
+        letter-spacing: 0.02em;
+      }
+      .logo-cn {
+        font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif;
+        font-weight: 500;
+      }
+      @keyframes pinwheel-spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      .pinwheel-blades {
+        animation: pinwheel-spin 8s linear infinite;
+        transform-origin: 0px 0px;
+      }
+    </style>
+  </defs>
+
+  <!-- Pinwheel icon — bold Apple style -->
+  <g transform="translate(24, 28)">
+    <!-- Stem (rendered first, behind blades) -->
+    <line x1="0" y1="3" x2="3" y2="38" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+    <g class="pinwheel-blades">
+      <!-- Blue blade -->
+      <path d="M1,-2 C-4,-10 -6,-20 -2,-26 C0,-27 2,-26 3,-24 C6,-18 4,-8 1,-2Z" fill="#007AFF"/>
+      <!-- Orange blade -->
+      <path d="M1,-2 C-4,-10 -6,-20 -2,-26 C0,-27 2,-26 3,-24 C6,-18 4,-8 1,-2Z" fill="#FF9500" transform="rotate(120)"/>
+      <!-- Green blade -->
+      <path d="M1,-2 C-4,-10 -6,-20 -2,-26 C0,-27 2,-26 3,-24 C6,-18 4,-8 1,-2Z" fill="#34C759" transform="rotate(240)"/>
+      <!-- Center hub -->
+      <circle cx="0" cy="0" r="3" fill="#FFFFFF" opacity="0.95"/>
+    </g>
+  </g>
+
+  <!-- 平台MDG管理系统 -->
+  <text x="62" y="50" fill="#FFFFFF" class="logo-cn" font-size="28">平台MDG管理系统</text>
+</svg>

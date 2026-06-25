@@ -1,0 +1,21 @@
+.page {
+  padding: 0;
+}
+
+.cardTitle {
+  font-size: var(--font-size-body, 14px);
+  color: rgba(0, 0, 0, 0.55);
+  letter-spacing: -0.1px;
+}
+
+.cardIcon {
+  font-size: var(--font-size-heading-04);
+  margin-right: var(--spacing-02, 4px);
+}
+
+.card :global(.ant-statistic-content-value) {
+  font-size: var(--font-size-heading-05);
+  font-weight: 600;
+  color: var(--color-text, var(--text-primary, #1d1d1f));
+  letter-spacing: -0.3px;
+}

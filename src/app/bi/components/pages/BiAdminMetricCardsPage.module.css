@@ -1,0 +1,11 @@
+/**
+ * BiAdminMetricCardsPage 专属样式（specific styles，专属样式）。
+ *
+ * 主体样式见 BiAdminBiPages.module.css；本文件仅承载与列表交互相关的小样式补丁。
+ */
+
+.codeText {
+  font-family: var(--font-family-monospace, monospace);
+  font-size: var(--font-size-caption);
+  color: var(--text-secondary, rgba(0, 0, 0, 0.65));
+}

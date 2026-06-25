@@ -1,0 +1,4 @@
+.colored {
+  color: var(--interactive);
+  cursor: pointer;
+}

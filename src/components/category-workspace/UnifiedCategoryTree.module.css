@@ -1,0 +1,169 @@
+/* UnifiedCategoryTree — 统一分类树面板样式 */
+
+.tree {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+.tree__header {
+  padding: 10px var(--spacing-04);
+  border-bottom: 1px solid var(--ant-color-border-secondary);
+  flex-shrink: 0;
+}
+
+.tree__search {
+  font-size: var(--font-size-caption);
+}
+
+.tree__tabs {
+  display: flex;
+  gap: 0;
+  padding: 0 var(--spacing-04);
+  border-bottom: 1px solid var(--ant-color-border-secondary);
+  flex-shrink: 0;
+}
+
+.tree__tab {
+  padding: 7px var(--spacing-04);
+  font-size: var(--font-size-caption);
+  cursor: pointer;
+  color: var(--ant-color-text-tertiary);
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.tree__tab:hover {
+  color: var(--ant-color-text-secondary);
+}
+
+.tree__tab--active {
+  color: var(--ant-color-primary);
+  border-bottom-color: var(--ant-color-primary);
+  font-weight: 500;
+}
+
+.tree__body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 6px var(--spacing-02);
+}
+
+/* ── Tree node styling ────────────────────────────────────────────── */
+
+.tree__nodeLabel {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  min-width: 0;
+}
+
+/* 节点的文字 + 徽章 + 操作按钮所在的横向行容器（row container） */
+.tree__nodeRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: 1;
+  min-width: 0;
+}
+
+.tree__nodeName {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tree__inheritDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--ant-color-info);
+  flex-shrink: 0;
+}
+
+.tree__attrBadge {
+  font-size: 10px;
+  background: var(--ant-color-primary);
+  color: var(--ant-color-text-light-solid);
+  padding: 0 5px;
+  margin-left: auto;
+  flex-shrink: 0;
+  line-height: 16px;
+}
+
+.tree__folderIcon {
+  color: var(--ant-color-text-tertiary);
+  font-size: var(--font-size-caption);
+  flex-shrink: 0;
+}
+
+/*  ─ hover 操作区：默认隐藏，鼠标悬停节点时出现 ───────── */
+
+.tree__nodeActions {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-01);
+  opacity: 0;
+  transition: opacity 0.15s ease;
+  flex-shrink: 0;
+}
+
+/* AntD Tree 节点 hover 时显示操作按钮；选中态也保持可见以便于交互 */
+.tree :global(.ant-tree-treenode):hover .tree__nodeActions,
+.tree :global(.ant-tree-treenode-selected) .tree__nodeActions {
+  opacity: 1;
+}
+
+.tree__nodeActionBtn {
+  width: 22px;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 !important;
+  font-size: var(--font-size-caption);
+}
+
+/*  ─ 行内重命名输入框 ────────────────────────── */
+
+.tree__editInput {
+  flex: 1;
+  min-width: 0;
+  font-size: var(--font-size-caption);
+  height: 22px;
+  padding: 0 6px;
+}
+
+/* ── Footer (add category button) ─────────────────────────────────── */
+
+.tree__footer {
+  flex-shrink: 0;
+  padding: var(--spacing-03) var(--spacing-04);
+  border-top: 1px solid var(--ant-color-border-secondary);
+}
+
+/* ── Modal content helper classes ─────────────────────────────────── */
+
+.tree__modalContent {
+  margin-top: var(--spacing-04);
+}
+
+.tree__modalSelect {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.tree__modalHint {
+  margin-top: var(--spacing-03);
+  font-size: var(--font-size-caption);
+  color: var(--ant-color-text-tertiary);
+}
+
+/* 度量 Tab 激活时的提示文案 */
+.tree__measurementHint {
+  padding: var(--spacing-05) var(--spacing-04);
+  font-size: var(--font-size-caption);
+  color: var(--ant-color-text-tertiary);
+  line-height: 1.6;
+}

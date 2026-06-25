@@ -1,0 +1,41 @@
+.processingContainer {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--background);
+}
+
+.iconWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: var(--spacing-05);
+}
+
+.statusText {
+  font-size: 15px;
+  color: var(--text-secondary);
+  text-align: center;
+}
+
+.animArrowFloat {
+  animation: aiArrowFloat 1.2s ease-in-out infinite;
+}
+
+.animScanDoc {
+  animation: aiScanDoc 2s ease-in-out infinite;
+}
+
+.animSearchMove {
+  animation: aiSearchMove 2.5s ease-in-out infinite;
+}
+
+.animLineGrow {
+  animation: aiLineGrow 2s linear infinite;
+}
+
+.animPenWrite {
+  animation: aiPenWrite 2s ease-in-out infinite;
+}

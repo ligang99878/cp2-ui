@@ -1,0 +1,330 @@
+/* 步骤条容器 — 与原系统完全一致 */
+.order-process-main {
+  overflow: hidden;
+  height: 200px;
+  width: 100%;
+  position: relative;
+}
+
+/* 时间线区域 */
+.order-process-timeline-section {
+  display: flex;
+  align-items: center;
+  flex-grow: 1;
+  justify-content: center;
+  gap: 1px;
+  position: relative;
+  z-index: 1;
+  cursor: move;
+}
+
+/* 生产步骤背景区域 */
+.production-steps-background {
+  position: absolute;
+  top: -60px;
+  bottom: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 180, 42, 0.1) 0%,
+    rgba(255, 255, 255, 1) 100%
+  );
+  z-index: 0;
+  pointer-events: none;
+  height: calc(100% + 60px);
+  display: flex;
+  justify-content: center;
+}
+
+.production-steps-background-content {
+  color: var(--support-success, #009a29);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 10px;
+}
+
+.production-steps-background-content-item {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+/* 单个步骤 */
+.order-process-timeline-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-grow: 1;
+  position: relative;
+}
+
+.order-process-timeline-details {
+  white-space: nowrap;
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.order-process-timeline-connector {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.order-process-timeline-connector-line {
+  min-width: 70px;
+  height: 0;
+  flex-grow: 1;
+  border-bottom: 1px dotted var(--text-placeholder, #c9cdd4);
+}
+
+.order-process-timeline-connector-line.transparent {
+  border-color: transparent !important;
+}
+
+.order-process-timeline-connector-line.completed {
+  border-color: var(--blue-60, #165dff);
+}
+
+.order-process-timeline-item.active .order-process-timeline-connector-line {
+  border-color: var(--blue-60, #165dff);
+}
+
+/* 并行分支列表 */
+.order-process-timeline-list {
+  width: 174px;
+  flex-shrink: 0;
+}
+
+.order-process-timeline-list-item {
+  height: 60px;
+  width: calc(100% + 16px);
+  border-left: 1px dotted var(--text-placeholder, #c9cdd4);
+  border-right: 1px dotted var(--text-placeholder, #c9cdd4);
+  position: relative;
+  margin-left: -8px;
+}
+
+.order-process-timeline-list-item.active {
+  border-color: var(--blue-60, #165dff);
+}
+
+.order-process-timeline-list-item.active
+  .order-process-timeline-list-item-content {
+  color: var(--blue-60, #165dff);
+}
+
+.order-process-timeline-list-item-content {
+  width: 100%;
+  position: absolute;
+  left: 0;
+}
+
+.order-process-timeline-list-item-content.top {
+  top: -8px;
+}
+
+.order-process-timeline-list-item-content.bottom {
+  bottom: -8px;
+}
+
+.order-process-timeline-list-item-connector {
+  display: flex;
+  align-items: center;
+}
+
+.order-process-timeline-list-item-connector
+  .order-process-timeline-connector-line {
+  min-width: 40px;
+  flex-grow: 1;
+}
+
+/* 步骤图标 */
+.order-process-timeline-icon {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 1px solid var(--text-placeholder, #c9cdd4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.order-process-timeline-icon .circle {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--text-placeholder, #c9cdd4);
+}
+
+.order-process-timeline-icon.active {
+  border-color: var(--blue-60, #165dff);
+}
+
+.order-process-timeline-icon.active .circle {
+  background-color: var(--blue-60, #165dff);
+}
+
+/* 步骤标签 */
+.order-process-timeline-label {
+  line-height: 22px;
+  font-size: var(--font-size-caption);
+  color: var(--text-primary, #1d2129);
+  text-align: center;
+  margin-top: 4px;
+}
+
+/* 覆盖 TransformComponent 内部容器样式（与原系统一致） */
+.order-process-main .react-transform-wrapper,
+.order-process-main .react-transform-component {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.order-process-main .react-transform-component {
+  min-width: 100% !important;
+}
+
+/* 兼容 CSS Module 类名（原系统使用的 hack） */
+.order-process-main [class*="transform-component-module_content"] {
+  min-width: 100% !important;
+  height: 100% !important;
+}
+
+.order-process-main [class*="transform-component-module_wrapper"] {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* 作废订单提示 */
+.order-process-voided-notice {
+  padding: 16px 0 8px;
+  text-align: center;
+  color: var(--support-error, #f53f3f);
+  font-size: var(--font-size-heading-02);
+}
+
+/* 订单头部信息栏容器 */
+.order-info-bar {
+  background-color: white;
+  border-radius: 12px;
+  padding: 16px 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.09);
+  margin-bottom: 16px;
+  width: 100%;
+}
+
+/* 订单头部信息栏内容 */
+.order-info-bar-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* 订单头部左侧信息 */
+.order-info-bar-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: var(--font-size-body-lg);
+  line-height: 24px;
+  color: var(--text-primary, #1d2129);
+}
+
+/* 订单进度条区域容器 */
+.order-process {
+  background-color: white;
+  border-radius: 12px;
+  padding: 16px 16px 0 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.09);
+  position: relative;
+  margin-top: 0;
+  width: 100%;
+  border-top: 7px solid var(--support-success, #04b52d);
+}
+
+/* 绿色顶部条纹装饰 */
+.order-process-bg {
+  display: none;
+}
+
+/* ============================================================================
+   自定义滚动条 — 悬停时显示、半透明、纤细
+   ============================================================================ */
+
+/* Webkit (Chrome / Edge / Safari) */
+.order-detail-scroll-col::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.order-detail-scroll-col::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.order-detail-scroll-col::-webkit-scrollbar-thumb {
+  background: transparent;
+  border-radius: 3px;
+  transition: background 0.2s;
+}
+
+.order-detail-scroll-col:hover::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.15);
+}
+
+.order-detail-scroll-col:hover::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.3);
+}
+
+/* Firefox */
+.order-detail-scroll-col {
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent;
+}
+
+.order-detail-scroll-col:hover {
+  scrollbar-color: rgba(0, 0, 0, 0.15) transparent;
+}
+
+/* ============================================================================
+   明细卡片水平滚动条 — 默认可见（引导用户发现可滚动）
+   ============================================================================ */
+
+/* Webkit (Chrome / Edge / Safari) */
+.order-detail-table-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.order-detail-table-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.order-detail-table-scroll::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 3px;
+  transition: background 0.2s;
+}
+
+.order-detail-table-scroll:hover::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.order-detail-table-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.35);
+}
+
+/* Firefox */
+.order-detail-table-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(0, 0, 0, 0.1) transparent;
+}
+
+.order-detail-table-scroll:hover {
+  scrollbar-color: rgba(0, 0, 0, 0.2) transparent;
+}

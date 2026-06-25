@@ -1,0 +1,8 @@
+
+.rounded {
+  font-size: var(--font-size-caption);
+}
+
+.mb16 {
+  margin-bottom: var(--spacing-05);
+}

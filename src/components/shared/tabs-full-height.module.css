@@ -1,0 +1,51 @@
+/**
+ * Tabs 全高布局（撑满父容器高度）
+ *
+ * 解决 antd Tabs 默认不撑满父容器高度的问题：
+ * 当 Tabs 作为 dashboard-tab-pane（column flex）的直接子元素时，
+ * Tabs 自身只按子内容高度渲染，导致子页面高度塌陷、底部空白。
+ *
+ * 修复机制：
+ * 1. 外层 wrapper（.wrapper）column flex 撑满父级
+ * 2. .fullHeight 让 Tabs / content-holder / content / tabpane-active
+ *    链路全部 flex 撑满 → 子页面拿到正确的可用高度
+ *
+ * 用法：
+ * <div className={tabsFullHeight.wrapper}>
+ *   <Tabs className={tabsFullHeight.fullHeight} ... />
+ * </div>
+ */
+.wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.fullHeight {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.fullHeight :global(.ant-tabs-content-holder) {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.fullHeight :global(.ant-tabs-content) {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.fullHeight :global(.ant-tabs-tabpane-active) {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}

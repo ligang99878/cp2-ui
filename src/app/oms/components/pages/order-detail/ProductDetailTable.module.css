@@ -1,0 +1,57 @@
+.inlineFlex {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-02);
+}
+
+.colored {
+  color: var(--text-helper);
+  font-size: var(--font-size-caption);
+}
+
+.fontVariantNumeric {
+  font-variant-numeric: tabular-nums;
+}
+
+.weight500 {
+  color: var(--support-error);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+.mb16 {
+  margin-bottom: var(--spacing-05);
+}
+
+.padded {
+  color: var(--text-placeholder);
+  font-size: var(--font-size-heading-02);
+  padding: var(--spacing-06) 0;
+}
+
+.mb162 {
+  background-color: var(--background);
+  padding-top: var(--spacing-06);
+  padding-bottom: var(--spacing-03);
+  margin-bottom: var(--spacing-05);
+}
+
+.flexCenter {
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.flexRow {
+  padding: 0 20px;
+  margin-top: var(--spacing-03);
+  margin-bottom: var(--spacing-03);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-02);
+}
+
+.pointerCursor {
+  cursor: pointer;
+}

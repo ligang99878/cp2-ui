@@ -1,0 +1,30 @@
+.flexCenter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.flexCol {
+  padding: var(--spacing-05);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+}
+
+.mb16 {
+  margin-bottom: var(--spacing-05);
+  flex-shrink: 0;
+}
+
+.weightbold {
+  font-weight: bold;
+  color: var(--interactive);
+}
+
+.flexCol2 {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}

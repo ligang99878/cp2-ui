@@ -1,0 +1,22 @@
+.margin12px0 {
+  margin: var(--spacing-04) 0;
+}
+
+.mt4 {
+  margin-top: var(--spacing-02);
+}
+
+.mb0 {
+  margin-bottom: 0;
+}
+
+.w100 {
+  width: 100%;
+}
+
+.flexJustify {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--spacing-03);
+  margin-top: var(--spacing-05);
+}

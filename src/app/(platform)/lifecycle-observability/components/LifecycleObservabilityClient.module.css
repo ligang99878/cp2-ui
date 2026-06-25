@@ -1,0 +1,99 @@
+.page {
+  padding: var(--layout-page-padding, 12px);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--spacing-05, 16px);
+  margin-bottom: var(--spacing-05, 16px);
+}
+
+.entitySelect {
+  min-width: 260px;
+}
+
+.pageSpin {
+  display: flex;
+  justify-content: center;
+  margin-top: 120px;
+}
+
+.sectionCard {
+  margin-top: var(--spacing-05, 16px);
+}
+
+.definitionMeta {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--spacing-05, 16px);
+}
+
+.definitionMeta > div,
+.policyCell {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-02);
+}
+
+.tagGroup,
+.flowCell {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.monoText {
+  font-family: var(--font-geist-mono), Consolas, monospace;
+  font-size: var(--font-size-caption);
+}
+
+.arrow,
+.graphArrow {
+  color: var(--ant-color-text-tertiary);
+}
+
+.graphList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.graphEdge {
+  display: grid;
+  grid-template-columns: minmax(160px, 1fr) auto minmax(160px, 1fr);
+  align-items: center;
+  gap: var(--spacing-04);
+  padding: var(--spacing-04);
+  border: 1px solid var(--ant-color-border-secondary);
+  background: var(--ant-color-fill-quaternary);
+}
+
+.graphFrom,
+.graphTo {
+  padding: var(--spacing-03) 10px;
+  background: var(--ant-color-bg-container);
+  font-family: var(--font-geist-mono), Consolas, monospace;
+}
+
+.graphAction {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+  }
+
+  .entitySelect {
+    width: 100%;
+  }
+
+  .definitionMeta,
+  .graphEdge {
+    grid-template-columns: 1fr;
+  }
+}

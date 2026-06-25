@@ -1,0 +1,57 @@
+{
+  "name": "@pane/lifecycle-engine",
+  "version": "0.1.0",
+  "private": true,
+  "platform": true,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint \"src/**/*.ts\"",
+    "lint:fix": "eslint \"src/**/*.ts\" --fix",
+    "lint:errors": "eslint \"src/**/*.ts\" --quiet",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@nestjs/common": "^11.1.21",
+    "@nestjs/core": "^11.1.21",
+    "@nestjs/event-emitter": "^3.0.1",
+    "@nestjs/swagger": "^11.4.3",
+    "@prisma/client": "^6.1.0",
+    "class-validator": "^0.14.4",
+    "json-logic-js": "^2.0.5",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2",
+    "ulid": "^3.0.2"
+  },
+  "peerDependencies": {
+    "@pane-mdg/shared": "workspace:*",
+    "@pane/server-core": "workspace:*",
+    "@prisma/client": ">=5.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@prisma/client": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@pane-mdg/shared": "workspace:*",
+    "@pane/server-core": "workspace:*",
+    "@prisma/client": "^6.19.3",
+    "@types/json-logic-js": "^2.0.8",
+    "prisma": "^6.19.3",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.58.2",
+    "vite-tsconfig-paths": "^6.1.1",
+    "vitest": "^4.1.7"
+  }
+}

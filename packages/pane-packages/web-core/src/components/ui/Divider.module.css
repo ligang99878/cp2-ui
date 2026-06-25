@@ -1,0 +1,57 @@
+.divider--horizontal {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-width: 100%;
+  margin: var(--spacing-04) 0;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.divider--horizontal.divider--dashed {
+  border-top-style: dashed;
+}
+
+.divider--vertical {
+  display: inline-block;
+  position: relative;
+  top: -0.06em;
+  width: 1px;
+  height: 0.9em;
+  margin: 0 var(--spacing-03);
+  vertical-align: middle;
+  background: var(--border-subtle);
+}
+
+.divider--vertical.divider--dashed {
+  background: none;
+  border-left: 1px dashed var(--border-subtle);
+}
+
+/* 带文字分割线 */
+.divider--with-text {
+  border-top: none;
+  gap: var(--spacing-05);
+}
+
+.divider--with-text::before,
+.divider--with-text::after {
+  content: '';
+  flex: 1;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.divider--text-left::before {
+  flex: 0 0 5%;
+}
+
+.divider--text-right::after {
+  flex: 0 0 5%;
+}
+
+.divider__text {
+  font-size: var(--font-size-body);
+  color: var(--text-primary);
+  font-weight: var(--font-weight-medium);
+  white-space: nowrap;
+  padding: 0;
+}

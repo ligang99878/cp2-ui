@@ -1,0 +1,28 @@
+.weight500 {
+  font-weight: 500;
+}
+
+.flexCol {
+  padding: var(--spacing-05);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.mb16 {
+  margin-bottom: var(--spacing-05);
+}
+
+.flexJustify {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: var(--spacing-05);
+}
+
+.w280 {
+  width: 280px;
+}
+
+.flex1 {
+  flex: 1;
+}

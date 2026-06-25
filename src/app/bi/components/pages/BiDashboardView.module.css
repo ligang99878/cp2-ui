@@ -1,0 +1,45 @@
+.fullWidth {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: none;
+  background: var(--layer-01);
+}
+
+.center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  gap: var(--spacing-04);
+  flex-direction: column;
+}
+
+.backBar {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+  padding: var(--spacing-03) var(--spacing-05);
+  border-bottom: 1px solid var(--border-primary);
+  background: var(--bg-elevated);
+}
+
+.backLink {
+  cursor: pointer;
+  color: var(--brand-default);
+  font-size: var(--font-size-heading-02);
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+}
+
+.iframeContainer {
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+}

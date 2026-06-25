@@ -1,0 +1,18 @@
+.pageContainer {
+  padding: var(--layout-page-padding, 12px);
+  height: 100%;
+  overflow: auto;
+}
+
+.pageTitle {
+  margin: 0;
+}
+
+.pageSubtitle {
+  margin: var(--spacing-01, 4px) 0 var(--spacing-05, 16px);
+  font-size: var(--font-size-body);
+}
+
+.approvalHint {
+  margin-bottom: var(--spacing-03, 12px);
+}

@@ -1,0 +1,92 @@
+import { defineEntity, type EntityMeta } from '@pane/shared';
+
+export const MDM_CHANGE_EVENT_META: EntityMeta = defineEntity({
+  name: 'mdm-change-event',
+  namePlural: 'mdm-change-events',
+  label: '变更事件',
+  labelPlural: '变更事件',
+  apiEndpoint: '/mdm-events',
+  queryKey: 'mdmChangeEvents',
+  prismaModel: 'mdmChangeEvent',
+  defaultSort: { field: 'createdAt', order: 'desc' },
+  defaultPageSize: 20,
+  searchPlaceholder: '搜索实体类型、动作…',
+  permissions: {
+    create: 'mdg:change-event:read',
+    read: 'mdg:change-event:read',
+    update: 'mdg:change-event:read',
+    delete: 'mdg:change-event:read',
+  },
+  features: {
+    detail: true,
+    create: false,
+    edit: false,
+    delete: false,
+    batchDelete: false,
+  },
+  fields: [
+    {
+      name: 'entityType',
+      type: 'string',
+      label: '实体类型',
+      list: { show: true, sortable: true, filterable: true, filterType: 'text', width: 130 },
+      search: { searchable: true, filterStrategy: 'contains' },
+    },
+    {
+      name: 'entityId',
+      type: 'string',
+      label: '实体ID',
+      list: { show: false, sortable: false, width: 160 },
+      search: { searchable: true, filterStrategy: 'contains' },
+    },
+    {
+      name: 'entityCode',
+      type: 'string',
+      label: '实体编码',
+      list: { show: true, sortable: false, width: 160 },
+    },
+    {
+      name: 'action',
+      type: 'string',
+      label: '动作',
+      list: { show: true, sortable: true, filterable: true, filterType: 'text', width: 140 },
+      search: { searchable: true, filterStrategy: 'equals' },
+    },
+    {
+      name: 'fromStatus',
+      type: 'string',
+      label: '原状态',
+      list: { show: true, sortable: false, width: 100 },
+    },
+    {
+      name: 'toStatus',
+      type: 'string',
+      label: '新状态',
+      list: { show: true, sortable: false, width: 100 },
+    },
+    {
+      name: 'revision',
+      type: 'number',
+      label: '修订号',
+      list: { show: true, sortable: true, width: 80 },
+    },
+    {
+      name: 'operatorName',
+      type: 'string',
+      label: '操作人',
+      list: { show: true, sortable: false, width: 120 },
+    },
+    {
+      name: 'remark',
+      type: 'string',
+      label: '备注',
+      list: { show: true, sortable: false, flex: 1, minWidth: 150 },
+    },
+    {
+      name: 'createdAt',
+      type: 'date',
+      label: '事件时间',
+      list: { show: true, sortable: true, width: 160 },
+    },
+  ],
+});

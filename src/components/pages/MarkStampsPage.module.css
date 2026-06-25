@@ -1,0 +1,51 @@
+.flexCol {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  min-width: 0;
+  height: 100%;
+}
+
+.cardWrapper {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+.toolbar {
+  padding: 10px 0;
+  margin-bottom: var(--spacing-03);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-04);
+}
+
+.filterRow {
+  margin-bottom: var(--spacing-03);
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--spacing-02);
+}
+
+.clearAllTag {
+  cursor: pointer;
+}
+
+.gridContainer {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.footer {
+  padding: var(--spacing-03) 0;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  border-top: 1px solid var(--border-default, var(--border-default, #e6eaf0));
+  font-size: var(--font-size-caption);
+}

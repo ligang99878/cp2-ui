@@ -1,0 +1,39 @@
+.flexJustify {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--spacing-03);
+}
+
+.mb24 {
+  margin-bottom: var(--spacing-06);
+  background: var(--layer-01);
+  padding: var(--spacing-04);
+}
+
+.mb0 {
+  margin-bottom: 0;
+}
+
+.w100 {
+  width: 100%;
+}
+
+.w30 {
+  width: 30%;
+}
+
+.w25 {
+  width: 25%;
+}
+
+.w45 {
+  width: 45%;
+}
+
+.mt16 {
+  margin-top: var(--spacing-05);
+}
+
+.w70 {
+  width: 70px;
+}

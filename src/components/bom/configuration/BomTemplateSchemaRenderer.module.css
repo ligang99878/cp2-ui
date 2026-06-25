@@ -1,0 +1,19 @@
+.container {
+  width: 100%;
+}
+
+.section {
+  margin-bottom: var(--spacing-06);
+}
+
+.sectionTitle {
+  margin-bottom: var(--spacing-04);
+}
+
+.w100 {
+  width: 100%;
+}
+
+.formulaHint {
+  font-size: var(--font-size-caption);
+}

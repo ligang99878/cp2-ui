@@ -1,0 +1,6 @@
+/* ProductionOrdersPage — AgGridCrudPage 模式仅需链接样式 */
+
+.colored {
+  color: var(--interactive);
+  cursor: pointer;
+}

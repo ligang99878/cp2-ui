@@ -1,0 +1,89 @@
+.flexCenter {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-placeholder);
+  font-size: var(--font-size-body);
+}
+
+.padded {
+  padding: var(--spacing-05) 20px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+.weight600 {
+  font-weight: 600;
+}
+
+.mb16 {
+  margin-bottom: var(--spacing-05);
+}
+
+.mb0 {
+  margin-bottom: 0;
+}
+
+.w100 {
+  width: 100%;
+}
+
+.flexCenter2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--spacing-04);
+  flex-shrink: 0;
+}
+
+.weight6002 {
+  font-weight: 600;
+  font-size: var(--font-size-body);
+}
+
+.materialConsumptionContainer {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.flexAlign {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+}
+
+.weight500 {
+  width: 140px;
+  font-weight: 500;
+}
+
+.flex1 {
+  flex: 1;
+}
+
+.gridContainer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-04) var(--spacing-05);
+}
+
+.gridColumn {
+  grid-column: 1 / -1;
+}
+
+.mb4 {
+  font-size: var(--font-size-caption);
+  color: var(--text-secondary);
+  margin-bottom: var(--spacing-02);
+}
+
+.flexAlign2 {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+}

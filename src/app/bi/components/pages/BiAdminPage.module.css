@@ -1,0 +1,60 @@
+/**
+ * BiAdminPage 样式模块（Style Module）。
+ *
+ * 用于平台超管（platform super admin）BI 管理页：连接状态卡片 + 仪表板列表表格。
+ * 风格对齐 BillingSubscriptionsAdminPage（订阅审计页）模式（pattern — 模式）。
+ */
+
+.page {
+  padding: var(--spacing-06);
+  height: 100%;
+  overflow: auto;
+}
+
+.headerRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: var(--spacing-05);
+}
+
+.titleNoMargin {
+  margin: 0;
+}
+
+.healthCard {
+  margin-bottom: var(--spacing-05);
+}
+
+.healthRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--spacing-06);
+}
+
+.healthMetric {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-02);
+  min-width: 140px;
+}
+
+.metricLabel {
+  font-size: var(--font-size-caption);
+  color: var(--text-secondary, rgba(0, 0, 0, 0.45));
+}
+
+.metricValue {
+  font-size: var(--font-size-body-lg);
+  font-weight: 500;
+}
+
+.errorMessage {
+  flex: 1 1 auto;
+  min-width: 240px;
+}
+
+.fullWidth {
+  width: 100%;
+}

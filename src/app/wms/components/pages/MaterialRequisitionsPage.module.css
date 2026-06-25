@@ -1,0 +1,7 @@
+.text_placeholder {
+  color: var(--text-placeholder);
+}
+
+.w100 {
+  width: 100%;
+}

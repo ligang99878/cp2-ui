@@ -1,0 +1,15 @@
+.w150 {
+  width: 150px;
+}
+
+.mb16 {
+  margin-bottom: var(--spacing-05);
+}
+
+.mr8 {
+  margin-right: var(--spacing-03);
+}
+
+.w200 {
+  width: 200px;
+}

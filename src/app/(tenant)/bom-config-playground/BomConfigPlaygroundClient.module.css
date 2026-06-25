@@ -1,0 +1,15 @@
+.container {
+  padding: var(--spacing-06);
+}
+
+.controls {
+  margin-top: var(--spacing-05);
+}
+
+.templateSelect {
+  width: 320px;
+}
+
+.resultBox {
+  margin-top: var(--spacing-06);
+}

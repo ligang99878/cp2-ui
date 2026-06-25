@@ -1,0 +1,56 @@
+.nodeWrapper {
+  position: relative;
+}
+
+.leftBar {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: var(--interactive);
+}
+
+.cardBody {
+  padding: var(--spacing-04) 14px var(--spacing-04) 18px;
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.nodeName {
+  font-size: var(--font-size-heading-02);
+  color: var(--text-primary);
+  max-width: 200px;
+}
+
+.cooperateTag {
+  margin-right: 0;
+  font-size: 11px;
+}
+
+.summaryText {
+  font-size: var(--font-size-caption);
+  display: block;
+}
+
+.deleteButton {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 20px;
+  height: 20px;
+  border: none;
+  background: var(--text-helper);
+  color: var(--background);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  font-size: 10px;
+}

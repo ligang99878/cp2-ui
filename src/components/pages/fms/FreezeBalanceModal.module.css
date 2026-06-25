@@ -1,0 +1,45 @@
+.w100 {
+  width: 100%;
+}
+
+.drawerBody {
+  padding: var(--spacing-05) var(--spacing-06);
+  flex: 1;
+  overflow: auto;
+}
+
+.infoRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-04) var(--spacing-06);
+  padding: var(--spacing-04) var(--spacing-05);
+  margin-bottom: var(--spacing-05);
+  background: var(--layer-01, #f5f5f5);
+  font-size: var(--font-size-heading-02);
+  color: rgba(0, 0, 0, 0.85);
+}
+
+.infoItem {
+  white-space: nowrap;
+}
+
+.frozenAmount {
+  color: rgba(0, 0, 0, 0.45);
+}
+
+.availableAmount {
+  color: var(--support-success, #52c41a);
+  font-weight: 500;
+}
+
+.computedRow {
+  margin: 0 0 var(--spacing-06);
+  font-size: var(--font-size-heading-02);
+  color: rgba(0, 0, 0, 0.65);
+  line-height: 32px;
+}
+
+.computedVal {
+  color: var(--support-success, #52c41a);
+  font-weight: 500;
+}

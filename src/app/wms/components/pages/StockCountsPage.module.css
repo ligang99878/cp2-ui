@@ -1,0 +1,15 @@
+.w100 {
+  width: 100%;
+}
+
+.text_placeholder {
+  color: var(--text-placeholder);
+}
+
+.support_success {
+  color: var(--support-success);
+}
+
+.support_error {
+  color: var(--support-error);
+}

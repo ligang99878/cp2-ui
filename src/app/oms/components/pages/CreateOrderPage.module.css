@@ -1,0 +1,27 @@
+.flexCol {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: var(--layer-01);
+  position: relative;
+}
+
+.flexCenter {
+  padding: var(--spacing-03) var(--spacing-05);
+  background: var(--background);
+  border-bottom: 1px solid var(--border-default, #e5e6eb);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.weight600 {
+  font-size: var(--font-size-heading-02);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.flexRow {
+  display: flex;
+  gap: var(--spacing-03);
+}

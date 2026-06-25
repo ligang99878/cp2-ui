@@ -1,0 +1,63 @@
+/* BillingSubscriptionsAdminPage — 订阅管理页样式 */
+
+.page {
+  padding: var(--spacing-06);
+  height: 100%;
+  overflow: auto;
+}
+
+.headerRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: var(--spacing-05);
+}
+
+.titleNoMargin {
+  margin: 0;
+}
+
+.filterBar {
+  margin-bottom: var(--spacing-05);
+}
+
+.filterStatus {
+  width: 180px;
+}
+
+.filterPlan {
+  width: 240px;
+}
+
+.filterTenant {
+  width: 240px;
+}
+
+.filterSort {
+  width: 220px;
+}
+
+.detailCard {
+  margin-bottom: var(--spacing-05);
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+.eventDescNote {
+  margin-bottom: var(--spacing-04);
+}
+
+.eventMeta {
+  font-size: var(--font-size-caption);
+}
+
+.payloadBlock {
+  margin: 0;
+  padding: var(--spacing-03);
+  background: var(--color-bg-secondary, var(--layer-01, #f5f5f5));
+  font-size: 11px;
+  max-width: 600px;
+  overflow: auto;
+}

@@ -1,0 +1,11 @@
+.flexAlign {
+  padding-bottom: var(--spacing-03);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+  flex-wrap: wrap;
+}
+
+.hidden {
+  display: none;
+}

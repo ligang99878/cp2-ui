@@ -1,0 +1,19 @@
+.sectionTitle {
+  margin-bottom: var(--spacing-04);
+  margin-top: var(--spacing-02);
+  font-size: var(--font-size-heading-02);
+}
+
+.drawerFooter {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--spacing-03);
+}
+
+.divider {
+  margin: var(--spacing-03) 0 var(--spacing-05);
+}
+
+.sectionBlock {
+  margin-bottom: var(--spacing-05);
+}

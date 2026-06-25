@@ -1,0 +1,15 @@
+.weight600 {
+  margin-bottom: var(--spacing-06);
+  font-weight: 600;
+}
+
+.mb16 {
+  font-size: 48px;
+  color: var(--interactive);
+  margin-bottom: var(--spacing-05);
+}
+
+.padded {
+  padding: var(--spacing-08);
+  text-align: center;
+}

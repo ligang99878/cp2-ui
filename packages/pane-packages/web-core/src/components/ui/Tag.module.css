@@ -1,0 +1,116 @@
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-01);
+  padding: 0 var(--spacing-03);
+  height: 22px;
+  /* 与 antd Tag 组件 token 对齐：fontSize 11px / borderRadius 2px / fontWeight 500 */
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 20px;
+  border-radius: 2px;
+  border: 1px solid var(--border-default);
+  background: var(--layer-01);
+  color: var(--text-primary);
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+
+.tag--borderless {
+  border-color: transparent;
+}
+
+/* Preset colors */
+.tag--default {
+  background: var(--layer-01);
+  border-color: var(--border-default);
+  color: var(--text-primary);
+}
+
+.tag--success {
+  background: var(--support-success-bg);
+  border-color: rgba(25, 128, 56, 0.25);
+  color: var(--support-success);
+}
+
+.tag--processing,
+.tag--blue {
+  background: var(--support-info-bg);
+  border-color: rgba(15, 98, 254, 0.25);
+  color: var(--support-info);
+}
+
+.tag--error,
+.tag--red {
+  background: var(--support-error-bg);
+  border-color: var(--support-error-border);
+  color: var(--support-error);
+}
+
+.tag--warning,
+.tag--orange,
+.tag--gold {
+  background: var(--support-warning-bg);
+  border-color: var(--support-warning-border);
+  color: #8a6d14;
+}
+
+.tag--green {
+  background: var(--support-success-bg);
+  border-color: rgba(25, 128, 56, 0.25);
+  color: var(--support-success);
+}
+
+.tag--cyan {
+  background: #e6fffb;
+  border-color: rgba(8, 151, 156, 0.25);
+  color: #08979c;
+}
+
+.tag--purple,
+.tag--geekblue {
+  background: #f9f0ff;
+  border-color: rgba(114, 46, 209, 0.25);
+  color: #722ed1;
+}
+
+.tag--magenta,
+.tag--volcano {
+  background: #fff0f6;
+  border-color: rgba(235, 47, 150, 0.25);
+  color: #c41d7f;
+}
+
+.tag--lime {
+  background: #fcffe6;
+  border-color: rgba(124, 179, 5, 0.25);
+  color: #5b8c00;
+}
+
+/* Custom color (via CSS variables) */
+.tag--custom {
+  background: var(--tag-bg);
+  border-color: var(--tag-color);
+  color: var(--tag-color);
+}
+
+.tag__icon {
+  display: inline-flex;
+  align-items: center;
+  font-size: 12px;
+}
+
+.tag__close {
+  display: inline-flex;
+  align-items: center;
+  margin-left: var(--spacing-01);
+  cursor: pointer;
+  font-size: 11px;
+  color: var(--text-secondary);
+  opacity: 0.7;
+  transition: opacity var(--duration-fast-02) var(--easing-standard);
+}
+
+.tag__close:hover {
+  opacity: 1;
+}

@@ -1,0 +1,147 @@
+.padded {
+  text-align: center;
+  padding: var(--spacing-05);
+  color: var(--text-placeholder);
+}
+
+.padded2 {
+  height: 100%;
+  padding: 10px;
+}
+
+.flexCol {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-04);
+}
+
+.flexCol2 {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: var(--background);
+  overflow: hidden;
+}
+
+.weight600 {
+  padding: var(--spacing-04) var(--spacing-05) var(--spacing-03);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.flexCenter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--spacing-02) var(--spacing-05) var(--spacing-03);
+  flex-wrap: wrap;
+  gap: var(--spacing-03);
+}
+
+.w180 {
+  width: 180px;
+}
+
+.bordered {
+  border: 1px solid var(--border-default, #d9d9d9);
+}
+
+.padded3 {
+  flex: 1;
+  padding: 0 var(--spacing-05);
+  overflow: auto;
+}
+
+.flexJustify {
+  padding: var(--spacing-03) var(--spacing-05);
+  font-size: var(--font-size-caption);
+  color: var(--text-placeholder);
+  border-top: 1px solid var(--border-default, #e5e6eb);
+  display: flex;
+  justify-content: space-between;
+}
+
+.interactive {
+  color: var(--interactive);
+}
+
+.supportSuccess {
+  color: var(--support-success);
+}
+
+.supportWarning {
+  color: var(--support-warning);
+}
+
+.supportError {
+  color: var(--support-error);
+}
+
+.textPlaceholder {
+  color: var(--text-placeholder);
+}
+
+.textSecondary {
+  color: var(--text-secondary);
+}
+
+.weight500 {
+  color: var(--interactive);
+  font-weight: 500;
+}
+
+.text12 {
+  font-size: var(--font-size-caption);
+}
+
+/* milestone drawer */
+.milestoneCard {
+  padding: var(--spacing-04) var(--spacing-05);
+  background: var(--layer-01);
+  margin-bottom: var(--spacing-04);
+}
+
+.milestoneTitle {
+  font-weight: 500;
+  font-size: var(--font-size-heading-02);
+  margin-bottom: var(--spacing-02);
+  color: var(--text-primary);
+}
+
+.milestoneDesc {
+  font-size: var(--font-size-caption);
+  color: var(--text-secondary);
+  margin-bottom: var(--spacing-03);
+}
+
+.taskRow {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+  padding: var(--spacing-02) 0;
+  font-size: var(--font-size-body);
+}
+
+.taskDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.taskDotCompleted {
+  composes: taskDot;
+  background: var(--support-success);
+}
+
+.taskDotInProgress {
+  composes: taskDot;
+  background: var(--interactive);
+}
+
+.taskDotPending {
+  composes: taskDot;
+  background: var(--border-default, #d9d9d9);
+}

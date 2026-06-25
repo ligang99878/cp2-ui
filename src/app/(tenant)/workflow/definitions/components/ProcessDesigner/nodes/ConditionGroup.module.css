@@ -1,0 +1,86 @@
+.conditionHeader {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-03);
+  padding: var(--spacing-02) 10px;
+  background: var(--background);
+  border: 1px solid var(--border-default, #d9d9d9);
+  cursor: pointer;
+  margin-bottom: 14px;
+}
+
+.diamondIcon {
+  width: 10px;
+  height: 10px;
+  background: var(--support-warning);
+  transform: rotate(45deg);
+  display: inline-block;
+}
+
+.conditionHeaderText {
+  font-size: var(--font-size-caption);
+  color: var(--text-primary);
+}
+
+.deleteButton {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 20px;
+  height: 20px;
+  border: none;
+  background: var(--text-helper);
+  color: var(--background);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  font-size: 10px;
+}
+
+.branchesContainer {
+  display: flex;
+  align-items: flex-start;
+  gap: 0;
+  position: relative;
+}
+
+.branchDivider {
+  width: 1px;
+  align-self: stretch;
+  background: var(--border-subtle);
+}
+
+.mergeBar {
+  margin-top: var(--spacing-03);
+  height: 2px;
+  background: var(--text-disabled);
+  border-radius: 1px;
+}
+
+.branchColumn {
+  flex: 1 1 0;
+  min-width: 240px;
+  padding: 0 var(--spacing-04);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.connectorLine {
+  width: 2px;
+  height: 12px;
+  background: var(--text-disabled);
+}
+
+.addNodeWrapper {
+  position: relative;
+}
+
+.unsupportedNode {
+  padding: var(--spacing-03) var(--spacing-04);
+  font-size: var(--font-size-caption);
+  color: var(--support-error);
+  border: 1px dashed var(--support-error, #ff4d4f);
+}

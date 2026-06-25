@@ -1,0 +1,42 @@
+.uploadContainer {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--background);
+  cursor: pointer;
+}
+
+.uploadContent {
+  text-align: center;
+}
+
+.iconRow {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.uploadTitle {
+  font-size: var(--font-size-body-lg);
+  color: var(--text-secondary);
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.uploadTitleLink {
+  color: var(--interactive);
+  cursor: pointer;
+}
+
+.uploadHint {
+  font-size: var(--font-size-heading-02);
+  color: var(--text-placeholder);
+  line-height: 1.6;
+}
+
+.hiddenInput {
+  display: none;
+}

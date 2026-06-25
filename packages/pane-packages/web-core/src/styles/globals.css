@@ -1,0 +1,964 @@
+@import '@fontsource-variable/inter';
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap');
+@import url('https://cdn.jsdelivr.net/npm/misans/lib/Normal/MiSans-Regular.min.css');
+@import url('https://cdn.jsdelivr.net/npm/misans/lib/Normal/MiSans-Medium.min.css');
+
+/* AG Grid v35+ Theming API: 不再需要手动导入 CSS 文件
+ * 主题通过 theme prop 传递（见 ag-grid-theme.ts），CSS 由 AG Grid 自动注入
+ * 如果保留此处的 @import 会触发 AG Grid Error #106
+ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* BEGIN_AUTO_TOKENS — Auto-generated from design-tokens.ts. DO NOT EDIT MANUALLY. */
+:root {
+  --brand-10: #deebf7;
+  --brand-20: #b4d6ec;
+  --brand-30: #7fbae0;
+  --brand-40: #4a9dd4;
+  --brand-50: #1a86df;
+  --brand-60: #0078d4;
+  --brand-70: #006cbd;
+  --brand-80: #005ba1;
+  --brand-90: #00487e;
+  --brand-100: #00355d;
+  --gray-10: #f3f3f3;
+  --gray-20: #e0e0e0;
+  --gray-30: #c6c6c6;
+  --gray-40: #a8a8a8;
+  --gray-50: #8d8d8d;
+  --gray-60: #6f6f6f;
+  --gray-70: #525252;
+  --gray-80: #393939;
+  --gray-90: #262626;
+  --gray-100: #161616;
+  --blue-10: #edf5ff;
+  --blue-20: #d0e2ff;
+  --blue-30: #a6c8ff;
+  --blue-40: #78a9ff;
+  --blue-50: #4589ff;
+  --blue-60: #0f62fe;
+  --blue-70: #0043ce;
+  --blue-80: #002d9c;
+  --blue-90: #001d6c;
+  --blue-100: #001141;
+  --background: #ffffff;
+  --background-hover: rgba(0,120,212,0.05);
+  --layer-01: #f0f2f5;
+  --layer-02: #ffffff;
+  --layer-hover-01: rgba(0,120,212,0.05);
+  --layer-selected-01: rgba(0,120,212,0.06);
+  --overlay-bg: rgba(22, 22, 22, 0.5);
+  --text-primary: #161616;
+  --text-secondary: #525252;
+  --text-placeholder: #a8a8a8;
+  --text-helper: #6f6f6f;
+  --text-on-color: #ffffff;
+  --text-disabled: #c6c6c6;
+  --link-primary: #0078d4;
+  --link-primary-hover: #006cbd;
+  --icon-primary: #161616;
+  --icon-secondary: #525252;
+  --icon-interactive: #0078d4;
+  --border-subtle: #eef1f6;
+  --border-strong: #d8dde6;
+  --border-interactive: #0078d4;
+  --border-disabled: #c6c6c6;
+  --interactive: #0078d4;
+  --interactive-hover: #006cbd;
+  --interactive-active: #005ba1;
+  --focus: #0078d4;
+  --field-01: #f3f3f3;
+  --field-02: #ffffff;
+  --field-border: #8d8d8d;
+  --highlight: #b4d6ec;
+  --row-hover: rgba(0, 120, 212, 0.05);
+  --row-selected: rgba(0, 120, 212, 0.06);
+  --support-error: #da1e28;
+  --support-success: #198038;
+  --support-warning: #f1c21b;
+  --support-info: #0f62fe;
+  --support-error-bg: #ffeceb;
+  --support-success-bg: #e8f6ec;
+  --support-warning-bg: #fdf6dd;
+  --support-info-bg: #ebf2ff;
+  --bg-page: #f0f2f5;
+  --bg-container: #ffffff;
+  --bg-elevated: #ffffff;
+  --bg-subtle: #fafbfd;
+  --bg-hover: rgba(0,120,212,0.05);
+  --bg-selected: rgba(0,120,212,0.06);
+  --brand-selected-dark: rgba(0, 120, 212, 0.35);
+  --brand-selected-dark-hover: rgba(0, 120, 212, 0.45);
+  --brand-shadow-light: rgba(0, 120, 212, 0.15);
+  --brand-shadow-medium: rgba(0, 120, 212, 0.22);
+  --border-default: #e6eaf0;
+  --border-strongest: #8d8d8d;
+  --shadow-overlay: 0 8px 16px rgba(15, 22, 30, 0.06), 0 24px 48px rgba(15, 22, 30, 0.10);
+  --font-family: "Inter Variable", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-family-mono: "SF Mono", SFMono-Regular, ui-monospace, Menlo, Monaco, Consolas, monospace;
+  --font-size-caption: 12px;
+  --font-size-label: 12px;
+  --font-size-helper-text: 12px;
+  --font-size-body: 13px;
+  --font-size-body-lg: 16px;
+  --font-size-heading-01: 12px;
+  --font-size-heading-02: 14px;
+  --font-size-heading-03: 18px;
+  --font-size-heading-04: 20px;
+  --font-size-heading-05: 28px;
+  --font-size-heading-06: 32px;
+  --font-size-heading-07: 38px;
+  --line-height-caption: 16px;
+  --line-height-label: 16px;
+  --line-height-body: 18px;
+  --line-height-body-compact: 18px;
+  --line-height-body-lg: 24px;
+  --line-height-heading-01: 20px;
+  --line-height-heading-02: 24px;
+  --line-height-heading-03: 24px;
+  --line-height-heading-04: 28px;
+  --line-height-heading-05: 32px;
+  --line-height-heading-06: 40px;
+  --line-height-heading-07: 48px;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --letter-spacing-caption: 0.32px;
+  --letter-spacing-body: 0.16px;
+  --letter-spacing-heading: 0px;
+  --spacing-01: 2px;
+  --spacing-025: 3px;
+  --spacing-02: 4px;
+  --spacing-03: 8px;
+  --spacing-04: 12px;
+  --spacing-05: 16px;
+  --spacing-06: 24px;
+  --spacing-07: 32px;
+  --spacing-08: 40px;
+  --spacing-09: 48px;
+  --spacing-10: 64px;
+  --height-sm: 28px;
+  --height-md: 37px;
+  --height-lg: 46px;
+  --border-radius: 4px;
+  --radius-md: 4px;
+  --radius-lg: 4px;
+  --radius-xxs: 2px;
+  --radius-md-lg: 0px;
+  --grid-row-height: 40px;
+  --grid-header-height: 40px;
+  --grid-condensed-row-height: 32px;
+  --grid-font-size: 14px;
+  --shadow-01: 0 1px 2px rgba(30,144,255,0.04), 0 1px 3px rgba(0, 0, 0, 0.06);
+  --shadow-02: 0 2px 6px rgba(30,144,255,0.04), 0 8px 24px rgba(15, 22, 30, 0.06);
+  --shadow-float: 0 4px 12px rgba(30,144,255,0.04), 0 2px 6px rgba(15, 22, 30, 0.08);
+  --shadow-card: 0 1px 3px rgba(0,0,0,0.05), 0 2px 8px rgba(30,144,255,0.03);
+  --shadow-none: none;
+  --shadow-overflow: 0 0 0 1px rgba(0, 0, 0, 0.03), 0 2px 8px rgba(0, 0, 0, 0.06);
+  --duration-fast-01: 70ms;
+  --duration-fast-02: 110ms;
+  --duration-moderate-01: 150ms;
+  --duration-moderate-02: 240ms;
+  --duration-slow-01: 400ms;
+  --duration-slow-02: 700ms;
+  --easing-standard: cubic-bezier(0.2, 0, 0.38, 0.9);
+  --easing-entrance: cubic-bezier(0, 0, 0.3, 1);
+  --easing-exit: cubic-bezier(0.4, 0.14, 1, 1);
+  --z-dropdown: 1000;
+  --z-sticky: 1020;
+  --z-fixed: 1030;
+  --z-modal-backdrop: 1040;
+  --z-modal: 1050;
+  --z-popover: 1060;
+  --z-tooltip: 1070;
+  --z-toast: 1080;
+  --sidebar-width: 200px;
+  --sidebar-collapsed-width: 52px;
+  --panel-sidebar-width: 265px;
+  --panel-bg: #ffffff;
+  --header-height: 46px;
+  --header-bg: linear-gradient(to right, #0b1b4e, #0d2883);
+  --header-text: #ffffff;
+  --header-muted-text: rgba(255, 255, 255, 0.85);
+  --header-action-bg: rgba(255, 255, 255, 0.12);
+  --header-action-hover-bg: rgba(255, 255, 255, 0.2);
+  --header-user-hover-bg: rgba(255, 255, 255, 0.08);
+  --header-logo-max-height: 32px;
+  --header-collapsed-logo-size: 22px;
+  --header-action-size: 28px;
+  --page-tabs-min-height: 42px;
+  --page-tabs-border-color: #f0f0f0;
+  --sider-bg: linear-gradient(180deg, #0b1b4e, #0d2883);
+  --sider-text: rgba(255, 255, 255, 0.9);
+  --sider-item-hover-bg: rgba(255, 255, 255, 0.1);
+  --sider-item-selected-bg: rgba(255, 255, 255, 0.18);
+  --sider-item-selected-text: #ffffff;
+  --sider-sub-menu-bg: rgba(255, 255, 255, 0.06);
+  --layout-page-padding: 8px;
+  --layout-page-border-radius: 4px;
+  --layout-section-gap: 24px;
+  --layout-card-padding: 12px;
+  --layout-card-padding-block: 12px;
+  --layout-card-padding-inline: 12px;
+  --layout-form-field-gap: 8px;
+  --layout-inline-gap: 12px;
+  --layout-stack-gap: 8px;
+  --drawer-width-compact: 500px;
+  --drawer-width-standard: 680px;
+  --drawer-width-wide: 730px;
+  --drawer-width-extra: 940px;
+  --drawer-width-full: 1250px;
+  --color-primary: #0078d4;
+  --color-link: #0078d4;
+  --color-link-dark: #ffffff;
+  --color-bg-light: #f0f2f5;
+  --color-bg-dark: #262626;
+  --color-bg-container: #ffffff;
+  --color-bg-subtle: #fafbfd;
+  --color-bg-hover: rgba(0,120,212,0.05);
+  --color-overlay-bg: rgba(22, 22, 22, 0.5);
+  --color-text-primary: #161616;
+  --color-text-secondary: #525252;
+  --color-text-tertiary: #6f6f6f;
+  --color-text-quaternary: #a8a8a8;
+  --color-text-quinary: #6f6f6f;
+  --color-text-white: #ffffff;
+  --color-border: #e6eaf0;
+  --color-border-secondary: #e6eaf0;
+  --color-border-light: #eef1f6;
+  --color-border-default: #8d8d8d;
+  --color-border-subtle: #eef1f6;
+  --color-text-apple-secondary: #6f6f6f;
+  --color-text-apple-tertiary: #a8a8a8;
+  --color-text-apple-muted: #6f6f6f;
+  --color-surface-dark-1: #262626;
+  --color-surface-dark-2: #262626;
+  --color-row-hover: rgba(0, 120, 212, 0.05);
+  --color-row-selected: rgba(0, 120, 212, 0.06);
+  --color-primary-subtle: #bdd9ff;
+  --color-success: #198038;
+  --color-warning: #f1c21b;
+  --color-error: #da1e28;
+  --color-success-bg: #e8f6ec;
+  --color-warning-bg: #fdf6dd;
+  --color-error-bg: #ffeceb;
+  --color-error-border: rgba(218,30,40,0.30);
+  --color-info-bg: #ebf2ff;
+  --color-grid-border: #e6eaf0;
+  --color-grid-row-border: #eef1f6;
+  --color-grid-col-border: transparent;
+  --color-grid-header-bg: #fafbfd;
+  --color-grid-header-text: #161616;
+  --color-grid-odd-row-bg: transparent;
+  --font-body: "Inter Variable", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: "Inter Variable", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "SF Mono", SFMono-Regular, ui-monospace, Menlo, Monaco, Consolas, monospace;
+  --font-size-base: 14px;
+  --font-size-lg: 16px;
+  --font-size-sm: 12px;
+  --font-size-xl: 20px;
+  --font-size-xs: 12px;
+  --font-size-grid: 14px;
+  --font-size-md: 12px;
+  --radius-xs: 4px;
+  --radius-micro: 4px;
+  --radius-sm: 4px;
+  --radius-standard: 4px;
+  --radius-comfortable: 4px;
+  --radius-large: 6px;
+  --radius-xl: 6px;
+  --radius-pill: 9999px;
+  --spacing-xs: 4px;
+  --spacing-micro: 8px;
+  --spacing-sm: 8px;
+  --spacing-12: 12px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --control-height: 32px;
+  --control-height-lg: 48px;
+  --control-height-sm: 32px;
+  --row-height-grid: 40px;
+  --header-height-grid: 40px;
+  --box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 1px 3px rgba(0, 0, 0, 0.06);
+  --box-shadow-secondary: 0 2px 4px rgba(0, 0, 0, 0.04), 0 4px 8px rgba(0, 0, 0, 0.06);
+}
+/* END_AUTO_TOKENS */
+
+html,
+body {
+  font-family: var(--font-family);
+  font-size: var(--font-size-body);
+  line-height: calc(20 / 14);
+  letter-spacing: var(--letter-spacing-body);
+  color: var(--text-primary);
+  background-color: var(--layer-01);
+  font-optical-sizing: auto;
+  font-feature-settings: 'kern' 1, 'liga' 1;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  height: 100%;
+  width: 100%;
+  /* 外观模式切换过渡动画（appearance mode transition） */
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* Ensure Ant Design App wrapper fills viewport for full-width layout */
+.ant-app {
+  width: 100%;
+  height: 100%;
+}
+
+::selection {
+  background: var(--brand-20, #bdd9ff);
+  color: var(--text-primary);
+}
+
+/* ==================== Brand Gradients（§2.6 仅 3 个）==================== */
+:root {
+  --brand-gradient-vertical: linear-gradient(180deg, var(--brand-50, #1a86df), var(--brand-60, #0078d4));
+  --brand-gradient-horizontal: linear-gradient(90deg, var(--brand-50, #1a86df), var(--brand-60, #0078d4));
+  --brand-divider-fade: linear-gradient(90deg, var(--brand-selected-dark), transparent 60%);
+}
+
+/* ==================== Appearance Seed Tokens（外观种子变量，亮色默认值）==================== */
+/* ThemeContext 在运行时会根据 appearance 模式覆盖以下变量 */
+/* SSR / 首帧未水合阶段使用下列 light 默认值，避免闪烂 */
+:root {
+  --seed-bg: #ffffff;
+  --seed-fg: #1a1a1a;
+  --seed-surface: #f5f5f5;
+  --seed-primary: #0078d4;
+  --seed-accent: #0078d4;
+  --seed-border: #e8e8e8;
+  --seed-primary-tint: #deebf7;
+  --seed-radius: 4px;
+  --seed-spacing: 16px;
+  --seed-fg-muted: color-mix(in srgb, var(--seed-fg) 60%, transparent);
+  --seed-fg-subtle: color-mix(in srgb, var(--seed-fg) 40%, transparent);
+}
+
+/* ==================== Tabular Nums（§3.5 数字等宽对齐）==================== */
+.tabular-nums,
+.ant-table-cell,
+[data-type="number"],
+[data-type="code"],
+.ant-statistic-content {
+  font-feature-settings: 'tnum' 1, 'lnum' 1;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border-default);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--brand-selected-dark-hover);
+}
+
+/* ==================== AG Grid 补充样式 ==================== */
+/* 全宽行(展开详情)：移除单元格所有内边距，使嵌套内容与父行精确对齐 */
+.ag-full-width-row > .ag-cell {
+  padding: 0;
+  background-color: var(--layer-01);
+}
+
+/* autoHeight 模式下移除 Alpine 主题默认的 min-height（150px），避免数据行少时底部出现空白 */
+.ag-layout-auto-height .ag-center-cols-viewport,
+.ag-layout-auto-height .ag-center-cols-container {
+  min-height: unset !important;
+}
+
+/* 表格底部收尾线 - 为无外框主题补回底部边框 */
+.ag-root-wrapper {
+  border-bottom: 1px solid var(--color-grid-border) !important;
+}
+
+/* 操作按钮容器 */
+.ag-root-wrapper .action-cell {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+/* 链接样式按钮 */
+.ag-root-wrapper .action-link {
+  color: var(--color-link);
+  cursor: pointer;
+  padding: 0 var(--spacing-xs);
+  transition: color 0.2s;
+}
+
+.ag-root-wrapper .action-link:hover {
+  color: var(--color-primary);
+}
+
+/* AG Grid 表格内操作按钮 - 与 Ant Design Button 一致 */
+.ag-root-wrapper .ag-cell .ant-btn {
+  margin-right: var(--spacing-sm);
+}
+
+.ag-root-wrapper .ag-cell .ant-btn:last-child {
+  margin-right: 0;
+}
+
+/* ==================== Ant Design focus outline（§10/§11.2）==================== */
+/* focus-visible 使用 3px 品牌色光环，保留键盘焦点可见性 */
+*:focus-visible {
+  outline: none !important;
+  outline-offset: 0 !important;
+}
+
+/* AG Grid 筛选器按钮 - 对齐 Ant Design Button 风格 */
+.ag-filter-apply-panel {
+  gap: var(--spacing-03);
+}
+
+.ag-filter-apply-panel .ag-filter-apply-panel-button {
+  margin-left: 0 !important;
+}
+
+.ag-filter-apply-panel .ag-standard-button {
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 1.5715;
+  padding: 0 7px;
+  height: 24px;
+  border: 1px solid #d9d9d9;
+  background-color: #fff;
+  color: rgba(0, 0, 0, 0.88);
+  transition: all 0.2s;
+}
+
+.ag-filter-apply-panel .ag-standard-button:hover {
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+  background-color: #fff;
+}
+
+/* "确定"按钮 - Ant Design primary 风格 */
+.ag-filter-apply-panel-apply-button.ag-standard-button {
+  background-color: var(--color-primary);
+  color: #fff;
+  border-color: var(--color-primary);
+}
+
+.ag-filter-apply-panel-apply-button.ag-standard-button:hover {
+  background-color: var(--brand-70, #1a7bd9);
+  border-color: var(--brand-70, #1a7bd9);
+  color: #fff;
+}
+
+/* ==================== AG Grid 直角/直线风格全局覆盖 ==================== */
+/* 与全局 borderRadius:0 对齐，覆盖 AG Grid 内部硬编码的圆角元素 */
+
+/* 复选框 / 单选按钮 */
+.ag-checkbox-input-wrapper,
+.ag-radio-button-input-wrapper {
+  border-radius: 0 !important;
+}
+
+/* 单元格编辑器输入框 */
+.ag-cell-editor .ag-input-field-input,
+.ag-cell-editor input,
+.ag-cell-editor textarea,
+.ag-cell-editor select {
+  border-radius: 0 !important;
+}
+
+/* 自定义弹窗（context menu / column menu） */
+.ag-menu,
+.ag-popup,
+.ag-popup-child,
+.ag-tooltip {
+  border-radius: 0 !important;
+}
+
+/* 分页按钮 */
+.ag-paging-button {
+  border-radius: 0 !important;
+}
+
+/* 列筛选弹出框 */
+.ag-filter-wrapper,
+.ag-filter-body-wrapper,
+.ag-simple-filter-body-wrapper,
+.ag-mini-filter {
+  border-radius: 0 !important;
+}
+
+/* 列筛选输入框 */
+.ag-filter .ag-input-field-input,
+.ag-filter-filter {
+  border-radius: 0 !important;
+}
+
+/* 顶部工具栏按钮（如有） */
+.ag-side-button-button,
+.ag-status-bar .ag-status-name-value {
+  border-radius: 0 !important;
+}
+
+/* 加载遮罩 */
+.ag-overlay-loading-center {
+  border-radius: 0 !important;
+}
+
+/* 空数据 overlay：top 偏移表头高度，避免文字被表头遮挡（autoHeight 模式下尤为明显） */
+.ag-overlay-no-rows-wrapper {
+  padding-top: var(--ag-header-height, 40px);
+}
+
+/* 分组单元格展开/折叠图标区域 */
+.ag-group-expanded,
+.ag-group-contracted {
+  border-radius: 0 !important;
+}
+
+/* ==================== CRUD Form Grid 间距 ==================== */
+/* rowGap 已由 inline style 控制，清除 Form.Item 自带的 margin-bottom */
+.crud-form-grid .ant-form-item {
+  margin-bottom: 0;
+}
+
+/* ==================== SectionStack 线条分隔 ==================== */
+/* 模块间用 1px 线条区隔，间距上下均分 */
+.section-stack--divided > * + * {
+  border-top: 1px solid var(--border-subtle);
+  margin-top: calc(var(--layout-section-gap) / 2);
+  padding-top: calc(var(--layout-section-gap) / 2);
+}
+
+/* ==================== 语义化布局类（P2）==================== */
+/* ── 标准布局 6 class 体系（Standard 6-class panel layout system）── */
+
+/* ── 页面/区块头部栏（标题 + 操作按钮）── */
+.header-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--spacing-03) var(--spacing-05);
+  min-height: var(--height-lg);
+  gap: var(--spacing-03);
+}
+
+/* ── Tab 下方内容区 ── */
+.tab-body {
+  padding: var(--spacing-05);
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+}
+
+/* ── 自适应网格（卡片/字段等距排列）── */
+.auto-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--spacing-05);
+}
+
+/* ── 页面级多面板全高布局（Page-level multi-panel full-height layout）── */
+.page-panels-layout {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  gap: var(--spacing-03);
+}
+
+/* 单 Card 容器模式：确保 Card body 填满 Card 高度（Single Card container mode：ensure Card body fills Card height）
+ * 解决 ProCrudListPage 内 height: 100% 因 .ant-card-body 未填满外层 Card 而无法解析的问题 */
+.page-panels-layout > .ant-card > .ant-card-body {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* AgGridCrudPage fill 模式：让 antd Spin 根与内容容器成为 flex 列并撑满父容器。
+ * antd 6 Spin 嵌套结构：根 .ant-spin（position:relative） > .ant-spin-section（指示器，absolute 不占空间）
+ *   + .ant-spin-container（内容包裹，默认 position:relative 无高度）。
+ * 此规则仅作用于挂载了 ag-crud-spin-fill 的 Spin，不影响其他 Spin 实例。 */
+.ag-crud-spin-fill {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+.ag-crud-spin-fill > .ant-spin-container {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 分栏布局 — 侧栏面板（Split layout — sidebar panel）
+ * 全站导航容器卡片统一宽度，由 --panel-sidebar-width 单源控制 */
+.panel-sidebar {
+  width: var(--panel-sidebar-width);
+  min-width: var(--panel-sidebar-width);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  align-self: stretch;
+  transition: width 0.25s ease, min-width 0.25s ease;
+  background: var(--panel-bg);
+  border-radius: var(--radius-md-lg);
+}
+
+/* 分栏布局 — 主内容面板（Split layout — main content panel）
+ * 纯布局类，视觉样式由 antd Card 组件提供 */
+.panel-content {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  align-self: stretch;
+  background: var(--panel-bg);
+  border-radius: var(--radius-md-lg);
+}
+
+/* Card body 适配 — 确保 antd Card 内部 body 继承面板布局
+ * 使用 flex:1 + min-height:0 替代 height:100%，避免在 flex 上下文中
+ * 百分比高度解析依赖父元素显式 height 值导致的重渲染高度塌陷 */
+.panel-sidebar .ant-card-body,
+.panel-content .ant-card-body {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  flex: 1;
+  min-height: 0;
+}
+
+/* 单卡片分区布局 — 导航区与内容区共享一个 PaneCard，用分割线区隔 */
+.pane-split-card {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  align-self: stretch;
+}
+
+.pane-split-card__layout {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  overflow: hidden;
+}
+
+.pane-split-card__nav {
+  width: var(--panel-sidebar-width);
+  min-width: var(--panel-sidebar-width);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-right: 1px solid var(--ant-color-border-secondary);
+  background: transparent;
+}
+
+.pane-split-card__content {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-06);
+  overflow: hidden;
+  padding: var(--spacing-04) var(--spacing-06);
+  background: transparent;
+}
+
+.pane-split-card__content--flush {
+  gap: 0;
+  padding: 0;
+}
+
+/* ProCard body 适配 — panel-content 改为 ProCard 后，body 仍需 flex 撑满 */
+.panel-content.ant-pro-card > .ant-pro-card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* ── Tree 图标与文字同行对齐（Tree icon inline alignment）──
+ * 根因：antd 6 .ant-tree-node-content-wrapper 被 blockified 为 display:block，
+ *       当 titleRender 返回的元素带 max-width:100% 时，inline-level 的 icon + title
+ *       总宽度超出容器，icon 被挤到上一行独占。
+ * 修复：将 content-wrapper 改为 inline-flex 容器，icon 和 title 成为 flex items 天然同行；
+ *       同时确保 iconEle 不撑高、不收缩。
+ * 影响：全站所有 antd Tree 组件统一生效。
+ */
+.ant-tree .ant-tree-node-content-wrapper {
+  display: inline-flex !important;
+  align-items: center !important;
+  flex-wrap: nowrap !important;
+}
+
+/* ── 面板内可滚动树/列表区域（Panel scrollable tree body）── */
+.panel-tree-body {
+  flex: 1;
+  overflow: auto;
+  padding: var(--layout-card-padding-block) var(--layout-card-padding-inline);
+}
+
+/* ── 面板底部操作区（Panel footer with top border）
+ * 边框/背景消费 antd 原生 CSS 变量（设计 Token） ── */
+.panel-footer {
+  padding: var(--layout-card-padding-block) var(--layout-card-padding-inline);
+  border-top: 1px solid var(--ant-color-border-secondary);
+  background: var(--ant-color-fill-alter);
+  flex-shrink: 0;
+}
+
+/* ── 导航面板标题区（Nav panel head）── */
+.nav-panel-head {
+  padding: var(--layout-card-padding-block) var(--layout-card-padding-inline);
+  flex-shrink: 0;
+}
+
+/* ── 侧栏折叠修饰类（Sidebar collapsed modifier）── */
+.panel-sidebar--collapsed {
+  width: 0 !important;
+  min-width: 0 !important;
+  border-color: transparent;
+  overflow: hidden;
+  transition: width 0.25s ease, min-width 0.25s ease, border-color 0.25s ease;
+}
+
+/* ── 导航面板标题主标题（Nav panel head title）── */
+.nav-panel-head__title {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+  letter-spacing: -0.01em;
+  line-height: 1.4;
+  margin: 0;
+}
+
+/* ── 导航面板标题副标题（Nav panel head description）── */
+.nav-panel-head__desc {
+  font-size: var(--font-size-caption, 12px);
+  color: var(--text-helper, #8c95a6);
+  margin-top: 2px;
+  line-height: 1.4;
+}
+
+/* ── 面板树滚动条美化（Panel tree body scrollbar styling）── */
+.panel-tree-body::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.panel-tree-body::-webkit-scrollbar-track {
+  background: transparent;
+}
+.panel-tree-body::-webkit-scrollbar-thumb {
+  background: var(--border-subtle, #e0e4ea);
+  border-radius: 3px;
+}
+.panel-tree-body::-webkit-scrollbar-thumb:hover {
+  background: var(--border-default, #c8cdd6);
+}
+
+/* ── 页面级多面板布局响应式断点（Page-level multi-panel layout responsive breakpoint）── */
+@media (max-width: 768px) {
+  .page-panels-layout {
+    flex-direction: column;
+  }
+  .page-panels-layout > .panel-sidebar {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-height: 40vh;
+  }
+
+  .pane-split-card__layout {
+    flex-direction: column;
+  }
+
+  .pane-split-card__nav {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-height: 40vh;
+    border-right: 0;
+    border-bottom: 1px solid var(--ant-color-border-secondary);
+  }
+}
+
+/* ── BrandTabs 品牌色填充背景 + 白色文字（仅用于 .pane-brand-tabs 特殊场景） ── */
+/* 注：.workstation-container 已移除，改由全站标准 Tabs 样式（白底+品牌色下划线）接管 */
+.pane-brand-tabs > .ant-tabs-nav {
+  background: var(--brand-60);
+  border-radius: 0;
+  padding: var(--spacing-03) var(--spacing-05) 0;
+  margin-bottom: var(--spacing-03) !important;
+  border-bottom: none !important;
+}
+
+.pane-brand-tabs > .ant-tabs-nav .ant-tabs-tab {
+  color: rgba(255, 255, 255, 0.75) !important;
+  border-radius: 6px 6px 0 0 !important;
+  padding: 6px var(--spacing-05) !important;
+  margin: 0 var(--spacing-01) !important;
+  transition: background 0.2s, color 0.2s;
+}
+
+.pane-brand-tabs > .ant-tabs-nav .ant-tabs-tab:hover {
+  color: #fff !important;
+}
+
+.pane-brand-tabs > .ant-tabs-nav .ant-tabs-tab-active {
+  background: #fff !important;
+}
+
+.pane-brand-tabs > .ant-tabs-nav .ant-tabs-tab-active .ant-tabs-tab-btn {
+  color: var(--brand-60) !important;
+  font-weight: 500;
+}
+
+
+/* ==================== Puck 编辑器中文化 ==================== */
+/* Puck v0.20 没有 i18n，通过 overrides.tsx 中的 MutationObserver 实现 */
+/* 此处仅保留 CSS 无法通过 JS 处理的极端兜底情况 */
+
+
+/* ═══ ProCard 无视觉模式：统一纯底色平面容器 ═══ */
+/* ProCard（来自 @ant-design/pro-components）作为全站布局容器，统一为白底/无边框/无阴影/无圆角，
+ * 仅保留 flex 布局语义，使页面内容直接平铺在白色背景上。
+ * 覆盖 100+ 处实例，无需逐文件修改。*/
+.ant-pro-card {
+  border: none !important;
+  box-shadow: none !important;
+  border-radius: var(--radius-md-lg, 0) !important;
+  background: transparent !important;
+}
+
+/* ========== 全站统一容器卡片样式 ==========
+ * 白底 + 无圆角 + 无边框 + 无阴影 + 12px 内边距
+ * 覆盖 antd Card、ProCard 及其衍生组件
+ * 注：background 改由 Ant Design theme token (colorBgContainer) 控制，此处不覆盖
+ */
+.ant-card {
+  border-radius: var(--radius-md-lg, 0) !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.ant-card > .ant-card-body {
+  padding: var(--layout-card-padding-block) var(--layout-card-padding-inline) !important;
+}
+
+.ant-pro-card {
+  border-radius: var(--radius-md-lg, 0) !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.ant-pro-card > .ant-pro-card-body {
+  padding: var(--layout-card-padding-block) var(--layout-card-padding-inline) !important;
+}
+
+/* 侧栏面板白底（覆盖 ProCard 的 border:none / transparent） */
+.panel-sidebar.ant-pro-card {
+  border-right: none !important;
+  background: var(--panel-bg) !important;
+  border-radius: var(--radius-md-lg, 0) !important;
+}
+
+/* 去除底部分隔线 */
+.ant-pro-card .ant-pro-card-header {
+  border-bottom: none !important;
+}
+
+/* ProCard 分隔线（split 模式）：去除相邻卡片之间的分隔 */
+.ant-pro-card-divider {
+  background-color: transparent !important;
+}
+
+/* ProCard 的 ant-card 底层也一并纯平面化 */
+.ant-pro-card .ant-card {
+  border: none !important;
+  box-shadow: none !important;
+  border-radius: var(--radius-md-lg, 0) !important;
+  background: transparent !important;
+}
+
+/* ═══ 表格组件在容器卡片中的间距 ═══
+ * 容器卡片 body 已统一为 12px 内边距，表格无需额外 margin/padding。
+ * 覆盖范围：AG Grid（.ag-root-wrapper）、antd Table（.ant-table-wrapper）、ProTable
+ * 注意：表格自身的 flex:1 撑满高度不受影响 */
+.panel-content > .ag-root-wrapper,
+.panel-content > .ant-spin-nested-loading > .ant-spin-container > .ag-root-wrapper,
+.panel-content > .ant-table-wrapper,
+.panel-content > .ant-pro-table,
+.panel-content > .ant-pro-table-list-toolbar + .ant-table-wrapper {
+  margin: 0;
+}
+
+.panel-content > .ag-crud-spin-fill {
+  padding: 0;
+}
+
+/* ── Toolbar Portal 目标容器（工具栏门户目标）──
+ * 确保 portal 渲染的操作按钮不会被 flex 压缩或隐藏 */
+.panel-content-toolbar {
+  flex-shrink: 0;
+}
+
+/* panel-tree-body / panel-footer / nav-panel-head 内部间距由 --layout-card-padding-* 控制 */
+
+/* ========== 全站统一 Tabs 标签样式 — 浏览器 TAB 风格 ==========
+ * 选中标签"长在"内容区上，与下方白色内容区融为一体（Chrome 风格）
+ * 适用于所有 antd Tabs 组件（默认 line 模式）
+ */
+
+/* TAB 容器 - 白色卡片背景，左右拉通与侧边栏/右边缘无缝衔接
+ * 父容器 dashboard-content__inner:has(.ant-tabs-top) 已移除左右 padding，
+ * 因此此处无需负 margin 突破，仅保留内部 padding 对齐 TAB 文字 */
+.ant-tabs-top > .ant-tabs-nav {
+  background: var(--layer-02) !important;
+  box-shadow: var(--shadow-01) !important;
+  margin-bottom: var(--spacing-03) !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  padding: 0 var(--layout-page-padding) !important;
+  min-height: var(--page-tabs-min-height) !important;
+  border-bottom: 1px solid var(--page-tabs-border-color) !important;
+}
+
+.ant-tabs-top > .ant-tabs-nav .ant-tabs-tab-btn {
+  font-size: var(--font-size-heading-02);
+}
+
+/* 选中 TAB 文字 - 品牌色 */
+.ant-tabs-top > .ant-tabs-nav .ant-tabs-tab-active .ant-tabs-tab-btn {
+  color: var(--brand-60) !important;
+  font-weight: var(--font-weight-medium) !important;
+}
+
+/* 下划线（ink-bar）- 品牌色 */
+.ant-tabs-top > .ant-tabs-nav .ant-tabs-ink-bar {
+  background: var(--brand-60) !important;
+  display: block !important;
+}

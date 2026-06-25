@@ -1,0 +1,18 @@
+/* 请假申请表单样式 */
+
+.formContainer {
+  max-width: 720px;
+  margin-top: var(--spacing-06);
+}
+
+.fullInput {
+  width: 100%;
+}
+
+.durationInput {
+  width: 100%;
+}
+
+.suffixInput {
+  width: 30px;
+}

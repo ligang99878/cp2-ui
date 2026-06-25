@@ -1,0 +1,20 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: flex-end;
+  padding: var(--spacing-03) var(--spacing-05);
+  border-bottom: 1px solid var(--antd-color-border-secondary, var(--layer-01, #f0f0f0));
+  flex-shrink: 0;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  padding: 60px;
+}

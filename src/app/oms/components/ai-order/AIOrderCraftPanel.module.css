@@ -1,0 +1,136 @@
+.layerPopoverContent {
+  min-width: 120px;
+}
+
+.layerPopoverHeader {
+  margin-bottom: var(--spacing-03);
+}
+
+.layerItem {
+  padding: var(--spacing-01) 0;
+}
+
+.layerFooterActions {
+  display: flex;
+  gap: 6px;
+  justify-content: flex-end;
+}
+
+.inlineFlex {
+  display: inline-flex;
+  height: 26px;
+  border: 1px solid var(--blue-60, #165dff);
+  overflow: hidden;
+}
+
+.flexAlign {
+  padding: 0 var(--spacing-03);
+  font-size: var(--font-size-caption);
+  line-height: var(--spacing-06);
+  background-color: var(--blue-10);
+  color: var(--interactive);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  user-select: none;
+}
+
+.styled {
+  width: 1px;
+  background-color: var(--blue-30);
+  align-self: stretch;
+}
+
+.flexCenter {
+  width: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--blue-10);
+  color: var(--interactive);
+  cursor: pointer;
+  font-size: 10px;
+}
+
+.text11 {
+  font-size: 11px;
+}
+
+.text10 {
+  font-size: 10px;
+}
+
+.flexCol {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 380px;
+  background-color: var(--background);
+  border-left: 1px solid var(--border-default, #e5e6eb);
+  box-shadow: -4px 0 12px rgba(0,0,0,0.06);
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  animation: slideInFromRight 0.3s ease-out;
+}
+
+.flexAlign2 {
+  display: flex;
+  align-items: center;
+  padding: 10px var(--spacing-04) var(--spacing-03);
+  border-bottom: 1px solid var(--border-default, #e5e6eb);
+  flex-shrink: 0;
+}
+
+.styled2 {
+  width: 3px;
+  height: 12px;
+  background-color: var(--interactive);
+  margin-right: 6px;
+  flex-shrink: 0;
+}
+
+.weight500 {
+  font-size: var(--font-size-heading-02);
+  font-weight: 500;
+  color: var(--text-primary);
+  flex: 1;
+}
+
+.flexCenter2 {
+  cursor: pointer;
+  color: var(--text-placeholder);
+  padding: var(--spacing-01);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.padded {
+  flex: 1;
+  overflow: auto;
+  padding: 6px 10px;
+}
+
+.weight5002 {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--text-placeholder);
+  min-width: 60px;
+  line-height: 26px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.flexRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-02);
+}
+
+.padded2 {
+  padding: var(--spacing-04) var(--spacing-05);
+  border-top: 1px solid var(--border-default, #e5e6eb);
+  flex-shrink: 0;
+}

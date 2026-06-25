@@ -1,0 +1,83 @@
+/* UserPermissionEditor — 用户级菜单权限编辑器样式（user-level menu permission editor styles） */
+
+.loadingContainer {
+  text-align: center;
+  padding: var(--spacing-08);
+}
+
+
+.warningBanner {
+  margin-bottom: var(--spacing-05);
+  padding: var(--spacing-03) var(--spacing-04);
+  background: var(--support-warning-bg);
+  border: 1px solid var(--support-warning-bg, #ffd591);
+}
+
+.disabled {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.audienceSection {
+  margin-bottom: var(--spacing-06);
+}
+
+.audienceLabel {
+  font-weight: 600;
+  font-size: 15px;
+  margin-bottom: var(--spacing-03);
+  color: var(--text-secondary);
+}
+
+.placeholder {
+  color: var(--text-placeholder);
+}
+
+.menuLabelRow {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+  width: 100%;
+}
+
+.menuName {
+  font-weight: 500;
+}
+
+.tagSm {
+  font-size: 11px;
+}
+
+.tagXs {
+  font-size: 10px;
+  opacity: 0.7;
+}
+
+.tagXsLight {
+  font-size: 10px;
+  opacity: 0.6;
+}
+
+.segmentedSlot {
+  margin-left: auto;
+}
+
+.permissionSpace {
+  width: 100%;
+}
+
+.sectionTitle {
+  font-weight: 500;
+  margin-bottom: var(--spacing-03);
+}
+
+.checkboxRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-04);
+}
+
+.sensitiveTag {
+  margin-left: var(--spacing-02);
+  font-size: 10px;
+}

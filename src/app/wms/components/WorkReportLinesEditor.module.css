@@ -1,0 +1,12 @@
+.mb8 {
+  margin-bottom: var(--spacing-03);
+}
+
+.w100 {
+  width: 100%;
+}
+
+.styled {
+  margin-top: var(--spacing-03);
+  text-align: right;
+}

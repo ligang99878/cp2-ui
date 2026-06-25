@@ -1,0 +1,102 @@
+.flexCenter {
+  font-size: 24px;
+  font-style: italic;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.colored {
+  font-size: var(--font-size-body-lg);
+  cursor: pointer;
+  color: var(--text-secondary);
+}
+
+.weightnormal {
+  font-size: var(--font-size-heading-04);
+  font-weight: normal;
+  color: var(--text-secondary);
+  margin-bottom: 57px;
+}
+
+.flexRow {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.flexCol {
+  flex-grow: 1;
+  padding: var(--spacing-06);
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  width: calc((100% - 24px) / 2);
+  background: linear-gradient(125deg, var(--blue-20, #b5e8fd) 1.21%, var(--blue-10, #def3fe) 50.53%, var(--blue-10, #dff4ff) 102.84%);
+}
+
+.mt_60 {
+  margin-top: -60px;
+}
+
+.weightnormal2 {
+  font-size: var(--font-size-body-lg);
+  font-weight: normal;
+  color: var(--text-primary);
+  line-height: 1.5;
+}
+
+.mb4 {
+  margin-bottom: var(--spacing-02);
+}
+
+.flexCol2 {
+  flex-grow: 1;
+  padding: var(--spacing-06);
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  width: calc((100% - 24px) / 2);
+  background: linear-gradient(125deg, var(--blue-10, #dfefff) -14.23%, var(--blue-10, #e4fcff) 98.66%);
+}
+
+.weightnormal3 {
+  font-size: var(--font-size-heading-02);
+  font-weight: normal;
+  color: var(--text-primary);
+  line-height: 1.57;
+  margin-bottom: var(--spacing-07);
+}
+
+.flexJustify {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--spacing-03);
+}
+
+.flexCenter2 {
+  width: 88px;
+  height: 32px;
+  background-color: var(--background);
+  border: 1px solid var(--border-default, #e5e6eb);
+  font-size: var(--font-size-heading-02);
+  color: var(--text-secondary);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flexCenter3 {
+  width: 88px;
+  height: 32px;
+  background-color: var(--interactive);
+  border: none;
+  font-size: var(--font-size-heading-02);
+  color: var(--background);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

@@ -1,0 +1,54 @@
+{
+  "name": "@pane/notification-core",
+  "version": "0.1.0",
+  "private": true,
+  "platform": true,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint \"src/**/*.{ts,tsx}\"",
+    "lint:fix": "eslint \"src/**/*.{ts,tsx}\" --fix",
+    "lint:errors": "eslint \"src/**/*.{ts,tsx}\" --quiet"
+  },
+  "dependencies": {
+    "@alicloud/dysmsapi20170525": "^4.5.1",
+    "@alicloud/openapi-client": "^0.4.15",
+    "@bull-board/api": "^6.13.1",
+    "@bull-board/express": "^6.13.1",
+    "@nestjs/bullmq": "^11.0.4",
+    "@nestjs/common": "^11.1.21",
+    "@nestjs/config": "^4.0.4",
+    "@nestjs/core": "^11.1.21",
+    "@react-email/components": "^0.5.6",
+    "bullmq": "^5.62.0",
+    "react": "^18.3.1",
+    "reflect-metadata": "^0.2.2",
+    "resend": "^6.3.0",
+    "rxjs": "^7.8.2",
+    "zod": "^3.25.76"
+  },
+  "peerDependencies": {
+    "@pane-mdg/shared": "workspace:*",
+    "@pane/iam-core": "workspace:*",
+    "@pane/server-core": "workspace:*",
+    "ioredis": ">=5.0.0"
+  },
+  "devDependencies": {
+    "@pane-mdg/shared": "workspace:*",
+    "@pane/iam-core": "workspace:*",
+    "@pane/server-core": "workspace:*",
+    "@types/react": "^18.3.12",
+    "ioredis": "^5.10.1",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.58.2"
+  }
+}

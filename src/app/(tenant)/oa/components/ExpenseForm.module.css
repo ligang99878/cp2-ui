@@ -1,0 +1,57 @@
+/* 报销申请表单样式 */
+
+.formContainer {
+  max-width: 800px;
+  margin-top: var(--spacing-06);
+}
+
+.fullInput {
+  width: 100%;
+}
+
+.lineItemRow {
+  display: flex;
+  margin-bottom: var(--spacing-03);
+  align-items: flex-start;
+}
+
+.lineItemField {
+  margin-bottom: 0;
+}
+
+.lineItemName {
+  width: 160px;
+}
+
+.quantityInput {
+  width: 100px;
+}
+
+.priceInput {
+  width: 120px;
+}
+
+.lineSubtotal {
+  line-height: var(--ant-control-height, 32px);
+  min-width: 80px;
+  color: var(--ant-color-text-tertiary, var(--text-placeholder, var(--text-placeholder, #999)));
+  text-align: right;
+}
+
+.deleteButton {
+  margin-top: var(--spacing-02);
+}
+
+.addButton {
+  width: 100%;
+}
+
+.totalAmount {
+  font-size: var(--font-size-heading-04);
+  font-weight: 600;
+  color: var(--ant-color-primary, var(--blue-60, #1677ff));
+}
+
+.suffixInput {
+  width: 30px;
+}

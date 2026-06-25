@@ -1,0 +1,91 @@
+/* InventoryValuationPage.module.css */
+
+.pageContainer {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.pageTitle {
+  margin-bottom: var(--spacing-05);
+  font-weight: 600;
+}
+
+.tabsFill {
+  flex: 1;
+}
+
+.toolbarSpace {
+  margin-bottom: var(--spacing-05);
+}
+
+.formMarginTop {
+  margin-top: var(--spacing-05);
+}
+
+.inputFullWidth {
+  width: 100%;
+}
+
+.flexRowWrap {
+  display: flex;
+  gap: var(--spacing-06);
+  flex-wrap: wrap;
+}
+
+.cardPanelFlex {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.cardPanelMinWidthForm {
+  min-width: 360px;
+}
+
+.cardPanelMinWidthResult {
+  min-width: 320px;
+}
+
+.cardHeader {
+  padding: var(--spacing-04) var(--spacing-05);
+  font-weight: 600;
+  border-bottom: 1px solid var(--antd-color-border-secondary, var(--layer-01, #f0f0f0));
+}
+
+.cardBody {
+  padding: var(--spacing-05);
+}
+
+.resultColumn {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-05);
+}
+
+.resultTitle {
+  margin: 0;
+}
+
+.resultTagMargin {
+  margin-top: var(--spacing-02);
+}
+
+.placeholderText {
+  display: block;
+  text-align: center;
+  padding: var(--spacing-08) 0;
+}
+
+.filterInputWidth {
+  width: 150px;
+}
+
+.cardPanelMinWidthForm {
+  min-width: 360px;
+}
+
+.cardPanelMinWidthResult {
+  min-width: 320px;
+}

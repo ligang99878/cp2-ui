@@ -1,0 +1,14 @@
+.padded {
+  padding: var(--spacing-06);
+  text-align: center;
+}
+
+.pvar___spacing_06 {
+  padding: var(--spacing-06);
+}
+
+.padded2 {
+  padding: var(--spacing-04) var(--spacing-05);
+  overflow: auto;
+  height: 100%;
+}

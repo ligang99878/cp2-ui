@@ -1,0 +1,16 @@
+.padded {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  border: 1px solid var(--border-default, #e5e6eb);
+  padding: var(--spacing-04);
+  background: var(--layer-01);
+}
+
+.gridContainer {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  gap: var(--spacing-04);
+  height: 100%;
+}

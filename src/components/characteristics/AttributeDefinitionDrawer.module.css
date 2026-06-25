@@ -1,0 +1,19 @@
+.summary {
+  margin-bottom: var(--spacing-04);
+  padding: var(--spacing-03) var(--spacing-04);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--border-radius);
+  background: var(--layer-01);
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 var(--spacing-04);
+}
+
+.footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--spacing-03);
+}

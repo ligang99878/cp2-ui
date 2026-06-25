@@ -1,0 +1,53 @@
+.flexCol {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.p6px04px {
+  padding: 6px 0 var(--spacing-02);
+}
+
+.p04px {
+  padding: 0 var(--spacing-02);
+}
+
+.flexRow {
+  display: flex;
+  gap: 0;
+}
+
+.styled {
+  width: 2px;
+  height: 8px;
+}
+
+.inlineFlex {
+  display: inline-flex;
+  align-items: center;
+}
+
+.styled2 {
+  width: 4px;
+  flex-shrink: 0;
+}
+
+.p8px12px {
+  padding: var(--spacing-03) var(--spacing-04);
+}
+
+.w72 {
+  width: 72px;
+}
+
+.w64 {
+  width: 64px;
+}
+
+.w44 {
+  width: 44px;
+}
+
+.p02px {
+  padding: 0 var(--spacing-01);
+}

@@ -1,0 +1,28 @@
+.pageWrapper {
+  padding: var(--spacing-06);
+  height: 100%;
+  overflow: auto;
+}
+
+.pageHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-05);
+}
+
+.headerTitle {
+  margin: 0;
+}
+
+.statusSelect {
+  width: 140px;
+}
+
+.modalForm {
+  margin-top: var(--spacing-05);
+}
+
+.fullWidthInput {
+  width: 100%;
+}

@@ -1,0 +1,26 @@
+.page {
+  padding: 0;
+}
+
+.cardTitle {
+  font-size: var(--font-size-body-lg, 15px);
+  font-weight: 600;
+  color: var(--color-text, var(--text-primary, #1d1d1f));
+  letter-spacing: -0.2px;
+}
+
+.desc :global(.ant-descriptions-item-label) {
+  font-size: var(--font-size-body, 14px);
+  color: rgba(0, 0, 0, 0.55);
+  min-width: 110px;
+}
+
+.desc :global(.ant-descriptions-item-content) {
+  font-size: var(--font-size-body, 14px);
+}
+
+.apiUrl {
+  font-size: var(--grid-font-size, 12px);
+  font-family: var(--font-family-mono, monospace);
+  color: var(--text-helper, rgba(0, 0, 0, 0.45));
+}

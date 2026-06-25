@@ -1,0 +1,22 @@
+/* AdjustPriceModal.module.css */
+
+.currentPriceCard {
+  margin-bottom: var(--spacing-05);
+  margin-top: var(--spacing-05);
+}
+
+.currentPriceText {
+  margin: var(--spacing-02) 0;
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+.priceInput {
+  width: 100%;
+}
+
+.unitSuffix {
+  width: 48px;
+}

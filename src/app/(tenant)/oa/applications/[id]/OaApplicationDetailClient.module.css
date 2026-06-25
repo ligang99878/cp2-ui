@@ -1,0 +1,48 @@
+/* OA 申请详情页样式 */
+
+.loadingWrapper {
+  display: flex;
+  justify-content: center;
+  padding: 80px;
+}
+
+.detailWrapper {
+  padding: 0 0 var(--spacing-08);
+}
+
+.headerBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--spacing-06);
+  flex-wrap: wrap;
+  gap: var(--spacing-04);
+}
+
+.titleNoMargin {
+  margin: 0;
+}
+
+.formMeta {
+  margin-bottom: var(--spacing-05);
+}
+
+.separator {
+  border-top: 1px solid var(--ant-color-border-secondary, var(--layer-01, #f0f0f0));
+  padding-top: var(--spacing-05);
+}
+
+.expenseContainer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-05);
+}
+
+.expenseLabel {
+  margin-bottom: var(--spacing-03);
+  display: block;
+}
+
+.errorAmount {
+  color: var(--ant-color-error, var(--support-error, #cf1322));
+}

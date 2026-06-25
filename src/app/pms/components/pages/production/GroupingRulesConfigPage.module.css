@@ -1,0 +1,130 @@
+.flexAlign {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: 1;
+}
+
+.flexAlign2 {
+  cursor: grab;
+  color: var(--text-disabled);
+  display: flex;
+  align-items: center;
+}
+
+.styled {
+  font-size: 11px;
+  line-height: 18px;
+  margin: 0;
+}
+
+.flexAlign3 {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+}
+
+.colored {
+  cursor: pointer;
+  font-size: var(--font-size-body);
+  color: var(--text-helper);
+}
+
+.colored2 {
+  cursor: pointer;
+  font-size: var(--font-size-caption);
+  color: var(--text-placeholder);
+}
+
+.flexCenter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.w140 {
+  width: 140px;
+}
+
+.styled2 {
+  width: 40px;
+  text-align: center;
+  background: var(--layer-01);
+}
+
+.colored3 {
+  color: var(--text-primary);
+  font-size: 10px;
+  margin: 0 var(--spacing-03);
+}
+
+.flexAlign4 {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-04);
+  flex-wrap: wrap;
+}
+
+.colored4 {
+  cursor: pointer;
+  color: var(--text-placeholder);
+  margin-left: var(--spacing-02);
+}
+
+.blockDisplay {
+  display: block;
+}
+
+.mb16 {
+  margin-bottom: var(--spacing-05);
+}
+
+.mb8 {
+  margin-bottom: var(--spacing-03);
+  color: var(--text-placeholder);
+  font-size: var(--font-size-body);
+}
+
+.flexCol {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-03);
+  margin-bottom: var(--spacing-05);
+}
+
+.w160 {
+  width: 160px;
+}
+
+.styled3 {
+  width: 48px;
+  text-align: center;
+  background: var(--layer-01);
+}
+
+.colored5 {
+  cursor: pointer;
+  color: var(--text-placeholder);
+}
+
+.flexRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.colored6 {
+  margin-top: var(--spacing-03);
+  font-size: var(--font-size-caption);
+  color: var(--text-placeholder);
+}
+
+.colored7 {
+  color: var(--text-placeholder);
+  font-size: var(--font-size-body);
+}
+
+.mt8 {
+  margin-top: var(--spacing-03);
+}

@@ -1,0 +1,131 @@
+/**
+ * 登录表单样式（Login Form Styles）
+ *
+ * 右侧白底 · antd 默认浅色主题（antd default light theme），仅做最小化品牌色调整：
+ * - 主按钮（primary button）：品牌色胶囊形 #0078D4
+ * - shake 动画：错误时抖动反馈
+ *
+ * 不再覆盖 input / select / checkbox 的暗色样式 —— 全部使用 antd 原生外观。
+ */
+
+.login-form {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* ===== 错误抖动动画（Error Shake Animation） ===== */
+@keyframes shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20%,
+  60% {
+    transform: translateX(-4px);
+  }
+  40%,
+  80% {
+    transform: translateX(4px);
+  }
+}
+
+/* ===== 主按钮 · 莱茵蓝胶囊形（Primary Button · Rhine Blue Capsule） ===== */
+.login-form .ant-btn-primary {
+  background: #0078D4;
+  border-color: #0078D4;
+  color: #ffffff;
+  border-radius: 9999px;
+  height: 44px;
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: 0.2em;
+  box-shadow: none;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.login-form .ant-btn-primary:hover:not(:disabled) {
+  background: #006cbd;
+  border-color: #006cbd;
+  color: #ffffff;
+}
+
+.login-form .ant-btn-primary:active:not(:disabled) {
+  background: #005ba1;
+  border-color: #005ba1;
+}
+
+.login-form .ant-btn-primary:disabled,
+.login-form .ant-btn-primary[disabled] {
+  background: rgba(0, 120, 212, 0.4);
+  border-color: rgba(0, 120, 212, 0.4);
+  color: rgba(255, 255, 255, 0.75);
+}
+
+/* ===== 表单项间距微调（Form Item Spacing Tweak） ===== */
+.login-form .ant-form-item .ant-form-item-explain,
+.login-form .ant-form-item .ant-form-item-extra {
+  min-height: 0;
+}
+
+/* ===== 切换链接（alt-link · 验证码登录 / 密码登录 切换） ===== */
+.login-form .alt-link {
+  color: #0078D4;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: color 0.2s ease;
+  text-decoration: none;
+}
+
+.login-form .alt-link:hover {
+  color: #006cbd;
+  text-decoration: underline;
+}
+
+/* ===== 注册账号入口（signup-tip · signup-link） ===== */
+.login-form .signup-tip {
+  margin: var(--spacing-05) 0 0;
+  text-align: center;
+  color: rgba(0, 0, 0, 0.55);
+  font-size: 13px;
+  letter-spacing: 0.04em;
+}
+
+.login-form .signup-link {
+  color: #0078D4;
+  margin-left: var(--spacing-02);
+  padding: 0;
+  cursor: pointer;
+  font: inherit;
+  background: none;
+  border: none;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 0.2s ease;
+}
+
+.login-form .signup-link:hover {
+  color: #006cbd;
+}
+
+/* ===== 字段帮助按钮（field-help · 密码输入框尾部圆形按钮） ===== */
+.login-form .field-help {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: rgba(0, 0, 0, 0.45);
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.login-form .field-help:hover {
+  color: #0078D4;
+}

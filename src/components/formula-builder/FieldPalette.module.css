@@ -1,0 +1,9 @@
+.shrink0 {
+  flex-shrink: 0;
+}
+
+.styled {
+  flex: 1;
+  overflow-y: auto;
+  min-height: 0;
+}

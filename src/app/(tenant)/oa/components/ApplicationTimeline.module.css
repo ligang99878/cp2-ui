@@ -1,0 +1,32 @@
+/* 审批进度时间线样式 */
+
+.timelineItemContent {
+  line-height: 1.6;
+}
+
+.actionLabel {
+  margin-left: var(--spacing-03);
+}
+
+.timeText {
+  font-size: var(--font-size-caption);
+}
+
+.commentWrapper {
+  margin-top: var(--spacing-02);
+}
+
+.commentBlock {
+  background: var(--ant-color-bg-layout, var(--layer-01, #fafafa));
+  border-left: 3px solid var(--ant-color-border-secondary, var(--border-default, #d9d9d9));
+  padding-left: var(--spacing-03);
+  display: block;
+  color: var(--ant-color-text-secondary, var(--text-secondary, var(--text-secondary, #595959)));
+  font-size: var(--font-size-body);
+}
+
+.loadingWrapper {
+  display: flex;
+  justify-content: center;
+  padding: var(--spacing-06);
+}

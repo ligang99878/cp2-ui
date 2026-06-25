@@ -1,0 +1,11 @@
+/* PlatformMdmWorkstation 平台 MDM 工作台样式 */
+.workstationContainer {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+}
+
+.eavEntryButton {
+  margin-right: var(--spacing-05);
+}

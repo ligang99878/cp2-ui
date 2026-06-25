@@ -1,0 +1,10 @@
+export { QueueModule } from './queue.module';
+export { QueueService } from './queue.service';
+export { IdempotencyService } from './idempotency.service';
+export { BaseJobProcessor } from './base-job.processor';
+export { QUEUE_NAMES, QUEUE_REGISTRY } from './queue.constants';
+export type { QueueName } from './queue.constants';
+export type { BaseJobData, EmailJobData, ExportJobData, SyncJobData } from './dto/base-job.dto';
+export { baseJobDataSchema, emailJobDataSchema, exportJobDataSchema, syncJobDataSchema } from './dto/base-job.dto';
+export { QueueJob, QUEUE_JOB_METADATA } from './decorators/queue-job.decorator';
+export type { QueueJobMetadata } from './decorators/queue-job.decorator';

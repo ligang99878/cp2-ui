@@ -1,0 +1,10 @@
+.colored {
+  color: var(--interactive);
+  cursor: pointer;
+}
+
+.mb2 {
+  color: var(--interactive);
+  cursor: pointer;
+  margin-bottom: var(--spacing-01);
+}

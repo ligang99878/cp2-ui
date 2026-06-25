@@ -1,0 +1,118 @@
+.w100 {
+  width: 100%;
+}
+
+.flexCol {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 420px;
+  background-color: var(--background);
+  border-left: 1px solid var(--border-default, #e5e6eb);
+  box-shadow: -4px 0 12px rgba(0,0,0,0.06);
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  animation: slideInFromRight 0.3s ease-out;
+}
+
+.flexAlign {
+  display: flex;
+  align-items: center;
+  padding: 10px var(--spacing-04) var(--spacing-03);
+  border-bottom: 1px solid var(--border-default, #e5e6eb);
+  flex-shrink: 0;
+}
+
+.styled {
+  width: 3px;
+  height: 12px;
+  background-color: var(--interactive);
+  margin-right: 6px;
+  flex-shrink: 0;
+}
+
+.weight500 {
+  font-size: var(--font-size-heading-02);
+  font-weight: 500;
+  color: var(--text-primary);
+  flex: 1;
+}
+
+.flexCenter {
+  cursor: pointer;
+  color: var(--text-placeholder);
+  padding: var(--spacing-01);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.padded {
+  flex: 1;
+  overflow: auto;
+  padding: var(--spacing-03) var(--spacing-04);
+}
+
+.mb16 {
+  margin-bottom: var(--spacing-05);
+}
+
+.margin8px012px {
+  margin: var(--spacing-03) 0 var(--spacing-04);
+}
+
+.flexCol2 {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-04);
+}
+
+.flexAlign2 {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-04);
+}
+
+.colored {
+  flex-shrink: 0;
+  width: 70px;
+  text-align: right;
+  color: var(--text-placeholder);
+  font-size: var(--font-size-body);
+}
+
+.flex1 {
+  flex: 1;
+}
+
+.margin16px012px {
+  margin: var(--spacing-05) 0 var(--spacing-04);
+}
+
+.mb12 {
+  margin-bottom: var(--spacing-04);
+}
+
+.padded2 {
+  text-align: center;
+  padding: var(--spacing-04) 0;
+}
+
+.padded3 {
+  color: var(--text-placeholder);
+  font-size: var(--font-size-body);
+  padding: var(--spacing-02) 0;
+}
+
+.padded4 {
+  padding: 10px var(--spacing-04);
+  border-top: 1px solid var(--border-default, #e5e6eb);
+  flex-shrink: 0;
+}
+
+.flexRow {
+  display: flex;
+  gap: var(--spacing-03);
+}

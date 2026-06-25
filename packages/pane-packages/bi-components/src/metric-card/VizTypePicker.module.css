@@ -1,0 +1,56 @@
+/**
+ * VizTypePicker 样式模块（Style Module）。
+ *
+ * 8 种图表类型（chart types，图表类型）卡片网格（card grid，卡片网格）。
+ */
+
+.container {
+  padding: 8px 4px;
+}
+
+.card {
+  cursor: pointer;
+  border: 1px solid var(--border-color, rgba(0, 0, 0, 0.1));
+  padding: 16px 16px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+  background-color: var(--bg-elevated, #ffffff);
+}
+
+.card:hover {
+  border-color: var(--color-primary, #1677ff);
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.cardSelected {
+  border-color: var(--color-primary, #1677ff);
+  box-shadow: 0 0 0 2px rgba(22, 119, 255, 0.18);
+}
+
+.icon {
+  font-size: 28px;
+  color: var(--color-primary, #1677ff);
+  line-height: 1;
+}
+
+.iconMuted {
+  color: var(--text-secondary, rgba(0, 0, 0, 0.55));
+}
+
+.name {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.desc {
+  font-size: 12px;
+  color: var(--text-secondary, rgba(0, 0, 0, 0.55));
+  line-height: 1.4;
+}

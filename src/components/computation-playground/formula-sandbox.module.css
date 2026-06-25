@@ -1,0 +1,17 @@
+.flexCol {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: auto;
+  padding: var(--spacing-04) var(--spacing-05);
+}
+
+.styled {
+  width: 160px;
+  font-family: monospace;
+}
+
+.styled2 {
+  width: 120px;
+  font-family: monospace;
+}

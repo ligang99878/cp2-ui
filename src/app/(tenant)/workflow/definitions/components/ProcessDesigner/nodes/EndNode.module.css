@@ -1,0 +1,14 @@
+.flexCenter {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: var(--border-subtle);
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--font-size-heading-02);
+  font-weight: 500;
+  border: 1px solid var(--border-default, #d9d9d9);
+  user-select: none;
+}

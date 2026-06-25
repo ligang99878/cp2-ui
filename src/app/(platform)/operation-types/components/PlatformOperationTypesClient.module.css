@@ -1,0 +1,28 @@
+.pageWrapper {
+  padding: var(--layout-page-padding, 12px);
+  height: 100%;
+  overflow: auto;
+}
+
+.pageHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-05, 16px);
+}
+
+.headerTitle {
+  margin: 0;
+}
+
+.modalForm {
+  margin-top: var(--spacing-05, 16px);
+}
+
+.fullWidthInput {
+  width: 100%;
+}
+
+.cardPanel {
+  padding: var(--spacing-05, 16px);
+}

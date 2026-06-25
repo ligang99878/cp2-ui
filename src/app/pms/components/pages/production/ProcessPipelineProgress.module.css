@@ -1,0 +1,276 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-05);
+  padding: var(--spacing-05) 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+.loadingText {
+  padding: var(--spacing-05);
+  color: var(--text-placeholder);
+  text-align: center;
+}
+
+.emptyRow {
+  color: var(--text-placeholder);
+  padding: var(--spacing-03) 0;
+  font-size: var(--font-size-caption);
+}
+
+/* ---- 区块标题 ---- */
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--spacing-03);
+  flex-wrap: wrap;
+}
+
+.sectionTitle {
+  font-size: var(--font-size-heading-02);
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.skuSelect {
+  width: 160px;
+}
+
+/* ---- 整体进度区 ---- */
+
+.overallSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-04);
+  padding-bottom: var(--spacing-04);
+  border-bottom: 1px solid var(--border-subtle);
+  flex-shrink: 0;
+}
+
+/* ---- 汇总统计 ---- */
+
+.summaryStats {
+  display: flex;
+  gap: var(--spacing-06);
+}
+
+.statItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 60px;
+}
+
+.statValue {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.statLabel {
+  font-size: var(--font-size-caption);
+  color: var(--text-secondary);
+}
+
+.completed {
+  color: var(--support-success);
+}
+
+.inProgress {
+  color: var(--blue-60);
+}
+
+.pending {
+  color: var(--text-placeholder);
+}
+
+/* ---- 流水线轨道 ---- */
+
+.pipelineSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-03);
+}
+
+.pipelineTrack {
+  display: flex;
+  align-items: stretch;
+  gap: 0;
+  overflow-x: auto;
+  padding: var(--spacing-03) 0;
+}
+
+.skuPipelineTrack {
+  display: flex;
+  align-items: stretch;
+  gap: 0;
+  overflow-x: auto;
+  padding: var(--spacing-03) 0;
+  flex: 1;
+}
+
+/* ---- 节点 ---- */
+
+.pipelineNode {
+  min-width: 120px;
+  max-width: 140px;
+  border: 2px solid var(--gray-30);
+  border-radius: var(--radius-md-lg);
+  padding: var(--spacing-03);
+  background: var(--background);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-02);
+}
+
+.pipelineNode:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+
+.nodeCompleted {
+  border-color: var(--support-success);
+  background: var(--support-success-bg);
+}
+
+.nodeInProgress {
+  border-color: var(--blue-60);
+  background: var(--support-info-bg);
+}
+
+.nodePending {
+  border-color: var(--gray-30);
+  background: var(--layer-01);
+}
+
+.nodeEmpty {
+  border-color: var(--gray-20);
+  background: var(--layer-01);
+  opacity: 0.7;
+}
+
+.nodeBottleneck {
+  box-shadow: 0 0 0 3px var(--support-warning);
+}
+
+.nodeName {
+  font-weight: 600;
+  font-size: var(--font-size-body);
+  color: var(--text-primary);
+  text-align: center;
+}
+
+.nodeStats {
+  font-size: var(--font-size-body-02);
+  color: var(--text-secondary);
+  text-align: center;
+}
+
+.nodeProgress {
+  margin: 0 -4px;
+}
+
+.nodeProgress :global(.ant-progress-inner) {
+  background-color: var(--layer-01);
+}
+
+.nodeLabels {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px;
+}
+
+.miniTag {
+  font-size: 10px;
+  line-height: 16px;
+  padding: 0 4px;
+  margin: 0;
+}
+
+/* ---- 箭头连线 ---- */
+
+.arrowConnector {
+  width: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.arrowLine {
+  width: 100%;
+  height: 2px;
+  background: var(--gray-30);
+}
+
+.arrowHead {
+  position: absolute;
+  right: 0;
+  width: 0;
+  height: 0;
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+  border-left: 7px solid var(--gray-30);
+}
+
+/* ---- 瓶颈提示 ---- */
+
+.bottleneckAlert {
+  background: var(--support-warning-bg);
+  border: 1px solid var(--support-warning-border);
+  border-radius: var(--radius-md-lg);
+  padding: var(--spacing-03) var(--spacing-04);
+  font-size: var(--font-size-body-02);
+  color: var(--text-primary);
+}
+
+.bottleneckLabel {
+  font-weight: 500;
+  color: var(--support-warning);
+}
+
+/* ---- SKU 列表 ---- */
+
+.skuList {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-04);
+}
+
+.skuRow {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-04);
+  padding: var(--spacing-04);
+  background: var(--layer-01);
+  border-radius: var(--radius-md-lg);
+  border: 1px solid var(--border-subtle);
+}
+
+.skuInfo {
+  width: 160px;
+  flex-shrink: 0;
+}
+
+.skuName {
+  font-weight: 500;
+  color: var(--text-primary);
+  font-size: var(--font-size-body);
+  margin-bottom: var(--spacing-01);
+}
+
+.skuMeta {
+  font-size: var(--font-size-caption);
+  color: var(--text-secondary);
+}

@@ -1,0 +1,22 @@
+.margin0 {
+  margin: 0;
+}
+
+.flexCol {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.styled {
+  flex: 1;
+  min-height: 200px;
+}
+
+.gridColumn {
+  grid-column: span 2;
+}
+
+.w100 {
+  width: 100%;
+}

@@ -1,0 +1,30 @@
+/* 平台特征管理页样式 */
+
+.pageContainer {
+  padding: var(--layout-page-padding, 12px);
+  height: 100%;
+  overflow: auto;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-05, 16px);
+}
+
+.toolbarTitle {
+  margin: 0;
+}
+
+.statusFilter {
+  width: 140px;
+}
+
+.modalForm {
+  margin-top: var(--spacing-05, 16px);
+}
+
+.fullWidthInput {
+  width: 100%;
+}

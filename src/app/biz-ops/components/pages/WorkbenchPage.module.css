@@ -1,0 +1,69 @@
+.pageContainer {
+  padding: var(--spacing-06);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-05);
+}
+
+.dueDatePlaceholder {
+  color: var(--text-placeholder);
+}
+
+.overdueBadge {
+  color: var(--support-error);
+  font-weight: 500;
+}
+
+.urgentDueBadge {
+  color: var(--support-warning);
+  font-weight: 500;
+}
+
+.iconInteractive {
+  color: var(--interactive);
+}
+
+.iconPurple {
+  color: var(--color-purple);
+}
+
+.iconError {
+  color: var(--support-error);
+}
+
+.iconSuccess {
+  color: var(--support-success);
+}
+
+.filterSelect {
+  width: 140px;
+}
+
+.drawerContent {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-06);
+}
+
+.timelineTitle {
+  margin-bottom: var(--spacing-04);
+}
+
+.timelineAction {
+  font-weight: 500;
+}
+
+.timelineActor {
+  color: var(--text-placeholder);
+  font-weight: 400;
+  margin-left: var(--spacing-03);
+}
+
+.timelineActorIcon {
+  margin-right: var(--spacing-02);
+}
+
+.timelineTime {
+  color: var(--text-placeholder);
+  font-size: var(--font-size-caption);
+}

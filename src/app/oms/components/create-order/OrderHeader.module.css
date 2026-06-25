@@ -1,0 +1,83 @@
+/* ── 布局关键类已迁移至内联样式（避免 Turbopack CSS Module 注入时序问题） ── */
+/* 以下类仅供 Popover 弹框 / 第二行 / 附件等非首帧关键区域使用 */
+
+.colored {
+  color: var(--text-disabled);
+  margin: 0 6px;
+  user-select: none;
+}
+
+.w80 {
+  width: 80px;
+}
+
+.flexCol {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-04);
+  min-width: 360px;
+  padding: var(--spacing-02) 0;
+}
+
+.flexAlign2 {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+}
+
+.colored2 {
+  color: var(--text-placeholder);
+  font-size: var(--font-size-caption);
+  white-space: nowrap;
+}
+
+.text12 {
+  font-size: var(--font-size-caption);
+}
+
+.w70 {
+  width: 70px;
+}
+
+.flexAlign3 {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+  flex-wrap: wrap;
+}
+
+.flexJustify {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--spacing-03);
+  margin-top: var(--spacing-02);
+  padding-top: var(--spacing-03);
+  border-top: 1px solid var(--layer-01, #f0f0f0);
+}
+
+.text13 {
+  font-size: var(--font-size-body);
+}
+
+.styled {
+  font-size: var(--font-size-body);
+  white-space: nowrap;
+}
+
+.hidden {
+  display: none;
+}
+
+.styled2 {
+  width: 120px;
+  flex-shrink: 0;
+}
+
+.styled3 {
+  flex: 1;
+  min-width: 0;
+}
+
+.w1002 {
+  width: 100%;
+}

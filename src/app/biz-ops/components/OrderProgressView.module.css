@@ -1,0 +1,76 @@
+.container {
+  padding: 0;
+}
+
+.summaryRow {
+  margin-bottom: var(--spacing-05);
+}
+
+.filterBar {
+  display: flex;
+  gap: var(--spacing-04);
+  margin-bottom: var(--spacing-05);
+  align-items: center;
+}
+
+.orderCard {
+  margin-bottom: var(--spacing-04);
+  cursor: default;
+}
+
+.orderCardAtRisk {
+  border-left: 4px solid #ff4d4f;
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.orderNo {
+  font-weight: 600;
+  color: #1890ff;
+  cursor: pointer;
+}
+
+.orderNo:hover {
+  text-decoration: underline;
+}
+
+.deliveryInfo {
+  font-size: var(--font-size-body);
+  color: #666;
+}
+
+.riskBadge {
+  color: #ff4d4f;
+  font-weight: 500;
+}
+
+.stagesWrap {
+  margin: var(--spacing-05) 0;
+}
+
+.progressRow {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-05);
+}
+
+.deliveryCountdown {
+  font-size: var(--font-size-body);
+  white-space: nowrap;
+}
+
+.tasksRow {
+  margin-top: var(--spacing-04);
+  display: flex;
+  gap: var(--spacing-03);
+  flex-wrap: wrap;
+}
+
+.pagination {
+  margin-top: var(--spacing-05);
+  text-align: right;
+}

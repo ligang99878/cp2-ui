@@ -1,0 +1,12 @@
+.mb24 {
+  margin-bottom: var(--spacing-06);
+}
+
+.mb12 {
+  margin-bottom: var(--spacing-04);
+}
+
+.styled {
+  margin-top: var(--spacing-03);
+  text-align: right;
+}

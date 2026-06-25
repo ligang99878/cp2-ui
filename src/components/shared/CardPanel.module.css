@@ -1,0 +1,5 @@
+.flexCol {
+  width: 240px;
+  display: flex;
+  flex-direction: column;
+}

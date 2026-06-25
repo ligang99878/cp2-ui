@@ -1,0 +1,32 @@
+.mb12 {
+  margin-bottom: var(--spacing-04);
+}
+
+.w200 {
+  width: 200px;
+}
+
+.w130 {
+  width: 130px;
+}
+
+.w180 {
+  width: 180px;
+}
+
+.w150 {
+  width: 150px;
+}
+
+.w120 {
+  width: 120px;
+}
+
+.w220 {
+  width: 220px;
+}
+
+.colored {
+  font-size: var(--font-size-caption);
+  color: var(--text-helper);
+}

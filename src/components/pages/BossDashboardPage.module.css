@@ -1,0 +1,16 @@
+/* ═══ BossDashboardPage — iframe 嵌入 cognovate 智千里 ═══
+ * 100% 一模一样，UI 颜色保持 cognovate 原样
+ * ============================================================ */
+
+.root {
+  width: 100%;
+  height: calc(100vh - 48px);
+  overflow: hidden;
+}
+
+.iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+}

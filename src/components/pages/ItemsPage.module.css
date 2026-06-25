@@ -1,0 +1,51 @@
+.styled {
+  margin: 0;
+  font-size: var(--font-size-caption);
+  flex-shrink: 0;
+}
+
+.rounded {
+  margin: 0;
+  line-height: var(--line-height-body-compact);
+}
+
+.padded {
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  min-width: 0;
+  color: var(--interactive);
+}
+
+.padded2 {
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  min-width: 0;
+}
+
+.styled2 {
+  background: transparent;
+  font-family: var(--font-family);
+}
+
+.w100 {
+  width: 100%;
+}
+
+.colored {
+  color: var(--interactive);
+  cursor: pointer;
+}
+
+.mtvar___spacing_03 {
+  margin-top: var(--spacing-03);
+}
+
+.support_error {
+  color: var(--support-error);
+}
+
+.w240 {
+  width: 240px;
+}

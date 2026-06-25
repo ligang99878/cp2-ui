@@ -1,0 +1,78 @@
+.page {
+  padding: var(--spacing-05);
+  height: 100%;
+  overflow: auto;
+}
+
+.searchCard {
+  margin-bottom: var(--spacing-05);
+}
+
+.searchTitle {
+  margin-top: 0;
+}
+
+.searchSelect {
+  width: 360px;
+}
+
+.tagSpacingLeft8 {
+  margin-left: var(--spacing-03);
+}
+
+.tagSpacingLeft4 {
+  margin-left: var(--spacing-02);
+}
+
+.captionFs12 {
+  font-size: var(--font-size-caption);
+}
+
+.labelFs14 {
+  font-size: var(--font-size-heading-02);
+}
+
+.progressOffset {
+  margin-top: var(--spacing-03);
+}
+
+.timelineCard {
+  margin-top: var(--spacing-05);
+}
+
+.viewBillsLink {
+  margin-left: var(--spacing-05);
+  font-size: var(--font-size-heading-02);
+}
+
+.loadingWrap {
+  text-align: center;
+  padding: var(--spacing-08);
+}
+
+.emptyCard {
+  margin-top: var(--spacing-05);
+}
+
+.statValueCash {
+  color: var(--blue-60, #1677ff);
+}
+
+.statValueMuted {
+  color: var(--text-placeholder, var(--text-placeholder, #999));
+}
+
+.amountPositive {
+  color: var(--support-success, #52c41a);
+  font-weight: 500;
+}
+
+.amountNegative {
+  color: var(--support-error, #ff4d4f);
+  font-weight: 500;
+}
+
+.amountZero {
+  color: inherit;
+  font-weight: 500;
+}

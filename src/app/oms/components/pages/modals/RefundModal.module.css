@@ -1,0 +1,64 @@
+.inlineFlex {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-02);
+}
+
+.support_error {
+  color: var(--support-error);
+}
+
+.fontVariantNumeric {
+  font-variant-numeric: tabular-nums;
+}
+
+.w100 {
+  width: 100%;
+}
+
+.flexAlign {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-02);
+  width: 100%;
+}
+
+.styled {
+  flex: 1;
+  min-width: 0;
+}
+
+.colored {
+  color: var(--text-placeholder);
+  font-size: var(--font-size-caption);
+  flex-shrink: 0;
+}
+
+.colored2 {
+  color: var(--interactive);
+  cursor: pointer;
+  font-size: var(--font-size-caption);
+}
+
+.hidden {
+  display: none;
+}
+
+.flexRow {
+  margin-bottom: var(--spacing-04);
+  display: flex;
+  gap: var(--spacing-06);
+  font-size: var(--font-size-body);
+  color: var(--text-secondary);
+}
+
+.padded {
+  text-align: center;
+  padding: var(--spacing-08);
+  color: var(--text-helper);
+}
+
+.styled2 {
+  height: min(60vh, 600px);
+  min-height: 200px;
+}

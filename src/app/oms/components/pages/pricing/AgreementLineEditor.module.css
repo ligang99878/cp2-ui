@@ -1,0 +1,15 @@
+/* AgreementLineEditor.module.css */
+
+.newLinesLabel {
+  margin: var(--spacing-04) 0 var(--spacing-03);
+  font-size: var(--font-size-caption);
+  color: var(--text-placeholder);
+}
+
+.priceBold {
+  font-weight: 600;
+}
+
+.fullWidth {
+  width: 100%;
+}

@@ -1,0 +1,10 @@
+/* PriceHistoryDrawer.module.css */
+
+.loadingContainer {
+  text-align: center;
+  padding: var(--spacing-08);
+}
+
+.changeDetailText {
+  font-size: var(--font-size-caption);
+}

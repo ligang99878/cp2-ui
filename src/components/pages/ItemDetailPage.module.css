@@ -1,0 +1,139 @@
+.margin0 {
+  margin: 0;
+}
+
+.padded {
+  padding: var(--spacing-10);
+  text-align: center;
+}
+
+.mtvar___spacing_05 {
+  margin-top: var(--spacing-05);
+}
+
+.padded2 {
+  padding: 20px 0;
+  max-width: 800px;
+}
+
+.flexCol {
+  padding: var(--spacing-05) 0;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.flexCenter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--spacing-04);
+}
+
+.colored {
+  font-size: var(--grid-font-size);
+  color: var(--text-placeholder);
+}
+
+.flexRow {
+  display: flex;
+  gap: var(--spacing-05);
+  margin-bottom: var(--spacing-04);
+}
+
+.flexAlign {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-02);
+  font-size: var(--font-size-caption);
+  color: var(--text-placeholder);
+}
+
+.styled {
+  margin: 0;
+  font-size: var(--font-size-caption);
+}
+
+.styled2 {
+  flex: 1;
+  min-height: 200px;
+}
+
+.padded3 {
+  padding: var(--spacing-08);
+  text-align: center;
+}
+
+.shrink0 {
+  flex-shrink: 0;
+}
+
+.flexAlign2 {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+}
+
+.styled3 {
+  font-size: var(--font-size-body-lg);
+  font-family: var(--font-family);
+  letter-spacing: -0.01em;
+}
+
+.roundedvar___border_radius {
+}
+
+.flexRow2 {
+  display: flex;
+  gap: var(--spacing-03);
+  flex-shrink: 0;
+}
+
+.flexCol2 {
+  padding: 0 var(--spacing-06);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.flexJustify {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--spacing-03);
+}
+
+.gridContainer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: var(--spacing-05);
+}
+
+.gridColumn {
+  grid-column: span 2;
+}
+
+.textvar___font_size_body {
+  font-size: var(--font-size-body);
+}
+
+.w100 {
+  width: 100%;
+}
+
+.fontFamily {
+  font-family: var(--font-family-mono);
+}
+
+.flexRow3 {
+  display: flex;
+  gap: var(--spacing-02);
+  flex-wrap: wrap;
+}
+
+.colored2 {
+  color: var(--text-placeholder);
+  font-size: var(--font-size-caption);
+}

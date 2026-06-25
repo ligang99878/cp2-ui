@@ -1,0 +1,40 @@
+.flexAlign {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.flexCol {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.flexCenter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--spacing-03) 0;
+  gap: var(--spacing-03);
+}
+
+.bordered {
+  border: 1px solid var(--border-default, #d9d9d9);
+}
+
+.colored {
+  font-size: var(--font-size-caption);
+  color: var(--text-placeholder);
+}
+
+.styled {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+}
+
+.mt16 {
+  margin-top: var(--spacing-05);
+}

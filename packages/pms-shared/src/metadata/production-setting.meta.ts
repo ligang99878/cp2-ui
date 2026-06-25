@@ -1,0 +1,78 @@
+import { defineEntity, type EntityMeta } from '@pane/shared';
+
+export const PRODUCTION_SETTING_META: EntityMeta = defineEntity({
+  name: 'productionSetting',
+  namePlural: 'productionSettings',
+  label: '生产设置',
+  labelPlural: '生产设置',
+  apiEndpoint: '/production-settings',
+  queryKey: 'production-settings',
+  prismaModel: 'tenantProductionSetting',
+  defaultSort: { field: 'updatedAt', order: 'desc' },
+  defaultPageSize: 1,
+  searchPlaceholder: '',
+  permissions: {
+    create: 'prod:production-setting:create',
+    read: 'prod:production-setting:read',
+    update: 'prod:production-setting:update',
+    delete: 'prod:production-setting:delete',
+  },
+  features: {
+    detail: false,
+    create: false,
+    edit: true,
+    delete: false,
+    batchDelete: false,
+  },
+  fields: [
+    {
+      name: 'deliveryBufferHours',
+      type: 'number',
+      label: '交货缓冲小时',
+      list: { show: true },
+      form: { showInCreate: false, showInEdit: true },
+    },
+    {
+      name: 'cutoffTimeMin',
+      type: 'number',
+      label: '截止时间(分钟)',
+      list: { show: true },
+      form: { showInCreate: false, showInEdit: true },
+    },
+    {
+      name: 'dayStartTimeMin',
+      type: 'number',
+      label: '日开始时间(分钟)',
+      list: { show: true },
+      form: { showInCreate: false, showInEdit: true },
+    },
+    {
+      name: 'vacationCalendar',
+      type: 'string',
+      label: '假期日历',
+      list: { show: false },
+      form: { showInCreate: false, showInEdit: true },
+    },
+    {
+      name: 'groupingRules',
+      type: 'string',
+      label: '分架规则',
+      list: { show: false },
+      form: { showInCreate: false, showInEdit: true },
+    },
+    {
+      name: 'productionCycleConfig',
+      type: 'string',
+      label: '生产周期配置',
+      list: { show: false },
+      form: { showInCreate: false, showInEdit: true },
+    },
+    {
+      name: 'updatedAt',
+      type: 'date',
+      label: '更新时间',
+      list: { show: true },
+      form: { showInCreate: false, showInEdit: false },
+    },
+  ],
+});

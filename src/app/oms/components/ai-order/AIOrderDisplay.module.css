@@ -1,0 +1,104 @@
+.displayContainer {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--background);
+  position: relative;
+  min-width: 0;
+}
+
+.flexCenter {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  min-height: 32px;
+  padding: 0 10px 0 0;
+  background-color: var(--layer-01);
+  border-bottom: 1px solid var(--border-default, var(--border-default, #e5e8ed));
+  font-size: var(--font-size-caption);
+  color: var(--text-primary);
+  user-select: none;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+}
+
+.flexAlign {
+  display: flex;
+  align-items: stretch;
+}
+
+.transformed {
+  transform: scaleX(-1);
+}
+
+.flexAlign2 {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-04);
+  padding: 0 var(--spacing-03);
+  font-size: var(--font-size-caption);
+  color: var(--text-placeholder);
+  white-space: nowrap;
+}
+
+.colored {
+  color: var(--text-primary);
+  margin: 0 var(--spacing-01);
+}
+
+.styled {
+  flex: 1;
+  overflow: auto;
+  min-height: 0;
+}
+
+.styled2 {
+  width: 36px;
+  text-align: center;
+}
+
+.styled3 {
+  width: 50px;
+  text-align: center;
+}
+
+.w100 {
+  width: 100px;
+}
+
+.w180 {
+  width: 180px;
+}
+
+.styled4 {
+  width: 70px;
+  text-align: center;
+}
+
+.w120 {
+  width: 120px;
+}
+
+.styled5 {
+  width: 60px;
+  text-align: center;
+}
+
+.styled6 {
+  width: 80px;
+  text-align: right;
+}
+
+.fullWidth {
+  width: 100px;
+  text-align: right;
+}
+
+.w160 {
+  width: 160px;
+}
+
+.styled7 {
+  width: 90px;
+  text-align: right;
+}

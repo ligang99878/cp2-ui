@@ -1,0 +1,37 @@
+.topBarCenter {
+  flex: 1;
+  justify-content: center;
+}
+
+.topBarInputName {
+  width: 220px;
+}
+
+.topBarInputCode {
+  width: 240px;
+}
+
+.topBarSelect {
+  width: 160px;
+}
+
+.workbench {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: var(--layer-01);
+}
+
+.loadingContainer {
+  width: 100%;
+  height: 100%;
+  background: var(--layer-01);
+}
+
+.errorContainer {
+  padding: var(--spacing-06);
+}
+
+.errorBackButton {
+  margin-top: var(--spacing-05);
+}

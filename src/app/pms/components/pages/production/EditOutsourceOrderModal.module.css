@@ -1,0 +1,16 @@
+.w100 {
+  width: 100%;
+}
+
+.flexRow {
+  display: flex;
+  gap: var(--spacing-05);
+}
+
+.flex1 {
+  flex: 1;
+}
+
+.mb36 {
+  margin-bottom: 36px;
+}

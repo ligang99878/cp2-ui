@@ -1,0 +1,38 @@
+/**
+ * MetricCardWizard 样式模块（Style Module）。
+ *
+ * 主向导（main wizard，主向导）布局：步骤条（Steps）+ 步骤内容（content）+
+ * 底部导航（footer，底部导航）。Modal 内容区使用稳定 min-height（最小高度）
+ * 防止步骤间高度抖动。
+ */
+
+.steps {
+  margin-bottom: 16px;
+}
+
+.content {
+  min-height: 420px;
+  padding: 8px 0;
+}
+
+.basicForm {
+  padding: 8px 4px;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 8px;
+}
+
+.footerSpacer {
+  flex: 1 1 auto;
+}
+
+.summaryHint {
+  font-size: 12px;
+  color: var(--text-secondary, rgba(0, 0, 0, 0.55));
+  margin-bottom: 8px;
+}

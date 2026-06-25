@@ -1,0 +1,36 @@
+/* ── Page container ── */
+.pageContainer {
+  background: var(--background, #fff);
+  padding: var(--spacing-05);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+}
+
+/* ── Spec filter row ── */
+.specFilterRow {
+  padding: var(--spacing-03) 0;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+  flex-wrap: wrap;
+}
+
+/* ── Pagination footer ── */
+.paginationFooter {
+  padding-top: var(--spacing-04);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.totalCount {
+  font-size: var(--font-size-body);
+  color: var(--ant-color-text, var(--text-primary, #1d2129));
+}
+
+/* ── Tabs override ── */
+.statusTabs {
+  margin-bottom: 0;
+}

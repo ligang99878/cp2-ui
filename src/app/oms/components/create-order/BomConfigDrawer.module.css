@@ -1,0 +1,8 @@
+.loadingContainer {
+  text-align: center;
+  padding: var(--spacing-08) 0;
+}
+
+.emptyHint {
+  color: var(--text-secondary);
+}

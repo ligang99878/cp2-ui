@@ -1,0 +1,66 @@
+.container {
+  padding: var(--spacing-06);
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header {
+  margin-bottom: var(--spacing-06);
+}
+
+.title {
+  font-size: var(--font-size-heading-04);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--spacing-05);
+}
+
+.card {
+  cursor: pointer;
+  transition: border-color 0.2s;
+  border: 1px solid var(--border-primary);
+  padding: 20px;
+  background: var(--bg-elevated);
+}
+
+.card:hover {
+  border-color: var(--brand-default);
+}
+
+.cardTitle {
+  font-size: var(--font-size-body-lg);
+  font-weight: 500;
+  color: var(--text-primary);
+  margin-bottom: var(--spacing-03);
+}
+
+.cardMeta {
+  font-size: var(--font-size-caption);
+  color: var(--text-tertiary);
+}
+
+.tags {
+  display: flex;
+  gap: var(--spacing-02);
+  flex-wrap: wrap;
+  margin-top: var(--spacing-04);
+}
+
+.center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 400px;
+  flex-direction: column;
+  gap: var(--spacing-04);
+}
+
+.filterBar {
+  margin-bottom: var(--spacing-05);
+}

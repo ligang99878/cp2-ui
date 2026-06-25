@@ -1,0 +1,127 @@
+.w200 {
+  width: 200px;
+}
+
+.mb8 {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: var(--spacing-03);
+}
+
+.borderBottom {
+  border-bottom: 1px solid var(--layer-01, #f0f0f0);
+}
+
+.weight500 {
+  padding: 6px var(--spacing-02);
+  text-align: left;
+  font-weight: 500;
+  font-size: var(--font-size-body);
+  color: var(--text-placeholder);
+  width: 30px;
+}
+
+.weight5002 {
+  padding: 6px var(--spacing-02);
+  text-align: left;
+  font-weight: 500;
+  font-size: var(--font-size-body);
+  color: var(--text-placeholder);
+  width: 120px;
+}
+
+.weight5003 {
+  padding: 6px var(--spacing-02);
+  text-align: left;
+  font-weight: 500;
+  font-size: var(--font-size-body);
+  color: var(--text-placeholder);
+  width: 110px;
+}
+
+.weight5004 {
+  padding: 6px var(--spacing-02);
+  text-align: left;
+  font-weight: 500;
+  font-size: var(--font-size-body);
+  color: var(--text-placeholder);
+}
+
+.weight5005 {
+  padding: 6px var(--spacing-02);
+  text-align: left;
+  font-weight: 500;
+  font-size: var(--font-size-body);
+  color: var(--text-placeholder);
+  width: 80px;
+}
+
+.weight5006 {
+  padding: 6px var(--spacing-02);
+  text-align: center;
+  font-weight: 500;
+  font-size: var(--font-size-body);
+  color: var(--text-placeholder);
+  width: 60px;
+}
+
+.weight5007 {
+  padding: 6px var(--spacing-02);
+  text-align: center;
+  font-weight: 500;
+  font-size: var(--font-size-body);
+  color: var(--text-placeholder);
+  width: 40px;
+}
+
+.borderBottom2 {
+  border-bottom: 1px solid var(--layer-01, #f5f5f5);
+}
+
+.padded {
+  padding: var(--spacing-02);
+  vertical-align: top;
+  padding-top: var(--spacing-03);
+}
+
+.text13 {
+  font-size: var(--font-size-body);
+}
+
+.padded2 {
+  padding: var(--spacing-02);
+  vertical-align: top;
+}
+
+.mb0 {
+  margin-bottom: 0;
+}
+
+.styled {
+  font-size: var(--font-size-caption);
+  line-height: var(--spacing-06);
+}
+
+.padded3 {
+  padding: var(--spacing-02);
+  vertical-align: top;
+  text-align: center;
+}
+
+.weight5008 {
+  padding: 6px var(--spacing-02);
+  text-align: left;
+  font-weight: 500;
+  font-size: var(--font-size-body);
+  color: var(--text-placeholder);
+  width: 160px;
+}
+
+.text12 {
+  font-size: var(--font-size-caption);
+}
+
+.mb16 {
+  display: block;
+  margin-bottom: var(--spacing-05);
+}

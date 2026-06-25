@@ -1,0 +1,8 @@
+.padded {
+  padding: var(--spacing-08);
+  text-align: center;
+}
+
+.text_placeholder {
+  color: var(--text-placeholder);
+}

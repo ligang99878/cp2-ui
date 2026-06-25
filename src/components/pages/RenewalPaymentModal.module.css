@@ -1,0 +1,57 @@
+.mbvar___spacing_04 {
+  margin-bottom: var(--spacing-04);
+}
+
+.padded {
+  text-align: center;
+  padding: var(--spacing-08) 0;
+}
+
+.styled {
+  text-align: center;
+  margin-top: var(--spacing-05);
+}
+
+.styled2 {
+  display: block;
+  margin-top: var(--spacing-05);
+}
+
+.textCenter {
+  text-align: center;
+}
+
+.margin0 {
+  margin: 0;
+}
+
+.colored {
+  margin: 0;
+  color: var(--interactive);
+}
+
+.padded2 {
+  padding: var(--spacing-05);
+  background: var(--background);
+  border: 1px solid var(--layer-01, #f0f0f0);
+}
+
+.text12 {
+  font-size: var(--font-size-caption);
+}
+
+.flexCenter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.weightnormal {
+  font-size: var(--font-size-heading-02);
+  font-weight: normal;
+}
+
+.padded3 {
+  text-align: center;
+  padding: var(--spacing-06) 0;
+}

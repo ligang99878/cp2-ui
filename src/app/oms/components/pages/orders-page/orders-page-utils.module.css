@@ -1,0 +1,7 @@
+.fontVariantNumeric {
+  font-variant-numeric: tabular-nums;
+}
+
+.defaultCursor {
+  cursor: default;
+}

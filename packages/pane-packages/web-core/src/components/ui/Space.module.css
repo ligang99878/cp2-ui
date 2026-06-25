@@ -1,0 +1,55 @@
+.space {
+  display: inline-flex;
+  column-gap: var(--space-col-gap, 8px);
+  row-gap: var(--space-row-gap, 8px);
+}
+
+.space--horizontal {
+  flex-direction: row;
+  align-items: center;
+}
+
+.space--vertical {
+  display: flex;
+  flex-direction: column;
+}
+
+.space--wrap {
+  flex-wrap: wrap;
+}
+
+.space--align-start {
+  align-items: flex-start;
+}
+
+.space--align-end {
+  align-items: flex-end;
+}
+
+.space--align-center {
+  align-items: center;
+}
+
+.space--align-baseline {
+  align-items: baseline;
+}
+
+/* Space.Compact: 子元素无间隙拼接，共享边框 */
+.compact {
+  display: inline-flex;
+}
+
+.compact > *:not(:first-child) {
+  margin-left: -1px;
+}
+
+.compact > *:first-child {
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.compact > *:last-child {
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+}
+

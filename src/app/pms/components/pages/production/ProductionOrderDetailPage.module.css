@@ -1,0 +1,131 @@
+.flexCol {
+  padding: var(--spacing-05) 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-05);
+  flex-shrink: 0;
+}
+
+.flexCenter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-03);
+}
+
+.weight500 {
+  font-size: var(--font-size-heading-02);
+  font-weight: 500;
+}
+
+.flexCol2 {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+}
+
+.weight5002 {
+  font-size: var(--font-size-heading-02);
+  font-weight: 500;
+  margin-bottom: var(--spacing-03);
+  color: var(--text-primary);
+}
+
+.flexCenter2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.flexCol3 {
+  display: flex;
+  flex-direction: column;
+  background: var(--layer-01);
+  height: 100%;
+  overflow: hidden;
+}
+
+.flexAlign {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-04);
+  background: var(--background);
+  padding: var(--spacing-03) var(--spacing-05);
+  margin: var(--spacing-04) var(--spacing-04) 0;
+}
+
+.flexAlign2 {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+  cursor: pointer;
+  color: var(--interactive);
+}
+
+.inlineBlock {
+  width: 1px;
+  height: 20px;
+  background: var(--border-subtle);
+  display: inline-block;
+}
+
+.weight5003 {
+  font-weight: 500;
+}
+
+.ml8 {
+  margin-left: var(--spacing-03);
+}
+
+.flex1 {
+  flex: 1;
+}
+
+.infoSection {
+  flex-shrink: 0;
+  overflow: auto;
+  max-height: 40%;
+  margin: var(--spacing-04) var(--spacing-04) 0;
+  background: var(--background);
+  padding: var(--spacing-05);
+}
+
+.tabSection {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  margin: var(--spacing-04);
+  background: var(--background);
+  padding: 0 var(--spacing-05);
+}
+
+.flexCol4 {
+  flex: 1;
+  margin: var(--spacing-04);
+  background: var(--background);
+  padding: 0 var(--spacing-05);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  min-height: 0;
+}
+
+.styled {
+  height: 1px;
+  background: var(--layer-01);
+  margin: 0 -16px;
+  flex-shrink: 0;
+}
+
+.flexCol5 {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  padding-top: var(--spacing-04);
+  padding-bottom: var(--spacing-04);
+}

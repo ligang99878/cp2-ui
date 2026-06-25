@@ -1,0 +1,438 @@
+'use client';
+
+import React, { useCallback } from 'react';
+import {
+  Drawer,
+  InputNumber,
+  Switch,
+  Select,
+  Collapse,
+  Button,
+  Space,
+  Tooltip,
+  Typography,
+} from 'antd';
+import { ReloadOutlined, CheckOutlined } from '@ant-design/icons';
+import { designTokens } from '../../styles/design-tokens';
+import type { AgGridConfigState } from './useAgGridConfig';
+
+const { Text } = Typography;
+
+export interface AgGridConfigPanelProps {
+  open: boolean;
+  onClose: () => void;
+  config: AgGridConfigState;
+  onUpdate: <K extends keyof AgGridConfigState>(key: K, value: AgGridConfigState[K]) => void;
+  onReset: () => void;
+  /** 应用配置（重建 Grid 实例，使所有配置项生效） */
+  onApply?: () => void;
+}
+
+interface ConfigItemProps {
+  label: string;
+  description?: string;
+  children: React.ReactNode;
+}
+
+function ConfigItem({ label, description, children }: ConfigItemProps) {
+  return (
+    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '8px 0', borderBottom: '1px solid #f0f0f0' }}>
+      <div style={{ flex: 1, marginRight: designTokens.spacing03 }}>
+        <Text strong style={{ fontSize: 13 }}>{label}</Text>
+        {description && (
+          <div><Text type="secondary" style={{ fontSize: 11 }}>{description}</Text></div>
+        )}
+      </div>
+      <div style={{ flexShrink: 0 }}>{children}</div>
+    </div>
+  );
+}
+
+/**
+ * AgGridConfigPanel - AG Grid 社区版配置面板
+ *
+ * 以 Drawer 形式展示所有可配置项，按分类折叠展示。
+ * 配置即时生效，支持一键重置。
+ */
+export default function AgGridConfigPanel({
+  open,
+  onClose,
+  config,
+  onUpdate,
+  onReset,
+  onApply,
+}: AgGridConfigPanelProps) {
+  const handleReset = useCallback(() => {
+    onReset();
+  }, [onReset]);
+
+  const collapseItems = [
+    {
+      key: 'layout',
+      label: '行与布局',
+      children: (
+        <>
+          <ConfigItem label="行高" description="默认行高 (px)">
+            <InputNumber
+              min={20} max={100} value={config.rowHeight}
+              onChange={(v) => v != null && onUpdate('rowHeight', v)}
+              size="small" style={{ width: 80 }}
+            />
+          </ConfigItem>
+          <ConfigItem label="表头高度" description="列头行高 (px)">
+            <InputNumber
+              min={20} max={80} value={config.headerHeight}
+              onChange={(v) => v != null && onUpdate('headerHeight', v)}
+              size="small" style={{ width: 80 }}
+            />
+          </ConfigItem>
+          <ConfigItem label="行动画" description="行变化时使用动画">
+            <Switch checked={config.animateRows} onChange={(v) => onUpdate('animateRows', v)} size="small" />
+          </ConfigItem>
+          <ConfigItem label="行缓冲" description="视口外预渲染行数">
+            <InputNumber
+              min={0} max={50} value={config.rowBuffer}
+              onChange={(v) => v != null && onUpdate('rowBuffer', v)}
+              size="small" style={{ width: 80 }}
+            />
+          </ConfigItem>
+          <ConfigItem label="DOM 布局" description="normal: 滚动, autoHeight: 自适应, print: 打印">
+            <Select
+              value={config.domLayout} onChange={(v) => onUpdate('domLayout', v)}
+              size="small" style={{ width: 110 }}
+              options={[
+                { label: 'normal', value: 'normal' },
+                { label: 'autoHeight', value: 'autoHeight' },
+                { label: 'print', value: 'print' },
+              ]}
+            />
+          </ConfigItem>
+        </>
+      ),
+    },
+    {
+      key: 'columns',
+      label: '列行为',
+      children: (
+        <>
+          <ConfigItem label="禁止移动列" description="列固定位置不可拖动">
+            <Switch checked={config.suppressMovableColumns} onChange={(v) => onUpdate('suppressMovableColumns', v)} size="small" />
+          </ConfigItem>
+          <ConfigItem label="禁止自适应宽度" description="禁用双击列头自适应">
+            <Switch checked={config.suppressAutoSize} onChange={(v) => onUpdate('suppressAutoSize', v)} size="small" />
+          </ConfigItem>
+          <ConfigItem label="自适应 Padding" description="自适应后追加宽度 (px)">
+            <InputNumber
+              min={0} max={100} value={config.autoSizePadding}
+              onChange={(v) => v != null && onUpdate('autoSizePadding', v)}
+              size="small" style={{ width: 80 }}
+            />
+          </ConfigItem>
+          <ConfigItem label="禁止移列动画" description="拖动列时无动画">
+            <Switch checked={config.suppressColumnMoveAnimation} onChange={(v) => onUpdate('suppressColumnMoveAnimation', v)} size="small" />
+          </ConfigItem>
+          <ConfigItem label="松手才移列" description="拖动时不实时移动，鼠标松开后移动">
+            <Switch checked={config.suppressMoveWhenColumnDragging} onChange={(v) => onUpdate('suppressMoveWhenColumnDragging', v)} size="small" />
+          </ConfigItem>
+          <ConfigItem label="拖出不隐藏列" description="拖出网格不隐藏列">
+            <Switch checked={config.suppressDragLeaveHidesColumns} onChange={(v) => onUpdate('suppressDragLeaveHidesColumns', v)} size="small" />
+          </ConfigItem>
+          <ConfigItem label="维持列顺序" description="新列定义更新后保持列顺序">
+            <Switch checked={config.maintainColumnOrder} onChange={(v) => onUpdate('maintainColumnOrder', v)} size="small" />
+          </ConfigItem>
+        </>
+      ),
+    },
+    {
+      key: 'sorting',
+      label: '排序',
+      children: (
+        <>
+          <ConfigItem label="禁用多列排序" description="禁止 Shift+点击多列排序">
+            <Switch checked={config.suppressMultiSort} onChange={(v) => onUpdate('suppressMultiSort', v)} size="small" />
+          </ConfigItem>
+          <ConfigItem label="总是多列排序" description="点击即多列排序，无需 Shift">
+            <Switch checked={config.alwaysMultiSort} onChange={(v) => onUpdate('alwaysMultiSort', v)} size="small" />
+          </ConfigItem>
+          <ConfigItem label="多排序键" description="使用 Ctrl 替代 Shift 进行多列排序">
+            <Select
+              value={config.multiSortKey ?? 'shift'}
+              onChange={(v) => onUpdate('multiSortKey', v === 'shift' ? undefined : 'ctrl')}
+              size="small" style={{ width: 80 }}
+              options={[
+                { label: 'Shift', value: 'shift' },
+                { label: 'Ctrl', value: 'ctrl' },
+              ]}
+            />
+          </ConfigItem>
+          <ConfigItem label="重音排序" description="排序时考虑重音字符（较慢）">
+            <Switch checked={config.accentedSort} onChange={(v) => onUpdate('accentedSort', v)} size="small" />
+          </ConfigItem>
+        </>
+      ),
+    },
+    {
+      key: 'pagination',
+      label: '分页',
+      children: (
+        <>
+          <ConfigItem label="启用分页" description="显示分页控件">
+            <Switch checked={config.pagination} onChange={(v) => onUpdate('pagination', v)} size="small" />
+          </ConfigItem>
+          <ConfigItem label="每页行数" description="每页显示行数">
+            <InputNumber
+              min={10} max={200} step={10} value={config.paginationPageSize}
+              onChange={(v) => v != null && onUpdate('paginationPageSize', v)}
+              size="small" style={{ width: 80 }}
+              disabled={!config.pagination}
+            />
+          </ConfigItem>
+          <ConfigItem label="自动页大小" description="自动计算每页行数以填满区域">
+            <Switch checked={config.paginationAutoPageSize} onChange={(v) => onUpdate('paginationAutoPageSize', v)} size="small" disabled={!config.pagination} />
+          </ConfigItem>
+        </>
+      ),
+    },
+    {
+      key: 'selection',
+      label: '选择与焦点',
+      children: (
+        <>
+          <ConfigItem label="禁用单元格焦点" description="单元格不可聚焦">
+            <Switch checked={config.suppressCellFocus} onChange={(v) => onUpdate('suppressCellFocus', v)} size="small" />
+          </ConfigItem>
+          <ConfigItem label="允许文本选择" description="可选中单元格内文本">
+            <Switch checked={config.enableCellTextSelection} onChange={(v) => onUpdate('enableCellTextSelection', v)} size="small" />
+          </ConfigItem>
+          <ConfigItem label="禁用行高亮" description="鼠标悬停不高亮行">
+            <Switch checked={config.suppressRowHoverHighlight} onChange={(v) => onUpdate('suppressRowHoverHighlight', v)} size="small" />
+          </ConfigItem>
+        </>
+      ),
+    },
+    {
+      key: 'editing',
+      label: '编辑',
+      children: (
+        <>
+          <ConfigItem label="单击编辑" description="单击即进入编辑模式">
+            <Switch checked={config.singleClickEdit} onChange={(v) => onUpdate('singleClickEdit', v)} size="small" />
+          </ConfigItem>
+          <ConfigItem label="禁止点击编辑" description="点击不触发编辑">
+            <Switch checked={config.suppressClickEdit} onChange={(v) => onUpdate('suppressClickEdit', v)} size="small" />
+          </ConfigItem>
+          <ConfigItem label="失焦停止编辑" description="网格失焦时结束编辑">
+            <Switch checked={config.stopEditingWhenCellsLoseFocus} onChange={(v) => onUpdate('stopEditingWhenCellsLoseFocus', v)} size="small" />
+          </ConfigItem>
+          <ConfigItem label="Enter 向下导航" description="Enter 键移到下方单元格">
+            <Switch checked={config.enterNavigatesVertically} onChange={(v) => onUpdate('enterNavigatesVertically', v)} size="small" />
+          </ConfigItem>
+          <ConfigItem label="编辑后 Enter 向下" description="编辑完成后 Enter 向下">
+            <Switch checked={config.enterNavigatesVerticallyAfterEdit} onChange={(v) => onUpdate('enterNavigatesVerticallyAfterEdit', v)} size="small" />
+          </ConfigItem>
+          <ConfigItem label="撤销/重做" description="启用 Ctrl+Z 撤销编辑">
+            <Switch checked={config.undoRedoCellEditing} onChange={(v) => onUpdate('undoRedoCellEditing', v)} size="small" />
+          </ConfigItem>
+          <ConfigItem label="撤销栈大小" description="最多可撤销的操作数">
+            <InputNumber
+              min={1} max={100} value={config.undoRedoCellEditingLimit}
+              onChange={(v) => v != null && onUpdate('undoRedoCellEditingLimit', v)}
+              size="small" style={{ width: 80 }}
+              disabled={!config.undoRedoCellEditing}
+            />
+          </ConfigItem>
+        </>
+      ),
+    },
+    {
+      key: 'tooltip',
+      label: 'Tooltip',
+      children: (
+        <>
+          <ConfigItem label="使用浏览器 Tooltip" description="使用原生 title 属性">
+            <Switch checked={config.enableBrowserTooltips} onChange={(v) => onUpdate('enableBrowserTooltips', v)} size="small" />
+          </ConfigItem>
+          <ConfigItem label="显示延迟 (ms)" description="鼠标悬停后多久显示">
+            <InputNumber
+              min={0} max={10000} step={100} value={config.tooltipShowDelay}
+              onChange={(v) => v != null && onUpdate('tooltipShowDelay', v)}
+              size="small" style={{ width: 90 }}
+            />
+          </ConfigItem>
+          <ConfigItem label="隐藏延迟 (ms)" description="显示后多久自动隐藏">
+            <InputNumber
+              min={0} max={60000} step={1000} value={config.tooltipHideDelay}
+              onChange={(v) => v != null && onUpdate('tooltipHideDelay', v)}
+              size="small" style={{ width: 90 }}
+            />
+          </ConfigItem>
+          <ConfigItem label="跟随鼠标" description="Tooltip 跟随鼠标移动">
+            <Switch checked={config.tooltipMouseTrack} onChange={(v) => onUpdate('tooltipMouseTrack', v)} size="small" />
+          </ConfigItem>
+          <ConfigItem label="显示模式" description="standard: 始终, whenTruncated: 仅截断时">
+            <Select
+              value={config.tooltipShowMode} onChange={(v) => onUpdate('tooltipShowMode', v)}
+              size="small" style={{ width: 130 }}
+              options={[
+                { label: '始终显示', value: 'standard' },
+                { label: '仅截断时', value: 'whenTruncated' },
+              ]}
+            />
+          </ConfigItem>
+          <ConfigItem label="可交互" description="Tooltip 显示时可与其交互">
+            <Switch checked={config.tooltipInteraction} onChange={(v) => onUpdate('tooltipInteraction', v)} size="small" />
+          </ConfigItem>
+        </>
+      ),
+    },
+    {
+      key: 'scroll',
+      label: '滚动',
+      children: (
+        <>
+          <ConfigItem label="始终显示水平滚动条">
+            <Switch checked={config.alwaysShowHorizontalScroll} onChange={(v) => onUpdate('alwaysShowHorizontalScroll', v)} size="small" />
+          </ConfigItem>
+          <ConfigItem label="始终显示垂直滚动条">
+            <Switch checked={config.alwaysShowVerticalScroll} onChange={(v) => onUpdate('alwaysShowVerticalScroll', v)} size="small" />
+          </ConfigItem>
+          <ConfigItem label="隐藏水平滚动条">
+            <Switch checked={config.suppressHorizontalScroll} onChange={(v) => onUpdate('suppressHorizontalScroll', v)} size="small" />
+          </ConfigItem>
+          <ConfigItem label="新数据不滚动到顶部">
+            <Switch checked={config.suppressScrollOnNewData} onChange={(v) => onUpdate('suppressScrollOnNewData', v)} size="small" />
+          </ConfigItem>
+          <ConfigItem label="垂直滚动防抖" description="慢速机器可获得更平滑滚动">
+            <Switch checked={config.debounceVerticalScrollbar} onChange={(v) => onUpdate('debounceVerticalScrollbar', v)} size="small" />
+          </ConfigItem>
+        </>
+      ),
+    },
+    {
+      key: 'drag',
+      label: '行拖拽',
+      children: (
+        <>
+          <ConfigItem label="启用托管行拖拽" description="允许通过拖拽重排行">
+            <Switch checked={config.rowDragManaged} onChange={(v) => onUpdate('rowDragManaged', v)} size="small" />
+          </ConfigItem>
+          <ConfigItem label="整行可拖" description="点击行任意位置即可拖动">
+            <Switch checked={config.rowDragEntireRow} onChange={(v) => onUpdate('rowDragEntireRow', v)} size="small" disabled={!config.rowDragManaged} />
+          </ConfigItem>
+          <ConfigItem label="多行拖拽" description="可同时拖动多行">
+            <Switch checked={config.rowDragMultiRow} onChange={(v) => onUpdate('rowDragMultiRow', v)} size="small" disabled={!config.rowDragManaged} />
+          </ConfigItem>
+          <ConfigItem label="禁用行拖拽">
+            <Switch checked={config.suppressRowDrag} onChange={(v) => onUpdate('suppressRowDrag', v)} size="small" />
+          </ConfigItem>
+        </>
+      ),
+    },
+    {
+      key: 'export',
+      label: '导出',
+      children: (
+        <>
+          <ConfigItem label="禁用 CSV 导出" description="禁止通过菜单导出 CSV">
+            <Switch checked={config.suppressCsvExport} onChange={(v) => onUpdate('suppressCsvExport', v)} size="small" />
+          </ConfigItem>
+        </>
+      ),
+    },
+    {
+      key: 'rendering',
+      label: '渲染',
+      children: (
+        <>
+          <ConfigItem label="RTL 模式" description="从右到左布局">
+            <Switch checked={config.enableRtl} onChange={(v) => onUpdate('enableRtl', v)} size="small" />
+          </ConfigItem>
+          <ConfigItem label="禁用列虚拟化" description="始终渲染所有列（性能影响大）">
+            <Switch checked={config.suppressColumnVirtualisation} onChange={(v) => onUpdate('suppressColumnVirtualisation', v)} size="small" />
+          </ConfigItem>
+          <ConfigItem label="禁用行虚拟化" description="始终渲染所有行（性能影响大）">
+            <Switch checked={config.suppressRowVirtualisation} onChange={(v) => onUpdate('suppressRowVirtualisation', v)} size="small" />
+          </ConfigItem>
+        </>
+      ),
+    },
+    {
+      key: 'flash',
+      label: '变更闪烁',
+      children: (
+        <>
+          <ConfigItem label="闪烁持续 (ms)" description="数据变更后闪烁时长">
+            <InputNumber
+              min={0} max={5000} step={100} value={config.cellFlashDuration}
+              onChange={(v) => v != null && onUpdate('cellFlashDuration', v)}
+              size="small" style={{ width: 90 }}
+            />
+          </ConfigItem>
+          <ConfigItem label="淡出时长 (ms)" description="闪烁淡出动画时长">
+            <InputNumber
+              min={0} max={5000} step={100} value={config.cellFadeDuration}
+              onChange={(v) => v != null && onUpdate('cellFadeDuration', v)}
+              size="small" style={{ width: 90 }}
+            />
+          </ConfigItem>
+        </>
+      ),
+    },
+    {
+      key: 'menu',
+      label: '列菜单',
+      children: (
+        <>
+          <ConfigItem label="禁用右键菜单" description="不显示右键上下文菜单">
+            <Switch checked={config.suppressContextMenu} onChange={(v) => onUpdate('suppressContextMenu', v)} size="small" />
+          </ConfigItem>
+          <ConfigItem label="始终显示菜单按钮" description="列头菜单图标始终可见">
+            <Switch checked={config.suppressMenuHide} onChange={(v) => onUpdate('suppressMenuHide', v)} size="small" />
+          </ConfigItem>
+          <ConfigItem label="列菜单样式" description="new: 列表式, legacy: 标签页式">
+            <Select
+              value={config.columnMenu} onChange={(v) => onUpdate('columnMenu', v)}
+              size="small" style={{ width: 90 }}
+              options={[
+                { label: 'new', value: 'new' },
+                { label: 'legacy', value: 'legacy' },
+              ]}
+            />
+          </ConfigItem>
+        </>
+      ),
+    },
+  ];
+
+  return (
+    <Drawer
+      title="AG Grid 配置"
+      open={open}
+      onClose={onClose}
+      size={420}
+      extra={
+        <Space>
+          {onApply && (
+            <Tooltip title="重建表格使所有配置生效">
+              <Button icon={<CheckOutlined />} size="small" type="primary" onClick={onApply}>
+                应用
+              </Button>
+            </Tooltip>
+          )}
+          <Tooltip title="恢复默认配置">
+            <Button icon={<ReloadOutlined />} size="small" onClick={handleReset}>
+              重置
+            </Button>
+          </Tooltip>
+        </Space>
+      }
+    >
+      <Collapse
+        defaultActiveKey={['layout', 'columns']}
+        ghost
+        size="small"
+        items={collapseItems}
+      />
+    </Drawer>
+  );
+}

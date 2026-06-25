@@ -1,0 +1,71 @@
+/* AttributePickerDrawer — 平台属性多选抽屉样式 */
+
+.search-input {
+  margin-bottom: var(--spacing-04);
+}
+
+.loading-wrap {
+  display: flex;
+  justify-content: center;
+  padding: var(--spacing-07);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-02);
+}
+
+.item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-03);
+  padding: var(--spacing-03) var(--spacing-04);
+  border: 1px solid var(--border-subtle);
+  background: var(--background);
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.item-checked {
+  border-color: var(--link-primary);
+  background: var(--layer-selected-01);
+}
+
+.item-checkbox {
+  margin-top: var(--spacing-01);
+}
+
+.item-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.item-header {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-02);
+}
+
+.item-type-tag {
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.item-code {
+  font-family: monospace;
+  font-size: var(--font-size-caption);
+}
+
+.item-preview {
+  margin-top: var(--spacing-02);
+  color: var(--text-placeholder);
+  font-size: var(--font-size-caption);
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}

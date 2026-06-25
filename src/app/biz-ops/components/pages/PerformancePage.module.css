@@ -1,0 +1,45 @@
+.pageContainer {
+  padding: var(--spacing-06);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-05);
+}
+
+.periodLabel {
+  font-weight: 500;
+}
+
+.periodSelect {
+  width: 120px;
+}
+
+.rankIconGold {
+  color: var(--support-warning);
+  font-size: var(--font-size-heading-03);
+}
+
+.rankIconSilver {
+  color: var(--text-disabled);
+  font-size: var(--font-size-body-lg);
+}
+
+.rankIconBronze {
+  color: var(--support-warning);
+  font-size: var(--font-size-heading-02);
+}
+
+.iconSuccess {
+  color: var(--support-success);
+}
+
+.iconInteractive {
+  color: var(--interactive);
+}
+
+.iconPurple {
+  color: var(--color-purple);
+}
+
+.iconWarning {
+  color: var(--support-warning);
+}

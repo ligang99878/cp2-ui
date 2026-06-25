@@ -1,0 +1,54 @@
+/* AgreementDetailDrawer.module.css */
+
+.headerCard {
+  margin-bottom: var(--spacing-05);
+}
+
+.headerRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.primaryIcon {
+  color: var(--interactive);
+}
+
+.titleText {
+  font-weight: 600;
+}
+
+.infoRow {
+  display: flex;
+  gap: var(--spacing-06);
+  flex-wrap: wrap;
+}
+
+.infoLabel {
+  font-size: var(--font-size-caption);
+  color: var(--text-placeholder);
+}
+
+.infoValue {
+  font-size: var(--font-size-heading-02);
+  font-weight: 500;
+}
+
+.infoValueNormal {
+  font-size: var(--font-size-heading-02);
+}
+
+.infoId {
+  color: var(--text-placeholder);
+  font-size: var(--font-size-caption);
+}
+
+.divider {
+  margin: var(--spacing-04) 0 var(--spacing-03);
+}
+
+.centeredFlex {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

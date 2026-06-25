@@ -1,0 +1,148 @@
+/* ─── 看板容器 ─────────────────────────────────────────────────────── */
+.board {
+  display: flex;
+  flex-direction: row;
+  gap: var(--spacing-05);
+  min-height: calc(100vh - 380px);
+  align-items: flex-start;
+}
+
+/* ─── 单列 ───────────────────────────────────────────────────────────── */
+.column {
+  flex: 1;
+  min-width: 0;
+  background-color: #fafafa;
+  padding: var(--spacing-04);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-03);
+  transition: background-color 0.15s ease;
+}
+
+.columnDragOver {
+  background-color: #e6f7ff;
+  outline: 2px dashed #1677ff;
+  outline-offset: -2px;
+}
+
+/* ─── 列头 ───────────────────────────────────────────────────────────── */
+.columnHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+  padding-bottom: 10px;
+  border-bottom: 1px solid #f0f0f0;
+  margin-bottom: var(--spacing-02);
+  position: relative;
+  padding-left: 10px;
+}
+
+.columnHeaderBar {
+  position: absolute;
+  left: 0;
+  top: 2px;
+  bottom: 2px;
+  width: 4px;
+  border-radius: 2px;
+}
+
+.columnTitle {
+  font-size: var(--font-size-heading-02);
+  font-weight: 600;
+  color: var(--text-primary, #1a1a1a);
+  flex: 1;
+}
+
+/* ─── 任务卡片 ───────────────────────────────────────────────────────── */
+.card {
+  background: #ffffff;margin-bottom: 0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.04);
+  cursor: pointer;
+  transition: box-shadow 0.15s ease, transform 0.1s ease;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-03);
+  border: 1px solid #f0f0f0;
+}
+
+.card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  transform: translateY(-1px);
+}
+
+.cardDragging {
+  opacity: 0.45;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+  transform: rotate(2deg) scale(1.02);
+}
+
+/* ─── 卡片内部元素 ────────────────────────────────────────────────────── */
+.cardTitle {
+  font-size: var(--font-size-body);
+  font-weight: 500;
+  color: var(--text-primary, #1a1a1a);
+  line-height: 1.4;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.cardTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-02);
+  align-items: center;
+}
+
+.cardMeta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-03);
+}
+
+.cardAssignee {
+  font-size: 11px;
+  color: var(--text-placeholder, #8c8c8c);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-02);
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  max-width: 60%;
+}
+
+.cardSla {
+  font-size: 11px;
+  color: var(--text-placeholder, #8c8c8c);
+  white-space: nowrap;
+}
+
+.cardSlaOverdue {
+  font-size: 11px;
+  color: var(--support-error, #da1e28);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.cardSlaUrgent {
+  font-size: 11px;
+  color: var(--support-warning, #f59e0b);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.cardProgress {
+  margin-top: var(--spacing-01);
+}
+
+/* ─── 空列提示 ───────────────────────────────────────────────────────── */
+.emptyColumn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-07) 0;
+  color: var(--text-placeholder, #bfbfbf);
+  font-size: var(--font-size-caption);
+}

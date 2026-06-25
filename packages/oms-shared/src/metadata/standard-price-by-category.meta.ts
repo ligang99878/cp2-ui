@@ -1,0 +1,90 @@
+import { defineEntity, type EntityMeta } from '@pane/shared';
+
+export const STANDARD_PRICE_BY_CATEGORY_META: EntityMeta = defineEntity({
+  name: 'standardPriceByCategory',
+  namePlural: 'standardPricesByCategory',
+  label: '标准价',
+  labelPlural: '标准价管理',
+  apiEndpoint: '/mdm/oms/standard-prices/by-category',
+  queryKey: 'standardPricesByCategory',
+  prismaModel: 'standardPrice',
+  defaultSort: { field: 'targetCode', order: 'asc' },
+  defaultPageSize: 20,
+  searchPlaceholder: '搜索编码或名称…',
+  permissions: {
+    create: 'pane-order:standard-price:create',
+    read: 'pane-order:standard-price:read',
+    update: 'pane-order:standard-price:update',
+    delete: 'pane-order:standard-price:delete',
+  },
+  features: {
+    detail: false,
+    create: false,
+    edit: false,
+    delete: false,
+    batchDelete: false,
+  },
+  fields: [
+    {
+      name: 'targetCode',
+      type: 'string',
+      label: '编码',
+      list: { show: true, sortable: true, filterable: true, filterType: 'text', width: 140 },
+      search: { searchable: true, filterStrategy: 'contains' },
+    },
+    {
+      name: 'targetName',
+      type: 'string',
+      label: '名称',
+      list: { show: true, sortable: true, width: 200, flex: 1 },
+      search: { searchable: true, filterStrategy: 'contains' },
+    },
+    {
+      name: 'unitPrice',
+      type: 'number',
+      label: '当前单价',
+      list: { show: true, sortable: true, width: 140 },
+    },
+    {
+      name: 'pricingMethod',
+      type: 'enum',
+      label: '计费方式',
+      inputType: 'select',
+      list: {
+        show: true,
+        width: 100,
+        filterable: true,
+        filterType: 'enum',
+        filterOptions: [
+          { label: '按件', value: 'PER_UNIT' },
+          { label: '按面积', value: 'PER_AREA' },
+          { label: '按重量', value: 'PER_WEIGHT' },
+          { label: '按工时', value: 'PER_HOUR' },
+          { label: '固定价', value: 'FIXED' },
+        ],
+      },
+    },
+    {
+      name: 'direction',
+      type: 'enum',
+      label: '方向',
+      inputType: 'select',
+      list: {
+        show: true,
+        width: 80,
+        filterable: true,
+        filterType: 'enum',
+        filterOptions: [
+          { label: '销售', value: 'SALES' },
+          { label: '采购', value: 'PURCHASE' },
+        ],
+      },
+    },
+    {
+      name: 'effectiveFrom',
+      type: 'date',
+      label: '生效日期',
+      list: { show: true, sortable: true, width: 120 },
+    },
+  ],
+});

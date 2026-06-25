@@ -1,0 +1,38 @@
+.flexCol {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.flexCol2 {
+  background: var(--background);
+  padding: var(--spacing-05);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+}
+
+.mb0 {
+  margin-bottom: 0;
+}
+
+.flexAlign {
+  padding: var(--spacing-03) 0;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+  flex-wrap: wrap;
+}
+
+.flexCenter {
+  padding-top: var(--spacing-04);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.colored {
+  font-size: var(--font-size-body);
+  color: var(--text-primary);
+}

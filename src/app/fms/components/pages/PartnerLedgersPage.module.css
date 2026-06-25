@@ -1,0 +1,8 @@
+.attachmentLink {
+  color: var(--interactive);
+  cursor: pointer;
+}
+
+.hiddenContainer {
+  display: none;
+}

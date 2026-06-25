@@ -1,0 +1,30 @@
+.text11 {
+  font-size: 11px;
+}
+
+.styled {
+  background: transparent;
+  font-family: var(--font-family);
+}
+
+.weightnormal {
+  margin-left: var(--spacing-03);
+  font-weight: normal;
+}
+
+.flexRow {
+  display: flex;
+  gap: var(--spacing-05);
+}
+
+.flex1 {
+  flex: 1;
+}
+
+.w100 {
+  width: 100%;
+}
+
+.w120 {
+  width: 120px;
+}

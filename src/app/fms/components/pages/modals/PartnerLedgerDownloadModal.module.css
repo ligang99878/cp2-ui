@@ -1,0 +1,62 @@
+.fieldListWrapper {
+  margin-bottom: var(--spacing-05);
+}
+
+.sectionDivider {
+  margin: 0 0 var(--spacing-04);
+  font-size: var(--font-size-heading-02);
+  font-weight: 600;
+}
+
+.fieldToolbar {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-04);
+  margin-bottom: var(--spacing-03);
+}
+
+.checkAllCheckbox {
+  font-weight: 500;
+}
+
+.searchIcon {
+  color: var(--text-disabled);
+}
+
+.searchInput {
+  width: 180px;
+}
+
+.selectedCount {
+  color: var(--text-placeholder);
+  font-size: var(--font-size-caption);
+  margin-left: auto;
+}
+
+.fieldListPanel {
+  background: var(--layer-01);
+  padding: var(--spacing-03) var(--spacing-04);
+}
+
+.fieldCheckboxGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px var(--spacing-05);
+}
+
+.fieldCheckboxItem {
+  font-size: var(--font-size-body);
+}
+
+.noMatchHint {
+  color: var(--text-placeholder);
+  font-size: var(--font-size-body);
+  text-align: center;
+  padding: var(--spacing-03);
+}
+
+.modalBody {
+  max-height: 70vh;
+  overflow-y: auto;
+  padding-right: var(--spacing-03);
+}

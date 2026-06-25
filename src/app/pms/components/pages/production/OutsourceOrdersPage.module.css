@@ -1,0 +1,11 @@
+/* OutsourceOrdersPage — AgGridCrudPage 模式仅需链接样式 */
+
+.colored {
+  color: var(--interactive);
+  cursor: pointer;
+}
+
+.margin0 {
+  margin: 0;
+}
+

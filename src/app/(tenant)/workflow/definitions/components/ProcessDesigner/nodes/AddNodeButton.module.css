@@ -1,0 +1,18 @@
+.menuList {
+  min-width: 140px;
+}
+
+.menuItem {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+  padding: 6px var(--spacing-04);
+  cursor: pointer;
+  font-size: var(--font-size-body);
+  color: var(--text-primary, var(--text-primary, #262626));
+  transition: background 0.2s;
+}
+
+.iconInteractive {
+  color: var(--interactive);
+}

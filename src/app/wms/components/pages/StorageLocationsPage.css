@@ -1,0 +1,159 @@
+/* ── StorageLocationsPage Layout ──
+   布局属性已由 .page-panels-layout 标准类提供（globals.css）
+   此处仅保留 storage-* 前缀的局部面板样式 ── */
+
+/* ── Tree Panel (left) ── */
+.storage-panel-tree {
+  width: 265px;
+  min-width: 265px;
+  background: var(--background);
+  border-radius: 8px;
+  border: 1px solid var(--border-default, var(--border-default, #e6eaf0));
+  box-shadow: var(--shadow-02, 0 2px 6px rgba(0, 49, 83, 0.04), 0 8px 24px rgba(15, 22, 30, 0.06));
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  align-self: stretch;
+}
+
+.storage-panel-tree__content {
+  flex: 1;
+  overflow: auto;
+  padding: 16px 8px 16px;
+}
+
+.storage-panel-tree__footer {
+  padding: var(--spacing-04);
+  border-top: 1px solid var(--border-subtle, var(--layer-01, #eef1f6));
+  flex-shrink: 0;
+}
+
+/* ── Panel Head ── */
+.storage-panel-head {
+  padding: 16px 16px 14px;
+  flex-shrink: 0;
+  border-bottom: 1px solid var(--border-default, var(--border-default, #e6eaf0));
+  position: relative;
+}
+
+.storage-panel-head::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(0, 49, 83, 0.35), transparent 60%);
+  pointer-events: none;
+}
+
+.storage-panel-head__title {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+  letter-spacing: -0.01em;
+}
+
+.storage-panel-head__desc {
+  font-size: var(--font-size-caption);
+  color: var(--text-helper, var(--text-secondary, #6f6f6f));
+  line-height: var(--line-height-body);
+}
+
+/* ── Detail Panel (right) ── */
+.storage-panel-detail {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
+  background: transparent;
+  min-width: 0;
+}
+
+.storage-detail-header {
+  padding: 16px 20px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border-subtle, var(--layer-01, #eef1f6));
+  flex-shrink: 0;
+}
+
+.storage-detail-header__title {
+  font-size: var(--font-size-body-lg);
+  font-weight: 600;
+  font-family: var(--font-family);
+  color: var(--text-primary);
+}
+
+.storage-detail-body {
+  flex: 1;
+  overflow: auto;
+  padding: 16px 20px;
+}
+
+/* ── Tree Node Title ── */
+.storage-tree-title {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-03);
+  font-size: var(--grid-font-size);
+  font-family: var(--font-family);
+  max-width: 100%;
+}
+
+.storage-tree-title__text {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ── Empty State ── */
+.storage-empty-state {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  min-height: 240px;
+  padding: 32px;
+}
+
+.storage-empty-state__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 420px;
+}
+
+.storage-empty-state__icon {
+  width: 96px;
+  height: 96px;
+  margin-bottom: 16px;
+  background: var(--brand-10, var(--brand-10, #ebf7f3));
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.6) inset,
+    0 0 0 1px rgba(0, 49, 83, 0.12),
+    0 8px 24px rgba(0, 49, 83, 0.10);
+}
+
+.storage-empty-state__title {
+  font-size: var(--font-size-heading-03);
+  font-weight: 600;
+  color: var(--gray-100, var(--text-primary, var(--text-primary, #161616)));
+  margin: 0 0 8px;
+  letter-spacing: -0.01em;
+}
+
+.storage-empty-state__desc {
+  font-size: var(--font-size-body);
+  color: var(--gray-60, var(--text-secondary, #6f6f6f));
+  line-height: 1.65;
+  margin: 0;
+}

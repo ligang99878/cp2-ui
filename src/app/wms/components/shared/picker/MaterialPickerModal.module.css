@@ -1,0 +1,63 @@
+/* MaterialPickerModal styles
+   ============================================================
+   统一物料选择器样式（Unified Material Picker styles）
+
+   - .layout         : Modal 内主容器（flex 横向布局，左树右内容）
+   - .categoryPanel  : 左侧分类树面板（fixed-width via CSS variable）
+   - .categoryTitle  : 分类面板顶部标题
+   - .contentPanel   : 右侧内容区（搜索 + 表格 + 已选提示）
+   - .searchInput    : 顶部搜索框间距
+   - .tableWrapper   : 表格滚动容器
+   - .footerHint     : 底部「已选 N 项」辅助提示
+   - .emptyHint      : 分类树空态提示
+   ============================================================
+*/
+
+.layout {
+  display: flex;
+  gap: var(--spacing-04);
+  height: 480px;
+}
+
+.categoryPanel {
+  width: var(--picker-category-panel-width, 265px);
+  flex-shrink: 0;
+  border-right: 1px solid var(--border-default, var(--border-default, #e6eaf0));
+  padding-right: var(--spacing-03);
+  overflow: auto;
+}
+
+.categoryTitle {
+  margin-bottom: var(--spacing-03);
+  color: var(--text-helper, var(--text-secondary, #6f6f6f));
+  font-size: var(--font-size-caption);
+}
+
+.contentPanel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.searchInput {
+  margin-bottom: var(--spacing-03);
+}
+
+.tableWrapper {
+  flex: 1;
+  overflow: auto;
+}
+
+.footerHint {
+  margin-top: var(--spacing-03);
+  color: var(--text-helper, var(--text-secondary, #6f6f6f));
+  font-size: var(--font-size-caption);
+}
+
+.emptyHint {
+  padding: var(--spacing-05) 0;
+  color: var(--text-placeholder, var(--text-placeholder, #c1c7cd));
+  font-size: var(--font-size-caption);
+  text-align: center;
+}

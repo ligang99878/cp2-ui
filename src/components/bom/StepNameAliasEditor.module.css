@@ -1,0 +1,10 @@
+.flexRow {
+  display: flex;
+  gap: var(--spacing-02);
+  width: 180px;
+}
+
+.styled {
+  margin-left: var(--spacing-02);
+  font-size: 10px;
+}

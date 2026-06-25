@@ -1,0 +1,82 @@
+import { defineEntity, type EntityMeta } from '@pane/shared';
+
+export const SAMPLE_META: EntityMeta = defineEntity({
+  name: 'sample',
+  namePlural: 'samples',
+  label: '示例数据',
+  labelPlural: '示例数据',
+  apiEndpoint: '/samples',
+  queryKey: 'samples',
+  prismaModel: 'sample',
+  defaultSort: { field: 'sortOrder', order: 'asc' },
+  defaultPageSize: 20,
+  searchPlaceholder: '搜索名称…',
+  permissions: {
+    create: 'pane-order:sample:create',
+    read: 'pane-order:sample:read',
+    update: 'pane-order:sample:update',
+    delete: 'pane-order:sample:delete',
+  },
+  features: {
+    detail: false,
+    create: true,
+    edit: true,
+    delete: true,
+    batchDelete: true,
+  },
+  fields: [
+    {
+      name: 'name',
+      type: 'string',
+      label: '名称',
+      required: true,
+      validations: [
+        { type: 'required', message: '请输入名称' },
+        { type: 'maxLength', value: 100, message: '名称最多100个字符' },
+      ],
+      list: { show: true, sortable: true, filterable: true, filterType: 'text' },
+      search: { searchable: true, filterStrategy: 'contains' },
+    },
+    {
+      name: 'sortOrder',
+      type: 'number',
+      label: '排序号',
+      validations: [{ type: 'min', value: 0, message: '排序号不能小于0' }],
+      list: { show: true, sortable: true, width: 100 },
+      form: { showInCreate: true, showInEdit: true },
+    },
+    {
+      name: 'status',
+      type: 'enum',
+      label: '状态',
+      inputType: 'select',
+      list: {
+        show: true,
+        sortable: true,
+        filterable: true,
+        filterType: 'enum',
+        filterOptions: [
+          { label: '启用', value: 'active' },
+          { label: '禁用', value: 'disabled' },
+        ],
+        width: 100,
+      },
+      form: { showInCreate: true, showInEdit: true },
+      search: { filterStrategy: 'equals' },
+    },
+    {
+      name: 'createdAt',
+      type: 'date',
+      label: '创建时间',
+      list: { show: true, sortable: true, width: 180 },
+      form: { showInCreate: false, showInEdit: false },
+    },
+    {
+      name: 'updatedAt',
+      type: 'date',
+      label: '更新时间',
+      list: { show: false },
+      form: { showInCreate: false, showInEdit: false },
+    },
+  ],
+});

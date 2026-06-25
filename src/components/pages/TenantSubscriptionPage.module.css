@@ -1,0 +1,23 @@
+.padded {
+  padding: var(--spacing-09);
+  text-align: center;
+}
+
+.padded2 {
+  padding: var(--spacing-06);
+  max-width: 800px;
+  overflow: auto;
+  height: 100%;
+}
+
+.mbvar___spacing_06 {
+  margin-bottom: var(--spacing-06);
+}
+
+.mbvar___spacing_05 {
+  margin-bottom: var(--spacing-05);
+}
+
+.textvar___font_size_caption {
+  font-size: var(--font-size-caption);
+}

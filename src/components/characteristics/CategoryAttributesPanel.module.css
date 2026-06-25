@@ -1,0 +1,146 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-03);
+}
+
+.sectionTitle {
+  font-size: var(--font-size-body-lg);
+  font-weight: var(--font-weight-semibold);
+  color: var(--ant-color-text);
+}
+
+.emptyPadding {
+  padding: var(--spacing-06) 0;
+}
+
+/* ── 属性标签列表 ── */
+.tagList {
+  padding: 0;
+}
+
+.attrTag {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  margin-inline-end: 0;
+  padding: 0 var(--spacing-03);
+  border: 1px solid var(--ant-color-border-secondary);
+  border-radius: var(--border-radius);
+  background: var(--ant-color-fill-quaternary);
+  color: var(--ant-color-text-secondary);
+  font-size: var(--font-size-body-sm);
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s, color 0.2s;
+}
+
+.attrTag:hover {
+  border-color: var(--ant-color-primary-border);
+  color: var(--ant-color-primary);
+}
+
+.attrTagSelected {
+  border-color: var(--ant-color-primary);
+  background: var(--ant-color-primary-bg);
+  color: var(--ant-color-primary);
+}
+
+.attrTagInsertable {
+  padding-right: var(--spacing-02);
+}
+
+.attrTagContent {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-02);
+}
+
+.attrTagInsertBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  color: var(--ant-color-primary);
+  cursor: pointer;
+  opacity: 0.7;
+  transition: opacity 0.2s;
+}
+
+.attrTagInsertBtn:hover {
+  opacity: 1;
+}
+
+.attrTagInsertable:hover .attrTagInsertBtn {
+  opacity: 1;
+}
+
+.optionsArea {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-03);
+  padding: var(--spacing-04);
+  border: 1px solid var(--ant-color-border-secondary);
+  border-radius: var(--border-radius);
+  background: var(--ant-color-fill-quaternary);
+}
+
+.optionsHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--spacing-04);
+}
+
+.optionsTitle {
+  margin-bottom: var(--spacing-01);
+  font-weight: var(--font-weight-medium);
+  color: var(--ant-color-text);
+}
+
+.optionsList {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--spacing-02);
+}
+
+.optionsHint {
+  padding: var(--spacing-04);
+  border: 1px dashed var(--ant-color-border);
+  border-radius: var(--border-radius);
+  color: var(--ant-color-text-secondary);
+  background: var(--ant-color-fill-quaternary);
+}
+
+.optionInputWrap {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-01);
+}
+
+.optionInput {
+  width: 180px;
+}
+
+/* ── 派生公式编辑区 ── */
+.formulaArea {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-03);
+}
+
+.formulaDescriptionInput {
+  max-width: 360px;
+}
+
+.formulaFooter {
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* ── 非枚举非派生属性的基本信息 ── */
+.basicInfoList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-01);
+}

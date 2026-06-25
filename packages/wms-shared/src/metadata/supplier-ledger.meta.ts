@@ -1,0 +1,93 @@
+import { defineEntity, type EntityMeta } from '@pane/shared';
+
+export const SUPPLIER_LEDGER_META: EntityMeta = defineEntity({
+  name: 'supplierLedger',
+  namePlural: 'supplierLedgers',
+  label: '供应商流水',
+  labelPlural: '供应商流水',
+  apiEndpoint: '/finance/supplier-ledgers',
+  queryKey: 'supplierLedgers',
+  prismaModel: 'supplierLedger',
+  defaultSort: { field: 'businessDate', order: 'desc' },
+  defaultPageSize: 20,
+  searchPlaceholder: '搜索流水编号…',
+  permissions: {
+    create: 'wms:purchase-finance:create',
+    read: 'wms:purchase-finance:read',
+    update: 'wms:purchase-finance:update',
+    delete: 'wms:purchase-finance:delete',
+  },
+  features: {
+    detail: true,
+    create: true,
+    edit: false,
+    delete: false,
+    batchDelete: false,
+  },
+  fields: [
+    {
+      name: 'ledgerNo',
+      type: 'string',
+      label: '流水编号',
+      list: { show: true, sortable: true, filterable: true, filterType: 'text', width: 180 },
+      search: { searchable: true, filterStrategy: 'contains' },
+    },
+    {
+      name: 'supplierName',
+      type: 'string',
+      label: '供应商',
+      list: { show: true, filterable: true, filterType: 'text', width: 180 },
+      search: { searchable: true, filterStrategy: 'contains' },
+    },
+    {
+      name: 'ledgerType',
+      type: 'enum',
+      label: '流水类型',
+      inputType: 'select',
+      list: {
+        show: true,
+        filterable: true,
+        filterType: 'enum',
+        filterOptions: [
+          { label: '采购收货', value: 'purchase_receipt' },
+          { label: '采购退货', value: 'purchase_return' },
+          { label: '付款', value: 'payment' },
+          { label: '调整', value: 'adjustment' },
+        ],
+        width: 100,
+      },
+      search: { filterStrategy: 'equals' },
+    },
+    {
+      name: 'amount',
+      type: 'number',
+      label: '金额',
+      list: { show: true, sortable: true, width: 120 },
+    },
+    {
+      name: 'businessDate',
+      type: 'date',
+      label: '业务日期',
+      list: { show: true, sortable: true, width: 120 },
+    },
+    {
+      name: 'sourceDocNo',
+      type: 'string',
+      label: '来源单号',
+      list: { show: true, width: 180 },
+    },
+    {
+      name: 'remarks',
+      type: 'string',
+      label: '备注',
+      list: { show: true, width: 200 },
+    },
+    {
+      name: 'createdAt',
+      type: 'date',
+      label: '创建时间',
+      list: { show: true, sortable: true, width: 180 },
+      form: { showInCreate: false, showInEdit: false },
+    },
+  ],
+});

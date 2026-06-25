@@ -1,0 +1,121 @@
+.flexCol {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.padded {
+  flex-shrink: 0;
+  padding: 0 var(--spacing-05);
+}
+
+.flex1 {
+  flex: 1;
+}
+
+.weight600 {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: var(--spacing-02);
+  letter-spacing: -0.01em;
+}
+
+.colored {
+  font-size: var(--font-size-caption);
+  color: var(--text-helper, var(--text-secondary, #6f6f6f));
+  line-height: var(--line-height-body);
+}
+
+.flexJustify {
+  display: flex;
+  justify-content: center;
+  padding: var(--spacing-08);
+}
+
+.p16 {
+  padding: var(--spacing-05);
+}
+
+.styled {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.padded2 {
+  padding: var(--spacing-06) var(--spacing-05);
+  text-align: center;
+  color: var(--antd-color-text-secondary);
+  font-size: var(--font-size-caption);
+}
+
+.styled2 {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1;
+}
+
+.padded3 {
+  margin-left: var(--spacing-02);
+  font-size: 10px;
+  line-height: var(--spacing-05);
+  height: 18px;
+  padding: 0 var(--spacing-02);
+  flex-shrink: 0;
+}
+
+.flexCenter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-03) var(--spacing-05);
+  gap: var(--spacing-03);
+  flex-shrink: 0;
+  border-bottom: 1px solid var(--antd-color-border-secondary, var(--layer-01, #f0f0f0));
+}
+
+.toolbarActions {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+}
+
+.padded4 {
+  flex: 1;
+  padding: var(--spacing-05);
+  overflow: auto;
+}
+
+.tableArea {
+  flex: 1;
+  padding: var(--spacing-05) var(--spacing-05);
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.flexJustify2 {
+  display: flex;
+  justify-content: center;
+  padding: 60px;
+}
+
+.mt16 {
+  margin-top: var(--spacing-05);
+}
+
+.adminTree {
+  padding: var(--spacing-03) var(--spacing-02);
+  flex: 1;
+  overflow-y: auto;
+}
+
+.flexCol3 {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  min-width: 0;
+}

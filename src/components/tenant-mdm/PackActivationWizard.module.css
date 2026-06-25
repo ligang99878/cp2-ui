@@ -1,0 +1,118 @@
+/* PackActivationWizard — 租户侧实例包选择性激活向导样式 */
+
+.steps-block {
+  margin-bottom: var(--spacing-07);
+}
+
+.loading-wrap {
+  text-align: center;
+  padding: var(--spacing-09) 0;
+}
+
+.empty-wrap {
+  padding: var(--spacing-09) 0;
+}
+
+.required-block {
+  margin-bottom: 20px;
+}
+
+.required-title {
+  margin-bottom: var(--spacing-03);
+}
+
+.required-list {
+  background: var(--color-fill-quaternary, var(--layer-01, #f5f5f5));
+  padding: var(--spacing-04) var(--spacing-05);
+}
+
+.required-row {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+  padding: var(--spacing-02) 0;
+}
+
+.required-row-icon {
+  color: var(--color-success, var(--support-success, #52c41a));
+}
+
+.required-row-desc {
+  font-size: var(--font-size-caption);
+}
+
+.required-row-tag-spacer {
+  margin-left: auto;
+}
+
+.optional-block {
+  margin-bottom: 20px;
+}
+
+.optional-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--spacing-03);
+}
+
+.optional-title {
+  margin-bottom: 0;
+}
+
+.optional-list {
+  width: 100%;
+}
+
+.optional-row {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-04);
+  padding: var(--spacing-03) var(--spacing-04);
+  border: 1px solid var(--color-border, var(--border-default, #d9d9d9));
+  background: transparent;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.optional-row-checked {
+  background: var(--color-primary-bg, var(--blue-10, #e6f4ff));
+}
+
+.optional-row-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.optional-row-desc {
+  display: block;
+  font-size: var(--font-size-caption);
+}
+
+.summary-block {
+  border-top: 1px solid var(--color-border, var(--border-default, #d9d9d9));
+  padding-top: var(--spacing-05);
+  margin-top: var(--spacing-03);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.activating-wrap {
+  text-align: center;
+  padding: var(--spacing-09) 0;
+}
+
+.activating-icon {
+  font-size: 48px;
+  color: var(--color-primary, var(--blue-60, #1677ff));
+}
+
+.activating-title {
+  margin-top: var(--spacing-06);
+}
+
+.activating-progress {
+  max-width: 480px;
+  margin: var(--spacing-06) auto 0;
+}

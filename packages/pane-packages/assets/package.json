@@ -1,0 +1,11 @@
+{
+  "name": "@pane/assets",
+  "version": "0.1.0",
+  "private": true,
+  "platform": true,
+  "description": "Shared static assets (logos, images) for Pane applications",
+  "main": "./scripts/copy-public-assets.js",
+  "scripts": {
+    "copy-assets": "node scripts/copy-public-assets.js"
+  }
+}

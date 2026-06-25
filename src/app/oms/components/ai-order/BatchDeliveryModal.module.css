@@ -1,0 +1,56 @@
+.flexCol {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-05);
+  padding: var(--spacing-03) 0;
+}
+
+.padded {
+  border: 1px solid var(--border-default, #e5e6eb);
+  padding: var(--spacing-05);
+}
+
+.flexCenter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--spacing-04);
+}
+
+.weight500 {
+  font-size: var(--font-size-heading-02);
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.colored {
+  color: var(--text-placeholder);
+  cursor: pointer;
+}
+
+.flexCol2 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.flexAlign {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-03);
+}
+
+.colored2 {
+  font-size: var(--font-size-body);
+  color: var(--text-secondary);
+  min-width: 70px;
+  text-align: right;
+}
+
+.support_error {
+  color: var(--support-error);
+}
+
+.flex1 {
+  flex: 1;
+}

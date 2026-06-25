@@ -1,0 +1,42 @@
+.inlineFlex {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-02);
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.colored {
+  color: var(--text-helper);
+  font-size: var(--font-size-caption);
+}
+
+.fontVariantNumeric {
+  font-variant-numeric: tabular-nums;
+}
+
+.weight600 {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.colored2 {
+  color: var(--interactive);
+  cursor: pointer;
+}
+
+.defaultCursor {
+  cursor: default;
+}
+
+.colored3 {
+  color: var(--interactive);
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.inlineFlex2 {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-02);
+}

@@ -1,0 +1,20 @@
+.flexCenter {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navTree {
+  background: transparent;
+  font-family: var(--font-family);
+}
+
+.w220 {
+  width: 220px;
+}
+
+.styled2 {
+  min-width: 0;
+  flex: 1;
+}

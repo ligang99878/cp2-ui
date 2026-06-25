@@ -1,0 +1,18 @@
+.flex1 {
+  flex: 1;
+}
+
+.flexRow {
+  display: flex;
+  width: 100%;
+  margin-bottom: var(--spacing-03);
+}
+
+.w140 {
+  width: 140px;
+}
+
+.colored {
+  width: 48px;
+  color: var(--text-secondary);
+}

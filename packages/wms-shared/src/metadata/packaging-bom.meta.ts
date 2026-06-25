@@ -1,0 +1,97 @@
+import { defineEntity, type EntityMeta } from '@pane/shared';
+
+export const PACKAGING_BOM_META: EntityMeta = defineEntity({
+  name: 'packagingBom',
+  namePlural: 'packagingBoms',
+  label: '包装 BOM',
+  labelPlural: '包装 BOM',
+  apiEndpoint: '/wms/packaging-boms',
+  queryKey: 'packagingBoms',
+  prismaModel: 'packagingBom',
+  defaultSort: { field: 'createdAt', order: 'desc' },
+  defaultPageSize: 20,
+  searchPlaceholder: '搜索 SKU 名称…',
+  permissions: {
+    create: 'wms:packaging-bom:create',
+    read: 'wms:packaging-bom:read',
+    update: 'wms:packaging-bom:update',
+    delete: 'wms:packaging-bom:delete',
+  },
+  features: {
+    detail: true,
+    create: true,
+    edit: true,
+    delete: true,
+    batchDelete: false,
+  },
+  fields: [
+    {
+      name: 'skuName',
+      type: 'string',
+      label: 'SKU 名称',
+      list: { show: true, filterable: true, filterType: 'text', width: 180 },
+      search: { searchable: true, filterStrategy: 'contains' },
+    },
+    {
+      name: 'bomType',
+      type: 'enum',
+      label: 'BOM 类型',
+      inputType: 'select',
+      list: {
+        show: true,
+        filterable: true,
+        filterType: 'enum',
+        filterOptions: [
+          { label: '计划', value: 'planned' },
+          { label: '实际', value: 'actual' },
+        ],
+        width: 80,
+      },
+      search: { filterStrategy: 'equals' },
+    },
+    {
+      name: 'quantity',
+      type: 'number',
+      label: '数量',
+      list: { show: true, sortable: true, width: 90 },
+    },
+    {
+      name: 'layerIndex',
+      type: 'number',
+      label: '层级',
+      list: { show: true, width: 60 },
+    },
+    {
+      name: 'isHu',
+      type: 'boolean',
+      label: 'HU',
+      list: { show: true, width: 60 },
+    },
+    {
+      name: 'huCode',
+      type: 'string',
+      label: 'HU 编码',
+      list: { show: true, filterable: true, filterType: 'text', width: 140 },
+      search: { searchable: true, filterStrategy: 'contains' },
+    },
+    {
+      name: 'huType',
+      type: 'string',
+      label: '容器类型',
+      list: { show: true, width: 100 },
+    },
+    {
+      name: 'processRoute',
+      type: 'string',
+      label: '工艺路线',
+      list: { show: true, width: 200 },
+    },
+    {
+      name: 'createdAt',
+      type: 'date',
+      label: '创建时间',
+      list: { show: true, sortable: true, width: 180 },
+      form: { showInCreate: false, showInEdit: false },
+    },
+  ],
+});

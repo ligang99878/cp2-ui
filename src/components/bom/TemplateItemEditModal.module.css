@@ -1,0 +1,22 @@
+.mb0 {
+  flex: 1;
+  margin-bottom: 0;
+}
+
+.mb02 {
+  margin-bottom: 0;
+  flex: 0;
+  min-width: 60px;
+}
+
+.flex1 {
+  flex: 1;
+}
+
+.w100 {
+  width: 100%;
+}
+
+.margin12px0 {
+  margin: var(--spacing-04) 0;
+}

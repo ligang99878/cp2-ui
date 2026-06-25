@@ -1,0 +1,9 @@
+.link {
+  color: var(--navigable-link-color);
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+}

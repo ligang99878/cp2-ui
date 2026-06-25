@@ -1,0 +1,144 @@
+.flexCol {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 400px;
+  background-color: var(--background);
+  border-left: 1px solid var(--border-default, #e5e6eb);
+  box-shadow: -4px 0 12px rgba(0,0,0,0.06);
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  animation: slideInFromRight 0.3s ease-out;
+}
+
+.flexAlign {
+  display: flex;
+  align-items: center;
+  padding: 10px var(--spacing-04) var(--spacing-03);
+  border-bottom: 1px solid var(--border-default, #e5e6eb);
+  flex-shrink: 0;
+}
+
+.styled {
+  width: 3px;
+  height: 12px;
+  background-color: var(--interactive);
+  margin-right: 6px;
+  flex-shrink: 0;
+}
+
+.weight500 {
+  font-size: var(--font-size-heading-02);
+  font-weight: 500;
+  color: var(--text-primary);
+  flex: 1;
+}
+
+.flexCenter {
+  cursor: pointer;
+  color: var(--text-placeholder);
+  padding: var(--spacing-01);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.padded {
+  flex: 1;
+  overflow: auto;
+  padding: var(--spacing-03) 10px;
+}
+
+.mb8 {
+  font-size: var(--font-size-caption);
+  color: var(--text-placeholder);
+  line-height: 1.6;
+  padding: var(--spacing-02) 0 var(--spacing-03);
+  border-bottom: 1px solid var(--layer-01, #f2f3f5);
+  margin-bottom: var(--spacing-03);
+}
+
+.flexAlign2 {
+  display: flex;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.colored {
+  font-size: var(--font-size-caption);
+  color: var(--interactive);
+  cursor: pointer;
+  user-select: none;
+}
+
+.colored2 {
+  font-size: 11px;
+  color: var(--text-placeholder);
+  margin-left: var(--spacing-03);
+}
+
+.colored3 {
+  font-size: 10px;
+  color: var(--background);
+}
+
+.colored4 {
+  flex-shrink: 0;
+  font-size: var(--font-size-body);
+  color: var(--text-primary);
+}
+
+.flexAlign3 {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-02);
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+.w90 {
+  width: 90px;
+}
+
+.w100 {
+  width: 100px;
+}
+
+.text11 {
+  font-size: 11px;
+}
+
+.colored5 {
+  font-size: var(--font-size-caption);
+  color: var(--text-placeholder);
+  white-space: nowrap;
+  flex-shrink: 0;
+  margin-left: auto;
+}
+
+.padded2 {
+  padding: 10px var(--spacing-04);
+  border-top: 1px solid var(--border-default, #e5e6eb);
+  flex-shrink: 0;
+}
+
+.mb82 {
+  font-size: var(--font-size-caption);
+  color: var(--text-placeholder);
+  margin-bottom: var(--spacing-03);
+}
+
+.interactive {
+  color: var(--interactive);
+}
+
+.flexRow {
+  display: flex;
+  gap: var(--spacing-03);
+}
+
+.flex1 {
+  flex: 1;
+}
